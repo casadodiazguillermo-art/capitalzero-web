@@ -1,0 +1,171 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Conversión · Hito D (misión 7)</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+:root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
+h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
+</style></head>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Conversión · Hito D (misión 7)</h1>
+<p>Responsables: Manuel Flores Clemente (medición) y Guillermo Casado Diaz (landing).</p>
+<h2>1. Conversión prioritaria</h2>
+<p><strong>Solicitud válida de prueba de 30 días enviada en la demo</strong> = evento GA4 <code>generate_lead</code>, registrado <strong>una sola vez</strong> al llegar a <code>/prueba/gracias/</code> después de enviar un formulario válido.</p>
+<ul>
+<li>Por qué esta conversión y no la compra: la web es un prototipo sin pasarela de pago. La solicitud de prueba es la conducta valiosa más cercana al ingreso y la misma que buscan el SEM y las redes.</li>
+<li>Microconversiones (apoyo, no se suman a la principal): <code>cta_trial_click</code>, <code>simulator_use</code>, <code>cta_lesson_click</code>, <code>cta_simulator_click</code> y <code>assistant_question</code>.</li>
+</ul>
+<h2>2. Landing y formulario: <code>/prueba/</code></h2>
+<table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Decisión</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1</td>
+<td>«Solicita tu prueba gratuita de 30 días» (coincide con el anuncio y la story P6)</td>
+</tr>
+<tr>
+<td>Propuesta de intercambio de valor</td>
+<td>30 días de acceso gratis (lecciones de 10 minutos, simulador con dinero virtual) a cambio de nombre y email. Aviso antes del primer cobro, sin permanencia y cancelación en un clic</td>
+</tr>
+<tr>
+<td>Campos</td>
+<td>Nombre · Email · Plan (Starter, Pro o Elite, preseleccionado desde el CTA de origen) · «¿Desde dónde empiezas?» (opcional) · casilla de privacidad. Pocos campos: solo lo necesario para activar una prueba</td>
+</tr>
+<tr>
+<td>Accesibilidad</td>
+<td>Etiquetas visibles, resumen de errores con foco y enlaces a cada campo, <code>aria-invalid</code>, mensajes concretos («Escribe un email válido, por ejemplo nombre@dominio.es»)</td>
+</tr>
+<tr>
+<td>Honestidad de la demo</td>
+<td>Antes del botón: «Esto es un prototipo académico… no se crea ninguna cuenta, no se pide ningún medio de pago, no se guarda tu nombre ni tu email y no se envía ninguna comunicación»</td>
+</tr>
+<tr>
+<td>Reducción de fricción</td>
+<td>«Qué pasa después» bajo el formulario; precios con IVA incluido; enlace a la lección gratis para quien aún no está listo</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Privacidad</strong>: el nombre y el email <strong>no se guardan ni se envían</strong> a GA4. El evento lleva solo <code>plan</code>, <code>cta_location</code>, <code>nivel</code>, <code>form_id=prueba_30_dias</code> y <code>lead_source=demo_web</code>. La E2E comprueba que ningún hit contiene nombre ni email.</p>
+<h2>3. Flujo completo: de la captación a la conversión</h2>
+<pre><code class="language-mermaid">flowchart TD
+  A[Instagram / TikTok&lt;br&gt;utm_medium=social] --&gt; D
+  B[Google orgánico&lt;br&gt;keyword map] --&gt; D
+  C[Google Ads&lt;br&gt;utm_medium=cpc] --&gt; E
+  D[Contenido: Home, blog, lección, simulador] --&gt;|cta_trial_click&lt;br&gt;plan + cta_location| E
+  E[&quot;/prueba/ · formulario&quot;] --&gt;|errores: generate_lead = 0| E
+  E --&gt;|envío válido: testigo cz_lead_pendiente en sessionStorage| F[&quot;/prueba/gracias/&quot;]
+  F --&gt;|consume el testigo y envía generate_lead una vez| G[(GA4: evento clave)]
+  F --&gt; H[Email de bienvenida, día 0]
+  H --&gt; I[Día 3: primera cartera en el simulador]
+  I --&gt; J[Día 7: mentoría o artículo según el plan]
+  J --&gt; K[Día 25: aviso de fin de prueba y precio]
+  K --&gt;|sigue| L[Cliente de pago · versión real]
+  K --&gt;|cancela| M[Newsletter del blog con su consentimiento]
+</code></pre>
+<p>Implementación comprobada (E2E del 02/12/2026, MEDIDO, prueba técnica):</p>
+<table>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Resultado esperado</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Clic en un CTA sin enviar el formulario</td>
+<td><code>generate_lead</code> = 0; <code>cta_trial_click</code> = 1 con <code>plan=pro</code>, <code>cta_location=articulo_balance</code></td>
+<td>OK</td>
+</tr>
+<tr>
+<td>2. Formulario vacío</td>
+<td>Resumen de errores con foco; <code>generate_lead</code> = 0</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>2b. Email inválido</td>
+<td>Mensaje concreto; <code>generate_lead</code> = 0</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>3. Envío válido</td>
+<td><code>generate_lead</code> = 1 con <code>plan</code>, <code>cta_location</code>, <code>form_id</code> y <code>nivel</code></td>
+<td>OK</td>
+</tr>
+<tr>
+<td>Recargar la confirmación</td>
+<td>No duplica <code>generate_lead</code></td>
+<td>OK</td>
+</tr>
+<tr>
+<td>Atribución</td>
+<td>El primer hit lleva la UTM de la sesión</td>
+<td>OK</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Mensajes de seguimiento (nurturing)</h2>
+<p>La pieza de seguimiento principal ya está publicada en la rama, dentro de <code>/prueba/gracias/</code> (en la demo se muestra pero no se envía):</p>
+<blockquote>
+<p><strong>Asunto</strong>: Tu prueba de 30 días empieza aquí (y tu primera tarea dura 10 minutos)
+Hola: Gracias por solicitar la prueba del plan {plan}. Tienes 30 días para aprender y practicar sin arriesgar ni un euro. <strong>Tu primera tarea (10 minutos)</strong>: haz la lección «La peor caída». Después, elige una cartera de ejemplo en el simulador y compárala con el S&amp;P 500. Antes del día 30 te escribiremos para recordarte que la prueba termina y cuánto se cobraría si sigues. Si no quieres seguir, cancelas en un clic. Recuerda: CapitalZero es formación. Nunca te diremos qué comprar o vender.</p>
+</blockquote>
+<p>Secuencia completa (versión real; herramienta propuesta: Brevo, plan gratuito, con doble opt-in):</p>
+<table>
+<thead>
+<tr>
+<th>Día</th>
+<th>Asunto</th>
+<th>Objetivo</th>
+<th>CTA</th>
+<th>Métrica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Tu prueba de 30 días empieza aquí</td>
+<td>Activación</td>
+<td>Lección «La peor caída»</td>
+<td>Clics (UTM <code>utm_medium=email&amp;utm_content=d0</code>)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Tu primera cartera, en 5 minutos</td>
+<td>Usar el simulador</td>
+<td><code>/simulador/</code></td>
+<td><code>simulator_use</code> con <code>utm_medium=email</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Starter/Pro: lee un balance · Elite: reserva tu tutoría</td>
+<td>Valor por plan</td>
+<td>Artículo del balance o reserva</td>
+<td>Clics</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Tu prueba termina el día 30: esto es lo que se cobraría</td>
+<td>Transparencia y conversión a pago</td>
+<td>Seguir o cancelar</td>
+<td>Conversión a pago y cancelaciones (versión real)</td>
+</tr>
+<tr>
+<td>31 (si cancela)</td>
+<td>¿Seguimos en contacto?</td>
+<td>Relación</td>
+<td>Suscribirse a la newsletter</td>
+<td>Altas</td>
+</tr>
+</tbody>
+</table>
+<p>Ningún email recomienda productos ni promete rentabilidades.</p></main></body></html>

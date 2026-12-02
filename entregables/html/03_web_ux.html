@@ -1,0 +1,171 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Web y UX · Hito B, misión 2</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+:root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
+h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
+</style></head>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Web y UX · Hito B, misión 2</h1>
+<p>Responsable: Guillermo Casado Diaz (Web y SEO). URL: https://capital-zero.netlify.app/ · Repositorio: <code>rubenretuertagamarra-cell/capitalzero-web</code>, rama <code>cierre-proyecto</code> (pendiente de fusionar en <code>main</code>, que despliega en Netlify).</p>
+<h2>1. Mapa web</h2>
+<pre><code>/  Home · «cómo empezar a invertir»
+├── /#como-funciona          Cómo funciona (aprende, practica, compárate)
+├── /simulador/              Producto: simulador de bolsa con dinero virtual
+├── /planes/                 Producto: Starter, Pro y Elite con comparativa
+├── /prueba/                 Landing de conversión (formulario de 30 días gratis)
+│   └── /prueba/gracias/     Confirmación + email de seguimiento  → generate_lead
+├── /leccion/                Lección gratis «La peor caída»
+├── /blog/                   Blog: 4 pilares
+│   ├── /blog/buffett/           Descubrimiento · Mentalidad del inversor
+│   ├── /blog/diversificacion/   Consideración · Construir cartera
+│   └── /blog/balance/           Consideración · Analizar empresas
+├── /quienes-somos/          Misión, datos de contexto, equipo
+│   └── #contacto            Contacto (formulario de prototipo)
+├── /legal/aviso-legal/ · /legal/privacidad/ · /legal/condiciones/ · /legal/cookies/
+└── 404.html
+</code></pre>
+<p>Requisito del PDF → página: Home <code>/</code> · producto o servicio <code>/simulador/</code>, <code>/planes/</code> y <code>/leccion/</code> · quiénes somos <code>/quienes-somos/</code> · contacto <code>/quienes-somos/#contacto</code> (enlazado desde el pie de todas las páginas) · blog <code>/blog/</code>.</p>
+<p><strong>Navegación principal</strong> (igual en todas las páginas): Cómo funciona · Simulador · Planes · Blog · Lección gratis · Quiénes somos · botón «Solicitar prueba». En móvil, botón de menú de 44 px.</p>
+<p><strong>Decisión pendiente del equipo</strong>: el formulario de contacto valida pero no envía (prototipo). Opciones: dejarlo así y declararlo, o conectarlo a un servicio de formularios (Netlify Forms) aceptando que se guardarían datos personales, lo que exige revisar la política de privacidad.</p>
+<h2>2. Cinco decisiones de diseño y UX (capturas comentadas)</h2>
+<p>Capturas generadas por la prueba E2E (<code>tests/e2e_cierre.js</code>, 02/12/2026) en local. Las de «antes» son de la web publicada antes de los cambios (<code>evidencias/partida/</code>).</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Captura</th>
+<th>Problema de partida</th>
+<th>Decisión</th>
+<th>Cómo se comprueba</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>evidencias/partida/home_movil.png</code> → <code>evidencias/e2e_local/ux1_home_movil.png</code></td>
+<td>En móvil el asistente se abría solo y tapaba la Home (<code>.cz-chat{display:flex}</code> anulaba <code>hidden</code>)</td>
+<td>Asistente cerrado al cargar; el H1 (elemento LCP) se pinta sin animación; dos CTA jerarquizados («Solicita tus 30 días gratis», «Probar el simulador»)</td>
+<td>E2E «Móvil: el panel del asistente está cerrado al cargar»</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>evidencias/e2e_local/ux1b_menu_movil.png</code></td>
+<td>No había menú por debajo de 980 px (<code>.nav ul{display:none}</code>)</td>
+<td>Botón de menú de 44 px con texto oculto «Menú»; el menú se superpone sin mover la cabecera (sin CLS)</td>
+<td>E2E «Móvil: el menú se abre y muestra Blog y Planes»; sin scroll horizontal de 320 a 768 px</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>evidencias/e2e_local/ux2_ancla_planes_movil.png</code></td>
+<td>Al saltar a <code>#planes</code>, la cabecera fija tapaba el titular</td>
+<td><code>scroll-padding-top: 80px</code> en la página (más que la altura de la cabecera fija, 65 px)</td>
+<td>E2E: el menú termina en 65 px y el titular empieza en 218 px (móvil)</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>evidencias/e2e_local/ux3_landing_errores.png</code></td>
+<td>No existía landing (<code>/prueba/</code> daba 404)</td>
+<td>Formulario accesible: resumen de errores con foco y enlaces a cada campo, <code>aria-invalid</code>, mensajes concretos y aviso de prototipo antes del botón</td>
+<td>E2E casos 2 y 2b (vacío y email inválido): <code>generate_lead</code> = 0</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>evidencias/e2e_local/ux5_asistente_acepta_y_rechaza.png</code></td>
+<td>El asistente dependía de un modelo de IA que no existe en Netlify</td>
+<td>Asistente de reglas: responde conceptos y dudas de la escuela, rechaza «qué comprar» y enlaza al registro de la CNMV</td>
+<td><code>tests/asistente.test.js</code> (19/19) y E2E</td>
+</tr>
+</tbody>
+</table>
+<p>Captura adicional: <code>evidencias/e2e_local/ux4_confirmacion.png</code> (confirmación con el siguiente paso y el email de seguimiento).</p>
+<h2>3. Accesibilidad y adaptación móvil</h2>
+<table>
+<thead>
+<tr>
+<th>Comprobación</th>
+<th>Resultado</th>
+<th>Etiqueta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lighthouse accesibilidad (móvil)</td>
+<td>Home 100; artículo de diversificación 96 → 100 (migas subrayadas)</td>
+<td>MEDIDO, prueba técnica en local, 02/12/2026</td>
+</tr>
+<tr>
+<td>«Saltar al contenido» como primer elemento de foco</td>
+<td>Sí en <code>/</code>, <code>/blog/diversificacion/</code> y <code>/prueba/</code></td>
+<td>MEDIDO (E2E)</td>
+</tr>
+<tr>
+<td>Imágenes con texto alternativo</td>
+<td>Todas</td>
+<td>MEDIDO (E2E)</td>
+</tr>
+<tr>
+<td>Campos de formulario con etiqueta</td>
+<td>Todos</td>
+<td>MEDIDO (E2E)</td>
+</tr>
+<tr>
+<td>Contraste del manifiesto</td>
+<td>1,41:1 → 5,79:1 (arena) y 4,16:1 (oro, texto grande)</td>
+<td>Calculado (fórmula WCAG)</td>
+</tr>
+<tr>
+<td>Movimiento reducido</td>
+<td>Con <code>prefers-reduced-motion</code> no se carga la escena 3D</td>
+<td>Revisión de código</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Rendimiento (Lighthouse móvil)</h2>
+<table>
+<thead>
+<tr>
+<th>Versión</th>
+<th>Rendimiento</th>
+<th>LCP</th>
+<th>CLS</th>
+<th>Fuente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Web publicada antes de los cambios (URL real, 3 pasadas)</td>
+<td>58</td>
+<td>3,0 s</td>
+<td>—</td>
+<td><code>evidencias/lighthouse/antes_publicado/</code></td>
+</tr>
+<tr>
+<td>Copia local de la Home publicada (3 pasadas)</td>
+<td>75</td>
+<td>3,17 s</td>
+<td>0,002</td>
+<td><code>evidencias/lighthouse/comparable_local/</code></td>
+</tr>
+<tr>
+<td>Home de la rama final (3 pasadas)</td>
+<td>94</td>
+<td>2,48 s</td>
+<td>0,002</td>
+<td><code>evidencias/lighthouse/cierre_20261202/</code></td>
+</tr>
+<tr>
+<td>Artículo de diversificación, antes → después</td>
+<td>91 → 98</td>
+<td>3,37 → 2,10 s</td>
+<td>0,218 → 0 (máx.)</td>
+<td>Idem</td>
+</tr>
+</tbody>
+</table>
+<p>Todas son MEDIDO, prueba técnica. Las locales no llevan compresión. Referencia del profesor: 65 y LCP de 5,6 s. <strong>Pendiente</strong>: repetir sobre la URL publicada tras desplegar.</p></main></body></html>

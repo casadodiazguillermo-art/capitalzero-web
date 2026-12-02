@@ -1,0 +1,340 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Paid Media / SEM · Hito D (misión 6)</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+:root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
+h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
+</style></head>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Paid Media / SEM · Hito D (misión 6)</h1>
+<p>Responsable: Manuel Flores Clemente (Medios pagados y analítica). Campaña <strong>diseñada, no ejecutada</strong>: no se ha invertido dinero real (el PDF lo permite). Todos los costes y resultados de este documento son <strong>ESTIMADOS</strong> con supuestos explícitos.</p>
+<h2>1. Objetivo y KPI principal</h2>
+<ul>
+<li><strong>Objetivo de negocio</strong>: conseguir solicitudes de prueba de 30 días en el lanzamiento (11/01–07/02/2027).</li>
+<li><strong>KPI principal</strong>: coste por solicitud (CPL) = inversión / <code>generate_lead</code> atribuidos a <code>utm_medium=cpc</code>. Umbral máximo: <strong>40 €</strong>.</li>
+<li><strong>KPI de apoyo</strong>: CTR por grupo, tasa de conversión de la landing (<code>generate_lead</code> / sesiones de pago) y porcentaje de impresiones perdidas por presupuesto.</li>
+</ul>
+<h2>2. Plataforma: Google Ads, red de Búsqueda</h2>
+<table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Decisión</th>
+<th>Por qué</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Ads, Búsqueda</td>
+<td><strong>Sí</strong></td>
+<td>Capta intención declarada («simulador de bolsa», «curso de inversión online») y enlaza con el keyword map del SEO</td>
+</tr>
+<tr>
+<td>Meta Ads (Instagram)</td>
+<td>No en el lanzamiento</td>
+<td>Sirve para alcance; el orgánico ya cubre el Descubrimiento. El remarketing exigiría píxel y consentimiento adicionales</td>
+</tr>
+<tr>
+<td>Display y YouTube</td>
+<td>No</td>
+<td>Presupuesto pequeño; mejor concentrarlo en intención</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Política de anuncios</strong>: CapitalZero es formación y no ofrece productos financieros. Antes de lanzar hay que revisar la política de servicios financieros de Google Ads para España y si exige verificación al anunciante (pendiente del equipo). Los anuncios no prometen rentabilidades.</p>
+<h2>3. Estructura y segmentación</h2>
+<p><strong>Campaña</strong> <code>CZ_Search_ES_Lanzamiento_2027_01</code> · Búsqueda (sin socios de búsqueda ni Display) · España · idioma español · del 11/01 al 07/02/2027 (28 días) · 10 €/día.</p>
+<table>
+<thead>
+<tr>
+<th>Ajuste</th>
+<th>Valor</th>
+<th>Motivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ubicación</td>
+<td>España, «presencia» (personas que están en España)</td>
+<td>Mercado: España</td>
+</tr>
+<tr>
+<td>Edad</td>
+<td>Observación 18–24 y 25–34; excluir 55+</td>
+<td>Público 18–27 (HIPÓTESIS); se observa antes de excluir más</td>
+</tr>
+<tr>
+<td>Dispositivos</td>
+<td>Todos; revisar el móvil a la semana</td>
+<td>El público busca desde el móvil (HIPÓTESIS)</td>
+</tr>
+<tr>
+<td>Horario</td>
+<td>Todo el día al inicio; ajustar con datos</td>
+<td>Sin histórico</td>
+</tr>
+<tr>
+<td>Puja</td>
+<td>Maximizar clics con CPC máximo de 1,20 € las dos primeras semanas; pasar a Maximizar conversiones cuando haya ≥15 <code>generate_lead</code> en 30 días</td>
+<td>Sin historial de conversiones, la puja automática a conversiones no tiene datos de los que aprender</td>
+</tr>
+<tr>
+<td>Conversión</td>
+<td><code>generate_lead</code> importado de GA4 como conversión principal</td>
+<td>Una sola definición de conversión en todo el proyecto</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Intención</th>
+<th>Landing (URL final)</th>
+<th>Peso del presupuesto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AG1 Aprender a invertir</td>
+<td>Informacional con potencial de prueba</td>
+<td><code>/prueba/?plan=starter</code></td>
+<td>40 %</td>
+</tr>
+<tr>
+<td>AG2 Simulador de bolsa</td>
+<td>Comercial</td>
+<td><code>/simulador/</code></td>
+<td>30 %</td>
+</tr>
+<tr>
+<td>AG3 Curso de inversión online</td>
+<td>Comercial y transaccional</td>
+<td><code>/planes/</code></td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>AG4 Marca</td>
+<td>Navegacional</td>
+<td><code>/</code></td>
+<td>5 %</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Palabras clave y concordancias</h2>
+<p>Concordancias: <code>[exacta]</code> y <code>"frase"</code>. Sin concordancia amplia hasta tener conversiones. <strong>Volúmenes y CPC reales: pendientes de Keyword Planner.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Keywords</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AG1</td>
+<td>[cómo empezar a invertir] · "empezar a invertir desde cero" · "aprender a invertir" · [aprender a invertir desde cero] · "invertir para principiantes"</td>
+</tr>
+<tr>
+<td>AG2</td>
+<td>[simulador de bolsa] · "simulador de bolsa gratis" · "simulador de inversión" · "cartera virtual bolsa" · "bolsa con dinero virtual"</td>
+</tr>
+<tr>
+<td>AG3</td>
+<td>[curso de inversión online] · "curso de bolsa para principiantes" · "escuela de inversión" · "curso de inversión para jóvenes" · "formación en inversión online"</td>
+</tr>
+<tr>
+<td>AG4</td>
+<td>[capitalzero] · "capital zero escuela"</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Palabras clave negativas (nivel de campaña)</h2>
+<table>
+<thead>
+<tr>
+<th>Motivo</th>
+<th>Negativas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Asesoramiento o recomendaciones (contra el posicionamiento)</td>
+<td>"qué acciones comprar", "mejores acciones", "recomendaciones de bolsa", "señales de trading", "asesor financiero"</td>
+</tr>
+<tr>
+<td>Producto que no ofrecemos</td>
+<td>bróker, "abrir cuenta", "cuenta de valores", depósito, hipoteca, préstamo, criptomonedas, bitcoin, forex</td>
+</tr>
+<tr>
+<td>Intención de empleo o estudios reglados</td>
+<td>trabajo, empleo, máster, grado, oposiciones</td>
+</tr>
+<tr>
+<td>Promesas</td>
+<td>"ganar dinero rápido", "dinero fácil", "hacerse rico"</td>
+</tr>
+<tr>
+<td>Otros simuladores sin relación</td>
+<td>"simulador hipoteca", "simulador préstamo", "simulador nómina", "simulador irpf"</td>
+</tr>
+<tr>
+<td>Gratis sin intención de prueba (solo AG3)</td>
+<td>pdf, descargar</td>
+</tr>
+</tbody>
+</table>
+<h2>6. Anuncios (adaptables de búsqueda) y activos</h2>
+<p>Todos los textos se han comprobado con los límites de Google Ads (títulos ≤ 30 caracteres, descripciones ≤ 90). Cada grupo tiene un anuncio adaptable con estos títulos y descripciones.</p>
+<p><strong>UTM de la URL final</strong>: <code>?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=lanzamiento_2027_01&amp;utm_content={adgroupid}&amp;utm_term={keyword}</code>. Ejemplo AG2: <code>https://capital-zero.netlify.app/simulador/?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=lanzamiento_2027_01&amp;utm_content=ag2_simulador&amp;utm_term=simulador+de+bolsa</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Títulos</th>
+<th>Descripciones</th>
+<th>URL visible</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AG1 → <code>/prueba/?plan=starter</code></td>
+<td>Aprende a invertir desde cero · Lecciones de 10 minutos · Practica con dinero virtual · 30 días gratis · Sin vender productos · Formación, no asesoramiento · Desde 9 €/mes con IVA · Cómo empezar a invertir · Cancela en un clic · Mídete con el S&amp;P 500</td>
+<td>Aprende a invertir con lecciones de 10 minutos y practica con dinero virtual. · Te enseñamos a decidir con criterio propio. Nunca te diremos qué comprar. · Prueba 30 días gratis. Te avisamos antes del primer cobro. Sin permanencia.</td>
+<td>capital-zero.netlify.app/prueba</td>
+</tr>
+<tr>
+<td>AG2 → <code>/simulador/</code></td>
+<td>Simulador de bolsa gratis · Cartera con dinero virtual · Compárate con el S&amp;P 500 · Riesgo y rentabilidad juntos · Tres carteras de ejemplo · Practica sin arriesgar · Sin registro para probar · Simulador de CapitalZero</td>
+<td>Elige una cartera de ejemplo y mira su rentabilidad junto a su peor caída. · Simulador con dinero virtual y datos simulados. Gratis y sin registro. · Después, aprende a construir tu cartera con la prueba de 30 días.</td>
+<td>capital-zero.netlify.app/simulador</td>
+</tr>
+<tr>
+<td>AG3 → <code>/planes/</code></td>
+<td>Curso de inversión online · Escuela de inversión online · Más de 50 cursos en Pro · Prueba 30 días gratis · Desde 9 €/mes, IVA incluido · Sin permanencia · Formación, no asesoramiento · Mentoría grupal mensual</td>
+<td>Cursos por niveles, simulador y comparación mensual con el S&amp;P 500. · Starter 9 €/mes, Pro 29 €/mes y Elite 99 €/mes. IVA incluido. · Escuela de formación: no vendemos productos ni damos recomendaciones.</td>
+<td>capital-zero.netlify.app/planes</td>
+</tr>
+</tbody>
+</table>
+<p>Título fijado en la posición 1: la keyword del grupo («Aprende a invertir desde cero», «Simulador de bolsa gratis», «Curso de inversión online»).</p>
+<p><strong>Activos (extensiones) de la campaña</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Enlaces de sitio</td>
+<td>«Lección gratis» (Qué es la peor caída · 10 minutos, sin registro) → <code>/leccion/</code> · «Simulador» (Tres carteras de ejemplo · Con dinero virtual) → <code>/simulador/</code> · «Planes y precios» (Starter, Pro y Elite · IVA incluido) → <code>/planes/</code> · «Blog» (Artículos para empezar · Sin recomendaciones) → <code>/blog/</code></td>
+</tr>
+<tr>
+<td>Textos destacados</td>
+<td>30 días gratis · Sin permanencia · IVA incluido · Dinero virtual · Sin vender productos · Lecciones de 10 minutos</td>
+</tr>
+<tr>
+<td>Fragmento estructurado</td>
+<td>Tipo «Cursos»: Primeros pasos, Analizar empresas, Construir cartera, Mentalidad del inversor</td>
+</tr>
+<tr>
+<td>Precio</td>
+<td>Starter 9 €/mes · Pro 29 €/mes · Elite 99 €/mes → <code>/planes/</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conexión anuncio → landing</strong>: el mensaje del anuncio se repite en la landing. «30 días gratis» lleva a <code>/prueba/</code>, cuyo H1 es «Solicita tu prueba gratuita de 30 días»; «Simulador de bolsa» lleva a <code>/simulador/</code>, cuyo H1 es «Simulador de bolsa con dinero virtual».</p>
+<h2>7. Presupuesto y escenarios (ESTIMADO)</h2>
+<ul>
+<li><strong>Presupuesto</strong>: 10 €/día × 28 días = <strong>280 €</strong>. Por grupo: AG1 112 €, AG2 84 €, AG3 70 € y AG4 14 €.</li>
+<li><strong>Supuestos</strong>: el CPC no procede de Keyword Planner (pendiente); se usa un rango de 0,50 a 1,20 € como hipótesis de trabajo para términos educativos y comerciales de inversión. La tasa de conversión de la landing (2–6 %) también es un supuesto. <strong>Se sustituirán por los datos de Keyword Planner y, después, por los MEDIDOS.</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Escenario</th>
+<th>CPC</th>
+<th>Clics = 280 € / CPC</th>
+<th>Conversión de la landing</th>
+<th>Solicitudes</th>
+<th>CPL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pesimista</td>
+<td>1,20 €</td>
+<td>233</td>
+<td>2 %</td>
+<td>4,7</td>
+<td>60,0 €</td>
+</tr>
+<tr>
+<td>Base</td>
+<td>0,80 €</td>
+<td>350</td>
+<td>4 %</td>
+<td>14</td>
+<td>20,0 €</td>
+</tr>
+<tr>
+<td>Optimista</td>
+<td>0,50 €</td>
+<td>560</td>
+<td>6 %</td>
+<td>33,6</td>
+<td>8,3 €</td>
+</tr>
+</tbody>
+</table>
+<p>Lectura: con el escenario pesimista se superaría el umbral de 40 € por solicitud y habría que actuar (ver §8). Con el base, la campaña aporta unas 14 solicitudes, más que la meta orgánica de redes (10).</p>
+<h2>8. Criterios de optimización (revisión semanal, cada lunes)</h2>
+<table>
+<thead>
+<tr>
+<th>Señal</th>
+<th>Regla</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Términos de búsqueda irrelevantes</td>
+<td>Cualquier término con intención de asesoramiento, producto o empleo</td>
+<td>Añadir como negativa</td>
+</tr>
+<tr>
+<td>CTR bajo</td>
+<td>CTR &lt; 2 % con ≥ 300 impresiones en una keyword</td>
+<td>Revisar el anuncio; si sigue igual, pausar la keyword</td>
+</tr>
+<tr>
+<td>Sin conversiones</td>
+<td>≥ 100 clics en un grupo y 0 <code>generate_lead</code></td>
+<td>Revisar la landing del grupo (mensaje y formulario) antes de subir la puja</td>
+</tr>
+<tr>
+<td>CPL alto</td>
+<td>CPL &gt; 40 € al cabo de 2 semanas</td>
+<td>Mover presupuesto al grupo con menor CPL; reducir el CPC máximo</td>
+</tr>
+<tr>
+<td>Presupuesto limitado</td>
+<td>Impresiones perdidas por presupuesto &gt; 20 % en el grupo con mejor CPL</td>
+<td>Pasar presupuesto desde el grupo con peor CPL</td>
+</tr>
+<tr>
+<td>Volumen de conversiones</td>
+<td>≥ 15 conversiones en 30 días</td>
+<td>Cambiar a Maximizar conversiones</td>
+</tr>
+</tbody>
+</table>
+<p>Si una tasa no tiene denominador (0 clics o 0 solicitudes), se muestra «sin datos», nunca 0 %.</p></main></body></html>

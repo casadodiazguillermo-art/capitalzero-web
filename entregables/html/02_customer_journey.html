@@ -1,0 +1,134 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Customer journey único · CapitalZero</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+:root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
+h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
+</style></head>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Customer journey único · CapitalZero</h1>
+<p>Las cuatro etapas del PDF (misión 1): descubrimiento, consideración, conversión y relación. Cada canal, pieza y campaña del proyecto cae en una sola etapa y tiene un CTA y un KPI. Los KPI se definen en <a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a>. Responsable: Ruben Retuerta Gamarra.</p>
+<table>
+<thead>
+<tr>
+<th>Etapa</th>
+<th>Pregunta del usuario</th>
+<th>Canal</th>
+<th>Contenido</th>
+<th>CTA</th>
+<th>KPI (evento GA4 o métrica)</th>
+<th>Persona principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Descubrimiento</strong></td>
+<td>«¿Cómo empiezo a invertir? ¿De quién me fío?»</td>
+<td>Instagram y TikTok (orgánico); Google orgánico; SEM grupo «Empezar a invertir»</td>
+<td>Reels «3 errores al empezar», carrusel «Cómo detectar a un finfluencer» (CNMV), artículo de Buffett, Home</td>
+<td>«Haz la lección gratis» → <code>/leccion/</code></td>
+<td>Alcance y visualizaciones (RRSS); sesiones orgánicas; <code>cta_lesson_click</code></td>
+<td>Lucía</td>
+</tr>
+<tr>
+<td><strong>Consideración</strong></td>
+<td>«¿Esto me sirve a mí? ¿Cómo funciona?»</td>
+<td>Blog; simulador; SEM grupo «Simulador de bolsa»; carrusel de las tres carteras</td>
+<td>Artículos de diversificación y del balance; <code>/simulador/</code>; <code>/planes/</code>; asistente de reglas</td>
+<td>«Prueba el simulador» → <code>/simulador/</code>; «Solicita la prueba Pro» → <code>/prueba/?plan=pro</code></td>
+<td><code>simulator_use</code>; <code>cta_simulator_click</code>; <code>cta_trial_click</code>; <code>assistant_question</code></td>
+<td>Daniel</td>
+</tr>
+<tr>
+<td><strong>Conversión</strong></td>
+<td>«¿Qué me cuesta probarlo?»</td>
+<td>Landing <code>/prueba/</code>; SEM grupo «Curso de inversión online»; publicación de tráfico</td>
+<td>Formulario de 30 días gratis, planes con IVA incluido, «qué pasa después»</td>
+<td>«Solicitar mi prueba»</td>
+<td><strong><code>generate_lead</code></strong> (conversión principal: solicitud válida de prueba enviada en demo); tasa de conversión de la landing</td>
+<td>Daniel y Marta</td>
+</tr>
+<tr>
+<td><strong>Relación</strong></td>
+<td>«¿Y ahora qué hago?»</td>
+<td><code>/prueba/gracias/</code>; email de bienvenida y secuencia de nurturing; comunidad (Instagram, desafío mensual)</td>
+<td>Primera tarea de 10 minutos, lección, simulador, aviso antes del día 30</td>
+<td>«Haz tu primera tarea» → <code>/leccion/</code></td>
+<td>Clics del email (UTM <code>utm_medium=email</code>); participación en el desafío; (versión real) activación y retención</td>
+<td>Todas</td>
+</tr>
+</tbody>
+</table>
+<h2>Cómo se conectan las piezas</h2>
+<pre><code>Instagram / TikTok / Google (SEO) / Google Ads
+        │  UTM por pieza y anuncio
+        ▼
+Descubrimiento: Home, artículo de Buffett, lección gratis ──► cta_lesson_click
+        ▼
+Consideración: artículos de diversificación y balance, simulador, planes ──► simulator_use, cta_trial_click
+        ▼
+Conversión: /prueba/ (formulario) ──► /prueba/gracias/ ──► generate_lead (una vez)
+        ▼
+Relación: email de bienvenida (día 0) → recordatorios (días 3, 7 y 25) → desafío mensual
+</code></pre>
+<h2>Contenido por etapa y artículo (decisión del keyword map)</h2>
+<table>
+<thead>
+<tr>
+<th>Contenido</th>
+<th>Etapa</th>
+<th>Pilar</th>
+<th>Keyword</th>
+<th>CTA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/blog/buffett/</code></td>
+<td>Descubrimiento</td>
+<td>Mentalidad del inversor</td>
+<td>lecciones de Warren Buffett</td>
+<td><code>/leccion/</code></td>
+</tr>
+<tr>
+<td><code>/leccion/</code></td>
+<td>Descubrimiento → Consideración</td>
+<td>Primeros pasos y riesgo</td>
+<td>peor caída (drawdown)</td>
+<td><code>/simulador/</code> y prueba</td>
+</tr>
+<tr>
+<td><code>/blog/diversificacion/</code></td>
+<td>Consideración</td>
+<td>Construir cartera</td>
+<td>cómo diversificar una cartera de inversión</td>
+<td><code>/simulador/</code></td>
+</tr>
+<tr>
+<td><code>/blog/balance/</code></td>
+<td>Consideración</td>
+<td>Analizar empresas</td>
+<td>cómo analizar el balance de una empresa</td>
+<td><code>/prueba/?plan=pro</code></td>
+</tr>
+<tr>
+<td><code>/simulador/</code></td>
+<td>Consideración</td>
+<td>Construir cartera</td>
+<td>simulador de bolsa con dinero virtual</td>
+<td><code>/prueba/</code></td>
+</tr>
+<tr>
+<td><code>/planes/</code> y <code>/prueba/</code></td>
+<td>Conversión</td>
+<td>—</td>
+<td>(marca) prueba gratuita</td>
+<td>Solicitar prueba</td>
+</tr>
+</tbody>
+</table></main></body></html>

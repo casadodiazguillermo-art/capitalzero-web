@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Portfolio CapitalZero</title>
+<link rel="stylesheet" href="/assets/fonts/fuentes.css">
+<style>
+@page { size: A4; margin: 0; }
+:root { --night:#06182a; --deep:#0c2338; --ink:#0c2338; --sand:#f4e3d1; --paper:#fbf8f4; --teal:#17a2b8; --teal-l:#4cc7da; --gold:#c98f4f; --coral:#d9603e; --mute:#5b6b7a; --line:#ddd5ca; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Archivo, system-ui, sans-serif; color: var(--ink); background: #888; font-size: 10.2pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; height: 297mm; background: var(--paper); margin: 0 auto 8mm; padding: 15mm 15mm 14mm; position: relative; overflow: hidden; page-break-after: always; break-after: page; }
+@media print { body { background: none; } .page { margin: 0; } }
+.page:last-child { page-break-after: auto; }
+.kicker { font-family: 'IBM Plex Mono', monospace; font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: 3mm; }
+h1 { font-size: 30pt; font-stretch: 72%; font-weight: 850; line-height: .95; margin-bottom: 4mm; }
+h2 { font-size: 19pt; font-stretch: 75%; font-weight: 800; line-height: 1.02; margin-bottom: 3mm; }
+h3 { font-size: 11pt; font-weight: 800; margin: 3.5mm 0 1.5mm; }
+p { margin-bottom: 2mm; }
+.lede { font-size: 11.5pt; color: #2b3e50; margin-bottom: 4mm; }
+.foot { position: absolute; left: 15mm; right: 15mm; bottom: 7mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: var(--mute); border-top: 1px solid var(--line); padding-top: 2mm; }
+table { width: 100%; border-collapse: collapse; font-size: 8.4pt; margin: 2mm 0 3mm; }
+th, td { border: 1px solid var(--line); padding: 1.3mm 1.8mm; text-align: left; vertical-align: top; }
+th { background: var(--deep); color: var(--sand); font-weight: 700; }
+td b { font-weight: 800; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+.cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 3mm; padding: 3.5mm 4mm; }
+.card h3 { margin-top: 0; }
+.tag { display: inline-block; font-family: 'IBM Plex Mono', monospace; font-size: 6.8pt; padding: .4mm 1.6mm; border-radius: 1mm; font-weight: 500; letter-spacing: .04em; vertical-align: middle; }
+.V { background: #d7f0f4; color: #0b5d6b; } .M { background: #dfe9d4; color: #2f5d1a; } .E { background: #f6e6cf; color: #7a4b12; } .HI { background: #ece2f3; color: #5a2d78; } .PD { background: #eee; color: #555; }
+.st { font-weight: 800; font-size: 8pt; }
+.pub { color: #2f5d1a; } .listo { color: #0b5d6b; } .pend { color: #a3472a; }
+img { display: block; max-width: 100%; }
+.shot { border: 1px solid var(--line); border-radius: 2mm; }
+.note { font-size: 8pt; color: var(--mute); }
+.big { font-family: 'IBM Plex Mono', monospace; font-size: 24pt; font-weight: 500; color: var(--teal); line-height: 1; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 3mm 0; }
+.kpis .card { padding: 3mm; } .kpis p { font-size: 8pt; margin: 1mm 0 0; color: var(--mute); }
+.flow { display: flex; gap: 2mm; align-items: stretch; margin: 3mm 0; }
+.flow div { flex: 1; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--teal); border-radius: 2mm; padding: 2.5mm; font-size: 8pt; }
+.flow b { display: block; font-size: 9pt; margin-bottom: 1mm; }
+.arrow { flex: 0 0 auto !important; border: none !important; background: none !important; align-self: center; font-size: 14pt; color: var(--teal); padding: 0 !important; }
+ul.clean { list-style: none; } ul.clean li { padding: .8mm 0; border-bottom: 1px dotted var(--line); }
+ul.dots { padding-left: 4.5mm; } ul.dots li { margin-bottom: 1mm; }
+a { color: var(--teal); text-decoration: none; }
+.cover { background: var(--night); color: var(--sand); padding: 22mm 18mm; }
+.cover h1 { font-size: 58pt; color: var(--sand); margin-top: 38mm; }
+.cover h1 span { color: var(--teal-l); }
+.cover .lede { color: #cdb9a4; font-size: 14pt; max-width: 150mm; }
+.cover .meta { position: absolute; left: 18mm; right: 18mm; bottom: 22mm; font-size: 10pt; color: #cdb9a4; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+.cover .meta b { color: var(--sand); display: block; font-size: 8pt; letter-spacing: .12em; text-transform: uppercase; font-family: 'IBM Plex Mono', monospace; margin-bottom: 1mm; }
+.cover .logo { font-weight: 850; font-stretch: 75%; font-size: 22pt; } .cover .logo span { color: var(--teal-l); }
+.toc td:first-child { width: 9mm; font-family: 'IBM Plex Mono', monospace; color: var(--teal); }
+.small td, .small th { font-size: 7.8pt; padding: 1mm 1.5mm; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada -->
+<section class="page cover">
+  <div class="logo">Capital<span>Zero</span></div>
+  <h1>Aprende a invertir antes de arriesgar tu <span>primer euro</span>.</h1>
+  <p class="lede">Portfolio estratégico del Digital Launch Challenge: marca, cliente, web, SEO, contenidos, redes, SEM, conversión, medición e imprevisto de una escuela de inversión online para jóvenes.</p>
+  <div class="meta">
+    <div><b>Equipo</b>Ruben Retuerta Gamarra · Estrategia<br>Guillermo Casado Diaz · Web y SEO<br>Pol Sanabria Gris · Contenidos y redes<br>Manuel Flores Clemente · Medios y analítica</div>
+    <div><b>Asignatura</b>Marketing Digital · Grado en Business Analytics<br>UNIE Universidad · Curso 2026/2027<br>Dr. José Manuel Martín Herrero<br><b style="margin-top:3mm">Web</b>capital-zero.netlify.app · Versión del 02/12/2026</div>
+  </div>
+</section>
+
+<!-- 2 · Índice y cómo leer -->
+<section class="page">
+  <div class="kicker">Índice</div>
+  <h2>Qué hay en este portfolio y dónde está el detalle</h2>
+  <p class="lede">Este documento resume y defiende las decisiones. El detalle está en los anexos, que no cuentan para el límite de 15 páginas. Todos se abren desde <a href="https://capital-zero.netlify.app/entregables/html/">capital-zero.netlify.app/entregables/html/</a> (tras publicar la rama) y están en la carpeta <code>entregables/</code> del repositorio.</p>
+  <table class="toc">
+    <tr><th>Pág.</th><th>Sección</th><th>Misión · entregable</th><th>Anexo</th></tr>
+    <tr><td>3</td><td>Marca, propuesta de valor y competencia</td><td>M0 · 01</td><td><a href="https://capital-zero.netlify.app/entregables/html/01_dossier_hito_A.html">01 Dossier del Hito A</a></td></tr>
+    <tr><td>4</td><td>Cliente: segmentos, personas y evidencias</td><td>M1 · 01</td><td><a href="https://capital-zero.netlify.app/entregables/html/01_dossier_hito_A.html">01 Dossier</a></td></tr>
+    <tr><td>5</td><td>Customer journey único</td><td>M1 · 01</td><td><a href="https://capital-zero.netlify.app/entregables/html/02_customer_journey.html">02 Customer journey</a></td></tr>
+    <tr><td>6</td><td>Web y UX: mapa y cinco decisiones</td><td>M2 · 02</td><td><a href="https://capital-zero.netlify.app/entregables/html/03_web_ux.html">03 Web y UX</a></td></tr>
+    <tr><td>7</td><td>SEO: keyword map y auditoría antes/después</td><td>M3 · 07</td><td><a href="https://capital-zero.netlify.app/entregables/html/04_seo.html">04 SEO</a></td></tr>
+    <tr><td>8</td><td>Blog: pilares y fichas SEO</td><td>M4 · 03</td><td><a href="https://capital-zero.netlify.app/entregables/html/04_seo.html">04 SEO §4</a></td></tr>
+    <tr><td>9</td><td>Social Media Pack</td><td>M5 · 04</td><td><a href="https://capital-zero.netlify.app/entregables/html/05_contenidos_y_social.html">05 Contenidos y redes</a></td></tr>
+    <tr><td>10</td><td>Paid Media / SEM</td><td>M6 · 05</td><td><a href="https://capital-zero.netlify.app/entregables/html/06_sem.html">06 SEM</a></td></tr>
+    <tr><td>11</td><td>Conversión y seguimiento</td><td>M7 · 06</td><td><a href="https://capital-zero.netlify.app/entregables/html/07_conversion.html">07 Conversión</a></td></tr>
+    <tr><td>12</td><td>Medición, dashboard y decisiones</td><td>M8 · 08</td><td><a href="https://capital-zero.netlify.app/entregables/html/08_medicion_dashboard.html">08 Medición</a> · <a href="https://capital-zero.netlify.app/entregables/dashboard_capitalzero.xlsx">Dashboard (Excel)</a></td></tr>
+    <tr><td>13</td><td>Imprevisto y diario de herramientas</td><td>M9 · 09</td><td><a href="https://capital-zero.netlify.app/entregables/html/10_mision9_plantilla.html">10 Misión 9</a> · <a href="https://capital-zero.netlify.app/entregables/html/09_diario_herramientas.html">09 Diario</a></td></tr>
+    <tr><td>14</td><td>Matriz final: hitos A–E y 10 criterios</td><td>Todas</td><td><a href="https://capital-zero.netlify.app/entregables/html/00_matriz_requisitos.html">00 Matriz de requisitos</a></td></tr>
+    <tr><td>15</td><td>Uso de IA, pendientes y defensa</td><td>10</td><td><a href="https://capital-zero.netlify.app/entregables/html/12_uso_ia.html">12 Uso de IA</a> · <a href="https://capital-zero.netlify.app/entregables/html/11_defensa.html">11 Defensa</a></td></tr>
+  </table>
+  <div class="cols">
+    <div class="card"><h3>Etiquetas de cada dato</h3>
+      <p><span class="tag V">VERIFICADO</span> comprobado en la fuente original, con URL y fecha.</p>
+      <p><span class="tag M">MEDIDO</span> observado, con fuente, fecha y contexto; indica si es <b>prueba técnica</b> o <b>campaña</b>.</p>
+      <p><span class="tag E">ESTIMADO</span> cálculo con supuesto explícito.</p>
+      <p><span class="tag HI">HIPÓTESIS</span> decisión de diseño o meta por validar.</p>
+      <p class="note">Responden a la misión 8: distinguir datos reales y datos objetivo o estimados.</p></div>
+    <div class="card"><h3>Estado de cada requisito</h3>
+      <p><span class="st pub">Publicado</span>: visible hoy en la URL.</p>
+      <p><span class="st listo">Listo para aplicar</span>: hecho y probado en la rama <code>cierre-proyecto</code>; se publica al fusionar en <code>main</code>.</p>
+      <p><span class="st pend">Pendiente</span>: necesita una cuenta con login, una decisión del equipo o el imprevisto oficial.</p>
+      <p class="note"><b>Regla del proyecto</b>: no inventamos fuentes, volúmenes, resultados de encuesta ni de campaña. Si falta un dato, se escribe «pendiente» y se dice qué hace falta.</p></div>
+  </div>
+  <div class="foot"><span>CapitalZero · Portfolio</span><span>2</span></div>
+</section>
+
+<!-- 3 · Marca -->
+<section class="page">
+  <div class="kicker">Misión 0 · Construye la marca</div>
+  <h2>Una escuela que te deja equivocarte gratis</h2>
+  <div class="cols">
+    <div>
+      <h3>Producto (94 palabras)</h3>
+      <p>CapitalZero es una escuela de inversión online para jóvenes de toda España. Enseña a invertir a largo plazo con lecciones de 10 minutos, un simulador de cartera con dinero virtual sobre empresas reales y una comparación mensual con el S&amp;P 500 que pone el riesgo junto a la rentabilidad. Hay tres planes: Starter (9 €/mes), Pro (29 €/mes) y Elite (99 €/mes, con tutoría formativa individual), todos con 30 días de prueba y sin permanencia. Es formación, no asesoramiento: nunca dice qué comprar o vender, no vende productos financieros y solo ingresa por suscripciones.</p>
+      <h3>Propuesta de valor</h3>
+      <p>Para jóvenes que quieren invertir pero no saben por dónde empezar ni de quién fiarse: aprendes en píldoras de 10 minutos, practicas con dinero virtual y te mides cada mes con el S&amp;P 500, sin que nadie te venda un producto.</p>
+      <h3>USP</h3>
+      <p><b>Práctica con cartera virtual + comparación mensual con un índice</b>, con la peor caída siempre al lado de la rentabilidad. Ninguno de los dos competidores lo ofrece en las páginas revisadas.</p>
+    </div>
+    <div>
+      <h3>Identidad visual</h3>
+      <div class="card" style="background:#06182a;color:#f4e3d1;border:none">
+        <div style="font-weight:850;font-stretch:75%;font-size:26pt">Capital<span style="color:#4cc7da">Zero</span></div>
+        <div style="display:flex;gap:2mm;margin:3mm 0">
+          <span style="flex:1;height:12mm;background:#06182a;border:1px solid #33506b;border-radius:1.5mm"></span><span style="flex:1;height:12mm;background:#0c2338;border-radius:1.5mm"></span><span style="flex:1;height:12mm;background:#f4e3d1;border-radius:1.5mm"></span><span style="flex:1;height:12mm;background:#4cc7da;border-radius:1.5mm"></span><span style="flex:1;height:12mm;background:#e0b787;border-radius:1.5mm"></span><span style="flex:1;height:12mm;background:#f08a6c;border-radius:1.5mm"></span>
+        </div>
+        <p style="font-size:8pt;color:#cdb9a4">Noche · Profundo · Arena · Turquesa (acción) · Oro (acento) · Coral (caídas). Archivo (titulares y texto) e <span style="font-family:'IBM Plex Mono'">IBM Plex Mono</span> (cifras), licencia OFL y autoalojadas. Contraste arena sobre noche: 14,3:1.</p>
+      </div>
+      <h3>Tono</h3>
+      <p>Claro, directo, sin hype. Cada cifra con su riesgo al lado. Lo que nunca decimos: qué comprar o vender, recomendaciones personalizadas ni promesas de rentabilidad.</p>
+    </div>
+  </div>
+  <h3>Dos competidores <span class="tag V">VERIFICADO 02/12/2026</span></h3>
+  <table>
+    <tr><th></th><th>Value School (directo)</th><th>Finanzas para Todos (sustituto gratuito)</th><th>CapitalZero</th></tr>
+    <tr><td><b>Oferta</b></td><td>Cursos de 90 a 680 € y eventos gratuitos; Summer Summit 2026 online, 125 €</td><td>Plan público de la CNMV, el BdE y el Ministerio: gratuito, calculadoras, guías, curso de criptoactivos (180 min)</td><td>Suscripción de 9, 29 o 99 €/mes con 30 días gratis</td></tr>
+    <tr><td><b>Jóvenes</b></td><td>Becas Summit 2023 (máx. 70 jóvenes de 18–25); Value4Young para escolares</td><td>Programa y concurso escolar</td><td>Núcleo 18–27 años</td></tr>
+    <tr><td><b>Práctica</b></td><td>No aparece simulador ni cartera virtual</td><td>Calculadoras de finanzas personales; sin simulador de bolsa</td><td><b>Simulador con dinero virtual y S&amp;P 500</b></td></tr>
+    <tr><td><b>SEO on-page</b></td><td>Sin meta description; varios H1 por página</td><td>Sin meta description; trabaja «cómo invertir mi dinero»</td><td>Title y meta por keyword</td></tr>
+  </table>
+  <p class="note"><b>Precio</b>: Starter (9 €/mes) entra por debajo del curso más barato de Value School (90 €) y se prueba gratis; la disposición a pagar es <span class="tag HI">HIPÓTESIS</span> a validar con la encuesta (pregunta 8). Fuentes en <code>evidencias/fuentes/</code>.</p>
+  <div class="foot"><span>CapitalZero · Misión 0 · Responsable: Ruben Retuerta Gamarra</span><span>3</span></div>
+</section>
+
+<!-- 4 · Cliente -->
+<section class="page">
+  <div class="kicker">Misión 1 · Encuentra a tu cliente</div>
+  <h2>Mucho interés, poco conocimiento y muchos gurús</h2>
+  <div class="kpis">
+    <div class="card"><div class="big">42 %</div><p>de jóvenes de 18–30 con interés muy elevado por invertir; solo el 12 % se ve con conocimientos muy altos. Santander, 2/10/2026 <span class="tag V">VERIFICADO</span></p></div>
+    <div class="card"><div class="big">50 %</div><p>de 18–34 años acierta la pregunta de diversificación; 44 % la de interés compuesto. BdE, ECF 2021 <span class="tag V">VERIFICADO</span></p></div>
+    <div class="card"><div class="big">≈10 %</div><p>de unos 100 finfluencers revisados con incumplimientos o posible asesoramiento sin autorización. CNMV, 9/04/2026 <span class="tag V">VERIFICADO</span></p></div>
+    <div class="card"><div class="big">0</div><p>simuladores de bolsa en las páginas revisadas de los dos competidores <span class="tag V">VERIFICADO</span></p></div>
+  </div>
+  <h3>Público y personas <span class="tag HI">HIPÓTESIS</span></h3>
+  <p>18–27 años en España, con interés en invertir y poco conocimiento. Tres personas de diseño (no testimonios):</p>
+  <table>
+    <tr><th></th><th>Lucía, 20 · Starter</th><th>Daniel, 25 · Pro</th><th>Marta, 27 · Elite</th></tr>
+    <tr><td><b>Objetivo</b></td><td>Entender lo básico y montar su primera cartera</td><td>Valorar empresas y saber si bate al índice</td><td>Estrategia de largo plazo con criterio propio</td></tr>
+    <tr><td><b>Frenos</b></td><td>Miedo a perder sus 1.500 €; precio; no sabe de quién fiarse</td><td>Perdió un 30 % siguiendo a un influencer</td><td>Poco tiempo; teme la venta encubierta</td></tr>
+    <tr><td><b>Digital</b></td><td>TikTok e Instagram a diario; busca «cómo empezar a invertir»</td><td>YouTube largo, foros, X; compara herramientas</td><td>LinkedIn, newsletters, pódcast; Google en el móvil</td></tr>
+    <tr><td><b>Mensaje</b></td><td>«Equivócate aquí, donde es gratis»</td><td>«Mídete con el S&amp;P 500, sin que nadie te venda nada»</td><td>«Tutoría formativa sobre tus ejercicios y tu cartera virtual»</td></tr>
+  </table>
+  <h3>Evidencias que cambiaron decisiones</h3>
+  <table class="small">
+    <tr><th>Evidencia</th><th>Decisión</th></tr>
+    <tr><td>ECF: solo la mitad acierta diversificación</td><td>Artículo de diversificación en Consideración; simulador centrado en la peor caída. Se retiró un «19 %» que no estaba en el informe</td></tr>
+    <tr><td>CNMV: finfluencers con incumplimientos</td><td>Posicionamiento «formación, no asesoramiento»; asistente que rechaza «qué comprar»; carrusel P2; persona Daniel</td></tr>
+    <tr><td>Santander: brecha interés–conocimiento</td><td>Promesa «aprende antes de arriesgar» y foco en jóvenes</td></tr>
+    <tr><td>Competencia sin simulador; sustituto gratuito con autoridad</td><td>USP del simulador; contenido gratuito como puerta de entrada; se cobra la práctica guiada</td></tr>
+  </table>
+  <p class="note"><b>Pendiente</b>: Google Trends (captura con España y 12 meses) y encuesta de 10 preguntas (instrumento listo en el dossier §6; sin respuestas no hay resultados).</p>
+  <div class="foot"><span>CapitalZero · Misión 1</span><span>4</span></div>
+</section>
+
+<!-- 5 · Journey -->
+<section class="page">
+  <div class="kicker">Misión 1 · Customer journey único</div>
+  <h2>Cada pieza, en una etapa y con un CTA medido</h2>
+  <div class="flow">
+    <div><b>Descubrimiento</b>Instagram, TikTok, Google orgánico, SEM «aprender a invertir».<br>Reels, carrusel finfluencers, artículo de Buffett, Home.<br><b style="margin-top:2mm">CTA</b>Lección gratis<br><b style="margin-top:2mm">KPI</b>alcance, sesiones, <code>cta_lesson_click</code></div>
+    <div class="arrow">→</div>
+    <div><b>Consideración</b>Blog, simulador, planes, SEM «simulador de bolsa».<br>Artículos de diversificación y balance; asistente.<br><b style="margin-top:2mm">CTA</b>Prueba el simulador · Solicita la prueba Pro<br><b style="margin-top:2mm">KPI</b><code>simulator_use</code>, <code>cta_trial_click</code></div>
+    <div class="arrow">→</div>
+    <div><b>Conversión</b>Landing <code>/prueba/</code>; SEM «curso de inversión online»; story P6.<br>30 días gratis, precios con IVA.<br><b style="margin-top:2mm">CTA</b>Solicitar mi prueba<br><b style="margin-top:2mm">KPI</b><b style="display:inline"><code>generate_lead</code></b>, conversión de la landing</div>
+    <div class="arrow">→</div>
+    <div><b>Relación</b><code>/prueba/gracias/</code>, email días 0, 3, 7 y 25, desafío mensual.<br><b style="margin-top:2mm">CTA</b>Haz tu primera tarea (10 min)<br><b style="margin-top:2mm">KPI</b>clics de email (UTM), participación</div>
+  </div>
+  <h3>Contenido por etapa (decisión del keyword map)</h3>
+  <table>
+    <tr><th>Contenido</th><th>Etapa</th><th>Pilar</th><th>Keyword</th><th>CTA → evento</th></tr>
+    <tr><td><code>/blog/buffett/</code></td><td>Descubrimiento</td><td>Mentalidad del inversor</td><td>lecciones de Warren Buffett</td><td>Lección → <code>cta_lesson_click</code></td></tr>
+    <tr><td><code>/leccion/</code></td><td>Descubrimiento</td><td>Primeros pasos y riesgo</td><td>peor caída (drawdown)</td><td>Simulador y prueba</td></tr>
+    <tr><td><code>/blog/diversificacion/</code></td><td>Consideración</td><td>Construir cartera</td><td>cómo diversificar una cartera de inversión</td><td>Simulador → <code>cta_simulator_click</code></td></tr>
+    <tr><td><code>/blog/balance/</code></td><td>Consideración</td><td>Analizar empresas</td><td>cómo analizar el balance de una empresa</td><td>Prueba Pro → <code>cta_trial_click</code></td></tr>
+    <tr><td><code>/simulador/</code></td><td>Consideración</td><td>Construir cartera</td><td>simulador de bolsa</td><td>Prueba → <code>cta_trial_click</code></td></tr>
+    <tr><td><code>/prueba/</code> → <code>/prueba/gracias/</code></td><td>Conversión</td><td>—</td><td>prueba gratuita</td><td><code>generate_lead</code> (una vez)</td></tr>
+  </table>
+  <div class="cols" style="margin-top:3mm">
+    <div class="card"><h3>Por qué un único journey</h3><p>El PDF pide que cada canal forme parte del mismo recorrido. Las UTM (<code>utm_medium</code> social, cpc o email; <code>utm_content</code> = ID de pieza o grupo) permiten atribuir cada solicitud a su origen en GA4.</p></div>
+    <div class="card"><h3>Una sola conversión principal</h3><p><b>Solicitud válida de prueba enviada en la demo</b> = <code>generate_lead</code>. Es la misma para SEO, redes, SEM y el dashboard. Las demás son microconversiones de apoyo.</p></div>
+  </div>
+  <div class="foot"><span>CapitalZero · Customer journey · Responsable: Ruben Retuerta Gamarra</span><span>5</span></div>
+</section>
+
+<!-- 6 · Web -->
+<section class="page">
+  <div class="kicker">Misión 2 · Construye tu casa digital</div>
+  <h2>De una Home tapada por el chat a una web que se recorre</h2>
+  <div class="cols" style="grid-template-columns:1.15fr 1fr">
+    <div>
+      <h3>Mapa web</h3>
+<pre style="font-family:'IBM Plex Mono',monospace;font-size:7.6pt;line-height:1.45;background:#fff;border:1px solid var(--line);border-radius:2mm;padding:3mm">/  Home · «cómo empezar a invertir»
+├── /simulador/   producto
+├── /planes/      producto: Starter, Pro, Elite
+├── /prueba/      landing → /prueba/gracias/
+├── /leccion/     lección gratis «La peor caída»
+├── /blog/        4 pilares
+│   ├── /blog/buffett/
+│   ├── /blog/diversificacion/
+│   └── /blog/balance/
+├── /quienes-somos/  equipo y #contacto
+└── /legal/ aviso · privacidad · condiciones · cookies</pre>
+      <table class="small">
+        <tr><th>Decisión</th><th>Comprobación <span class="tag M">MEDIDO</span></th></tr>
+        <tr><td>1. Asistente cerrado al cargar; H1 sin animación</td><td>E2E móvil OK</td></tr>
+        <tr><td>2. Menú móvil de 44 px sin mover la cabecera</td><td>Sin scroll horizontal 320–768 px</td></tr>
+        <tr><td>3. Anclas que no tapan el titular</td><td>Menú 65 px; titular a 218 px</td></tr>
+        <tr><td>4. Formulario con errores accesibles</td><td>Foco en el resumen; <code>aria-invalid</code></td></tr>
+        <tr><td>5. Asistente de reglas sin asesoramiento</td><td>19/19 pruebas</td></tr>
+      </table>
+      <table class="small">
+        <tr><th>Lighthouse móvil</th><th>Rend.</th><th>LCP</th><th>Accesib.</th></tr>
+        <tr><td>URL publicada, antes (3 pasadas)</td><td>58</td><td>3,0 s</td><td>—</td></tr>
+        <tr><td>Home, rama final (local)</td><td>94</td><td>2,48 s</td><td>100</td></tr>
+        <tr><td>Artículo, antes → después (local)</td><td>91 → 98</td><td>3,37 → 2,10 s</td><td>96 → 100</td></tr>
+      </table>
+      <p class="note"><span class="tag M">MEDIDO</span> prueba técnica, 02/12/2026, mediana de 3. Locales sin compresión. Referencia del profesor: 65 y 5,6 s. Pendiente: repetir en la URL publicada.</p>
+    </div>
+    <div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm">
+        <figure><img class="shot" src="../evidencias/partida/home_movil.png" alt="Home publicada en móvil antes de los cambios, con el asistente abierto tapando el contenido" style="height:88mm;width:100%;object-fit:cover;object-position:top"><figcaption class="note">Antes: el chat tapa la Home en móvil</figcaption></figure>
+        <figure><img class="shot" src="../evidencias/e2e_local/ux1_home_movil.png" alt="Home en móvil tras los cambios, con el titular y dos botones visibles" style="height:88mm;width:100%;object-fit:cover;object-position:top"><figcaption class="note">Después: titular, menú y dos CTA</figcaption></figure>
+        <figure><img class="shot" src="../evidencias/e2e_local/ux1b_menu_movil.png" alt="Menú móvil abierto" style="height:62mm;width:100%;object-fit:cover;object-position:top"><figcaption class="note">Menú móvil</figcaption></figure>
+        <figure><img class="shot" src="../evidencias/e2e_local/ux3_landing_errores.png" alt="Formulario de la landing con resumen de errores" style="height:62mm;width:100%;object-fit:cover;object-position:left top"><figcaption class="note">Errores accesibles en la landing</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>CapitalZero · Misión 2 · Responsable: Guillermo Casado Diaz</span><span>6</span></div>
+</section>
+
+<!-- 7 · SEO -->
+<section class="page">
+  <div class="kicker">Misión 3 · Haz que Google te encuentre</div>
+  <h2>Una keyword por URL y optimizaciones aplicadas, no solo explicadas</h2>
+  <table class="small">
+    <tr><th>URL</th><th>Keyword principal</th><th>Intención · etapa</th><th>Title</th></tr>
+    <tr><td><code>/</code></td><td>cómo empezar a invertir</td><td>Informacional · Descubrimiento</td><td>Cómo empezar a invertir desde cero · CapitalZero</td></tr>
+    <tr><td><code>/simulador/</code></td><td>simulador de bolsa</td><td>Comercial · Consideración</td><td>Simulador de bolsa con dinero virtual (demo) · CapitalZero</td></tr>
+    <tr><td><code>/blog/</code></td><td>aprender a invertir</td><td>Informacional · Descubrimiento</td><td>Blog para aprender a invertir desde cero · CapitalZero</td></tr>
+    <tr><td><code>/blog/diversificacion/</code></td><td>cómo diversificar una cartera de inversión</td><td>Informacional · Consideración</td><td>Cómo diversificar una cartera de inversión · CapitalZero</td></tr>
+    <tr><td><code>/blog/balance/</code></td><td>cómo analizar el balance de una empresa</td><td>Informacional · Consideración</td><td>Cómo analizar el balance de una empresa · CapitalZero</td></tr>
+    <tr><td><code>/blog/buffett/</code></td><td>lecciones de Warren Buffett</td><td>Informacional · Descubrimiento</td><td>Warren Buffett: 10 lecciones de inversión · CapitalZero</td></tr>
+    <tr><td><code>/leccion/</code></td><td>peor caída (drawdown)</td><td>Informacional · Descubrimiento</td><td>Peor caída (drawdown): lección gratis · CapitalZero</td></tr>
+  </table>
+  <p class="note"><b>Sin volúmenes</b>: Keyword Planner, Trends y Ubersuggest requieren login (pendiente del equipo). Intención y prioridad son <span class="tag HI">HIPÓTESIS</span>. Diccionario completo con 15 keywords y negativas en el anexo 04.</p>
+  <h3>Auditoría antes → después <span class="tag M">MEDIDO</span> <span class="note">(script reproducible <code>tools/auditoria_seo.py</code>)</span></h3>
+  <table class="small">
+    <tr><th>Ruta</th><th>Antes (web publicada, 02/12/2026)</th><th>Después (rama)</th></tr>
+    <tr><td><code>/</code></td><td>Title sin keyword; canonical relativa; <code>og:url</code> con otro dominio; FAQPage; GTM + Google Fonts</td><td>Title con keyword; canonical absoluta; <code>og:url</code> correcto; sin FAQPage, GTM ni Google Fonts</td></tr>
+    <tr><td><code>/simulador/</code>, <code>/blog/</code>, <code>/planes/</code>, <code>/prueba/</code></td><td><b>404</b></td><td>200 con title, meta y canonical propios</td></tr>
+    <tr><td>Artículos y lección</td><td>Meta de 164–176 caracteres (se cortan); title de la lección sin keyword</td><td>Meta de 142–152 con la keyword al inicio; title con «peor caída»</td></tr>
+    <tr><td>Todo el sitio</td><td>Enlaces a páginas inexistentes; sitemap con dominio antiguo</td><td>0 enlaces internos rotos; sitemap y robots correctos</td></tr>
+    <tr><td>Lighthouse SEO (Home)</td><td>92 (enlace «Más información» no descriptivo)</td><td>100</td></tr>
+  </table>
+  <div class="cols">
+    <div class="card"><h3>Qué trabajan los competidores <span class="tag V">VERIFICADO</span></h3><p>Análisis on-page (title, meta, H1): Value School trabaja análisis de empresas («Cómo saber si una acción está cara o barata») sin meta descriptions; Finanzas para Todos tiene autoridad institucional en «cómo invertir mi dinero».</p><p><b>Decisión</b>: priorizar «simulador de bolsa» y las keywords de Consideración, donde ninguno tiene página específica en lo revisado.</p></div>
+    <div class="card"><h3>Revisión técnica</h3><ul class="dots"><li>Velocidad: fuentes autoalojadas, scripts diferidos, escena 3D diferida.</li><li>Duplicidades: canonical absoluta; GA4 de 3 a 1 <code>page_view</code> por carga.</li><li>Errores: 404 corregidos; imágenes WebP con alt.</li><li>Autoría: JSON-LD <code>Person</code> en los artículos.</li></ul></div>
+  </div>
+  <div class="foot"><span>CapitalZero · Misión 3 · Responsable: Guillermo Casado Diaz</span><span>7</span></div>
+</section>
+
+<!-- 8 · Blog -->
+<section class="page">
+  <div class="kicker">Misión 4 · Conviértete en editor</div>
+  <h2>Tres artículos publicados, cada uno con su keyword, su etapa y su CTA</h2>
+  <div class="cols3">
+    <div class="card"><h3>Primeros pasos y riesgo</h3><p>Qué es invertir, colchón previo, peor caída. Lección gratis. Persona: Lucía.</p></div>
+    <div class="card"><h3>Analizar empresas</h3><p>Balance, ratios y cuentas. Persona: Daniel.</p></div>
+    <div class="card"><h3>Construir cartera · Mentalidad</h3><p>Diversificación y comparación con el índice; grandes inversores y cómo detectar promesas.</p></div>
+  </div>
+  <div class="cols" style="margin-top:3mm">
+    <div>
+      <h3>Ficha SEO 1 · Diversificación</h3>
+      <table class="small">
+        <tr><td><b>Keyword</b></td><td>cómo diversificar una cartera de inversión</td></tr>
+        <tr><td><b>Etapa · persona</b></td><td>Consideración · Daniel</td></tr>
+        <tr><td><b>Title (56)</b></td><td>Cómo diversificar una cartera de inversión · CapitalZero</td></tr>
+        <tr><td><b>Meta (152)</b></td><td>Cómo diversificar una cartera de inversión: qué riesgo elimina y cuál no, los 5 tipos de diversificación y 3 carteras para practicar con dinero virtual.</td></tr>
+        <tr><td><b>H1 · H2</b></td><td>H1 = keyword · 7 H2 (riesgo, tipos, construcción, ejemplos, errores…)</td></tr>
+        <tr><td><b>Extensión</b></td><td>≈1.540 palabras</td></tr>
+        <tr><td><b>Enlaces</b></td><td>Simulador, lección y otros artículos; ECF del BdE y CNMV</td></tr>
+        <tr><td><b>Imagen</b></td><td>Gráfico WebP con alt con las cifras (datos simulados)</td></tr>
+        <tr><td><b>CTA</b></td><td>Simulador → <code>cta_simulator_click</code></td></tr>
+        <tr><td><b>Autor</b></td><td>Pol Sanabria Gris (JSON-LD Person)</td></tr>
+      </table>
+    </div>
+    <div>
+      <h3>Ficha SEO 2 · Balance</h3>
+      <table class="small">
+        <tr><td><b>Keyword</b></td><td>cómo analizar el balance de una empresa</td></tr>
+        <tr><td><b>Etapa · persona</b></td><td>Consideración → Conversión · Daniel</td></tr>
+        <tr><td><b>Title (53)</b></td><td>Cómo analizar el balance de una empresa · CapitalZero</td></tr>
+        <tr><td><b>Meta (151)</b></td><td>Cómo analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios clave (liquidez, deuda, solvencia y ROE) y un ejemplo resuelto.</td></tr>
+        <tr><td><b>H1 · H2</b></td><td>H1 = keyword · 7 H2 (estructura, ratios, ejemplo, errores, checklist…)</td></tr>
+        <tr><td><b>Extensión</b></td><td>≈1.280 palabras</td></tr>
+        <tr><td><b>Enlaces</b></td><td>Prueba Pro, lección, otros artículos; CNMV</td></tr>
+        <tr><td><b>Imagen</b></td><td>Balance de ejemplo en WebP con alt descriptivo</td></tr>
+        <tr><td><b>CTA</b></td><td>Prueba Pro → <code>cta_trial_click</code></td></tr>
+        <tr><td><b>Autor</b></td><td>Guillermo Casado Diaz (JSON-LD Person)</td></tr>
+      </table>
+    </div>
+  </div>
+  <h3>Calendario editorial del blog (1 mes, integrado con redes)</h3>
+  <table class="small">
+    <tr><th>Semana</th><th>Acción de blog</th><th>Pilar</th><th>Difusión</th></tr>
+    <tr><td>1 · jue 14/01/2027</td><td>Imagen con alt para el artículo de Buffett (hoy no tiene)</td><td>Mentalidad</td><td>Stories</td></tr>
+    <tr><td>2 · mié 20/01</td><td>Nuevo: «Qué es el interés compuesto» (dato ECF: 44 % acierta)</td><td>Primeros pasos</td><td>Carrusel + bio</td></tr>
+    <tr><td>3 · vie 29/01</td><td>Difusión de diversificación con el ejercicio del simulador</td><td>Construir cartera</td><td>P4, P5</td></tr>
+    <tr><td>4 · mié 03/02</td><td>Nuevo: «Qué es el PER y cómo se calcula»</td><td>Analizar empresas</td><td>V2</td></tr>
+  </table>
+  <div class="foot"><span>CapitalZero · Misión 4 · Responsable: Pol Sanabria Gris</span><span>8</span></div>
+</section>
+
+<!-- 9 · Social -->
+<section class="page">
+  <div class="kicker">Misión 5 · Haz ruido</div>
+  <h2>6 publicaciones y 2 vídeos cortos, cada uno con su función</h2>
+  <img src="../social/portfolio_piezas.png" alt="Ocho de las imágenes de las piezas: portadas de los carruseles P1, P2 y P4, la imagen P5, las stories P3 y P6 y un fotograma de cada vídeo" style="width:100%;border-radius:2mm;margin-bottom:2mm"><p class="note" style="margin-bottom:3mm">Arriba: feed (4:5). Abajo: stories P3 y P6 y fotogramas de V1 y V2 (9:16). Las 24 imágenes están en <code>social/</code> y en <code>social/hoja_de_contactos.png</code>.</p>
+  <div class="cols" style="grid-template-columns:1.25fr 1fr">
+    <table class="small">
+      <tr><th>Pieza</th><th>Formato</th><th>Función</th><th>CTA</th></tr>
+      <tr><td>P1 Antes de tu primer euro</td><td>Carrusel 4</td><td><b>Interacción</b> (guardar)</td><td>Lección</td></tr>
+      <tr><td>P2 5 señales de un finfluencer (CNMV)</td><td>Carrusel 5</td><td><b>Interacción</b> (compartir)</td><td>Blog</td></tr>
+      <tr><td>P3 ¿Qué te frena?</td><td>Story con encuesta</td><td><b>Interacción</b> (votar)</td><td>—</td></tr>
+      <tr><td>P4 Tres carteras, tres caídas</td><td>Carrusel 4</td><td><b>Tráfico</b></td><td>Simulador</td></tr>
+      <tr><td>P5 «50 %» (BdE)</td><td>Imagen</td><td>Tráfico</td><td>Artículo</td></tr>
+      <tr><td>P6 30 días gratis</td><td>Story con enlace</td><td><b>Conversión</b></td><td>/prueba/</td></tr>
+      <tr><td>V1 La peor caída en 20 s</td><td>Vídeo 22 s</td><td>Alcance → tráfico</td><td>Lección</td></tr>
+      <tr><td>V2 Un balance en 30 s</td><td>Vídeo 30 s</td><td>Tráfico</td><td>Artículo</td></tr>
+    </table>
+    <div>
+      <h3 style="margin-top:0">Redes</h3>
+      <p><b>Instagram</b> (comunidad, carruseles guardables, stories con enlace) y <b>TikTok</b> (descubrimiento sin seguidores previos), por el comportamiento de Lucía y Daniel <span class="tag HI">HIPÓTESIS</span>. Shorts reutiliza los vídeos.</p>
+      <h3>Objetivos SMART (11/01–07/02/2027)</h3>
+      <ul class="dots"><li>150 sesiones desde redes (GA4, <code>utm_medium=social</code>).</li><li>10 solicitudes atribuidas a redes.</li><li>≥ 4 % de interacción media en carruseles.</li><li>300 seguidores en Instagram + TikTok.</li><li>≥ 50 votos en la encuesta P3.</li></ul>
+      <p class="note">Metas <span class="tag HI">HIPÓTESIS</span>, no resultados. Piezas <b>prototipadas</b> (plantillas editables en <code>social/fuente/</code>). Perfiles: pendiente de crear por el equipo.</p>
+    </div>
+  </div>
+  <div class="foot"><span>CapitalZero · Misión 5 · Responsable: Pol Sanabria Gris</span><span>9</span></div>
+</section>
+
+<!-- 10 · SEM -->
+<section class="page">
+  <div class="kicker">Misión 6 · Compra visibilidad</div>
+  <h2>Google Ads Búsqueda: intención declarada, landing coherente y CPL vigilado</h2>
+  <p class="lede">Objetivo: solicitudes de prueba. KPI principal: <b>coste por solicitud (CPL)</b>, umbral 40 €. Campaña diseñada, no ejecutada. Costes y resultados <span class="tag E">ESTIMADO</span>.</p>
+  <table class="small">
+    <tr><th>Grupo</th><th>Keywords (exacta y frase)</th><th>Landing</th><th>Peso</th></tr>
+    <tr><td>AG1 Aprender a invertir</td><td>[cómo empezar a invertir] · "aprender a invertir" · "invertir para principiantes"</td><td><code>/prueba/?plan=starter</code></td><td>40 %</td></tr>
+    <tr><td>AG2 Simulador de bolsa</td><td>[simulador de bolsa] · "simulador de inversión" · "cartera virtual bolsa"</td><td><code>/simulador/</code></td><td>30 %</td></tr>
+    <tr><td>AG3 Curso de inversión</td><td>[curso de inversión online] · "curso de bolsa para principiantes" · "escuela de inversión"</td><td><code>/planes/</code></td><td>25 %</td></tr>
+    <tr><td>AG4 Marca</td><td>[capitalzero]</td><td><code>/</code></td><td>5 %</td></tr>
+  </table>
+  <p class="note"><b>Negativas</b>: "qué acciones comprar", "mejores acciones", "señales de trading", bróker, criptomonedas, "ganar dinero rápido", "simulador hipoteca"… Segmentación: España, español, observación de edad 18–24 y 25–34. Puja: Maximizar clics con CPC máx. 1,20 € → Maximizar conversiones con ≥ 15 conversiones en 30 días.</p>
+  <div class="cols" style="grid-template-columns:1fr 1fr">
+    <div class="card" style="font-family:Arial,sans-serif;min-width:0">
+      <p class="note" style="margin:0">Patrocinado · capital-zero.netlify.app/simulador</p>
+      <p style="color:#1a0dab;font-size:12pt;margin:1mm 0">Simulador de bolsa gratis | Compárate con el S&amp;P 500 | Practica sin arriesgar</p>
+      <p style="font-size:9pt">Elige una cartera de ejemplo y mira su rentabilidad junto a su peor caída. Simulador con dinero virtual y datos simulados. Gratis y sin registro.</p>
+      <p style="font-size:8.5pt;color:#1a0dab">Lección gratis · Planes y precios · Blog</p>
+      <p class="note">Vista previa del anuncio adaptable de AG2 (títulos ≤ 30 y descripciones ≤ 90 caracteres, comprobado). URL final con <code style="word-break:break-all">utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=lanzamiento_2027_01</code>.</p>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Presupuesto: 280 € (10 €/día, 28 días)</h3>
+      <table class="small">
+        <tr><th>Esc.</th><th>CPC</th><th>Clics</th><th>Conv.</th><th>Solic.</th><th>CPL</th></tr>
+        <tr><td>Pesimista</td><td>1,20 €</td><td>233</td><td>2 %</td><td>4,7</td><td>60,0 €</td></tr>
+        <tr><td>Base</td><td>0,80 €</td><td>350</td><td>4 %</td><td>14</td><td>20,0 €</td></tr>
+        <tr><td>Optimista</td><td>0,50 €</td><td>560</td><td>6 %</td><td>33,6</td><td>8,3 €</td></tr>
+      </table>
+      <p class="note">CPC y conversión son supuestos (Keyword Planner pendiente). Se recalcula en la hoja «Escenario SEM» del dashboard.</p>
+    </div>
+  </div>
+  <h3>Criterios de optimización (cada lunes)</h3>
+  <table class="small">
+    <tr><th>Señal</th><th>Acción</th></tr>
+    <tr><td>Términos de asesoramiento, producto o empleo</td><td>Añadir negativa</td></tr>
+    <tr><td>CTR &lt; 2 % con ≥ 300 impresiones</td><td>Revisar anuncio; si no mejora, pausar la keyword</td></tr>
+    <tr><td>≥ 100 clics y 0 solicitudes en un grupo</td><td>Revisar la landing antes de subir la puja</td></tr>
+    <tr><td>CPL &gt; 40 € tras 2 semanas</td><td>Mover presupuesto al grupo con menor CPL</td></tr>
+  </table>
+  <div class="foot"><span>CapitalZero · Misión 6 · Responsable: Manuel Flores Clemente</span><span>10</span></div>
+</section>
+
+<!-- 11 · Conversión -->
+<section class="page">
+  <div class="kicker">Misión 7 · Convierte la visita</div>
+  <h2>Una conversión, contada una sola vez y sin datos personales</h2>
+  <div class="flow">
+    <div><b>Captación</b>Redes, Google orgánico y Google Ads, con UTM</div><div class="arrow">→</div>
+    <div><b>Contenido</b>Home, blog, lección, simulador<br><code>cta_trial_click</code> con plan y ubicación</div><div class="arrow">→</div>
+    <div><b>/prueba/</b>Formulario de 4 campos + privacidad. Con errores: <code>generate_lead</code> = 0</div><div class="arrow">→</div>
+    <div><b>/prueba/gracias/</b>Consume el testigo y envía <code>generate_lead</code> una vez</div><div class="arrow">→</div>
+    <div><b>Seguimiento</b>Email días 0, 3, 7, 25 y 31</div>
+  </div>
+  <div class="cols">
+    <div>
+      <h3>Intercambio de valor</h3>
+      <p>30 días de acceso gratis (lecciones de 10 minutos y simulador) a cambio de nombre y email. Aviso antes del primer cobro, sin permanencia y cancelación en un clic. En la demo, un aviso dice que no se crea cuenta, no se cobra y no se guardan datos.</p>
+      <h3>Pruebas de la conversión <span class="tag M">MEDIDO · prueba técnica</span></h3>
+      <table class="small">
+        <tr><th>Caso</th><th>Resultado</th></tr>
+        <tr><td>Clic en CTA sin enviar</td><td><code>generate_lead</code> = 0 ✓</td></tr>
+        <tr><td>Formulario vacío / email inválido</td><td>Errores accesibles; 0 ✓</td></tr>
+        <tr><td>Envío válido</td><td>1, con plan, ubicación, nivel y form_id ✓</td></tr>
+        <tr><td>Recargar la confirmación</td><td>No duplica ✓</td></tr>
+        <tr><td>Nombre o email en algún hit</td><td>Ninguno (6 hits revisados) ✓</td></tr>
+      </table>
+      <h3>Secuencia de seguimiento (versión real, Brevo)</h3>
+      <table class="small">
+        <tr><th>Día</th><th>Mensaje</th><th>CTA</th></tr>
+        <tr><td>0</td><td>Tu prueba empieza aquí (y tu primera tarea dura 10 minutos)</td><td>Lección</td></tr>
+        <tr><td>3</td><td>Tu primera cartera, en 5 minutos</td><td>Simulador</td></tr>
+        <tr><td>7</td><td>Lee un balance / reserva tu tutoría (según plan)</td><td>Artículo o reserva</td></tr>
+        <tr><td>25</td><td>Tu prueba termina el día 30: esto es lo que se cobraría</td><td>Seguir o cancelar</td></tr>
+      </table>
+    </div>
+    <div>
+      <img class="shot" src="../evidencias/e2e_local/ux4_confirmacion.png" alt="Página de confirmación con el siguiente paso y el email de seguimiento" style="width:100%;height:auto;margin-top:3mm">
+      <p class="note">Confirmación con el siguiente paso y la pieza de seguimiento (email de bienvenida), visible en la demo pero no enviado.</p>
+    </div>
+  </div>
+  <div class="foot"><span>CapitalZero · Misión 7 · Responsables: Manuel Flores Clemente y Guillermo Casado Diaz</span><span>11</span></div>
+</section>
+
+<!-- 12 · Medición -->
+<section class="page">
+  <div class="kicker">Misión 8 · Demuestra que funciona</div>
+  <h2>Hoy el dashboard dice «sin datos», y eso es lo correcto</h2>
+  <p class="lede">No se ha lanzado la campaña, así que no hay datos de captación. Las pruebas técnicas demuestran que la medición funciona, pero se excluyen de las conclusiones. El cuadro de mando (Excel, 34 fórmulas sin errores) calcula los KPI solo con filas de tipo «Campaña».</p>
+  <table class="small">
+    <tr><th>Objetivo</th><th>KPI y fórmula</th><th>Fuente · frecuencia</th><th>Meta</th><th>Umbral</th><th>Valor hoy</th></tr>
+    <tr><td>Captar solicitudes</td><td>Σ <code>generate_lead</code></td><td>GA4 · semanal</td><td>24</td><td>&lt; 10</td><td>sin datos</td></tr>
+    <tr><td>Convertir en la landing</td><td><code>generate_lead</code> / sesiones en /prueba/</td><td>GA4 · semanal</td><td>4 %</td><td>&lt; 2 %</td><td>sin datos</td></tr>
+    <tr><td>Eficiencia SEM</td><td>CPL = inversión / solicitudes SEM</td><td>Ads + GA4 · semanal</td><td>≤ 20 €</td><td>&gt; 40 €</td><td>sin datos</td></tr>
+    <tr><td>Anuncios relevantes</td><td>CTR = clics / impresiones</td><td>Ads · semanal</td><td>≥ 4 %</td><td>&lt; 2 %</td><td>sin datos</td></tr>
+    <tr><td>Tráfico desde redes</td><td>Sesiones con <code>utm_medium=social</code></td><td>GA4 · semanal</td><td>150</td><td>&lt; 75</td><td>sin datos</td></tr>
+    <tr><td>Interacción</td><td>interacciones / alcance</td><td>Instagram, TikTok</td><td>≥ 4 %</td><td>&lt; 2 %</td><td>sin datos</td></tr>
+    <tr><td>Práctica</td><td><code>simulator_use</code> / sesiones</td><td>GA4 · semanal</td><td>15 %</td><td>&lt; 5 %</td><td>sin datos</td></tr>
+    <tr><td>Web rápida</td><td>Lighthouse móvil (mediana de 3)</td><td>Tras cada despliegue</td><td>≥ 90</td><td>&lt; 65</td><td>94 (local) <span class="tag M">MEDIDO</span></td></tr>
+  </table>
+  <div class="cols3">
+    <div class="card"><h3>Campaña <span class="tag M">MEDIDO</span></h3><p>Ninguna fila todavía. Entra en las conclusiones.</p></div>
+    <div class="card"><h3>Prueba técnica <span class="tag M">MEDIDO</span></h3><p>E2E: 1 <code>generate_lead</code>, 6 <code>simulator_use</code>. Web publicada: 3 <code>page_view</code> por carga (GA4 duplicado). <b>Excluidas.</b></p></div>
+    <div class="card"><h3>Estimado <span class="tag E">ESTIMADO</span></h3><p>SEM base: 280 €, 350 clics, 14 solicitudes, CPL 20 €. Es previsión, no resultado.</p></div>
+  </div>
+  <h3>Tres decisiones según el resultado</h3>
+  <table class="small">
+    <tr><th>Escenario</th><th>Señal</th><th>Decisión</th></tr>
+    <tr><td><b>Bueno</b></td><td>≥ 24 solicitudes y CPL ≤ 20 €</td><td>+30 % de presupuesto al grupo SEM con menor CPL; Maximizar conversiones; probar en Meta Ads la pieza con más interacción</td></tr>
+    <tr><td><b>Medio</b></td><td>10–23 solicitudes o CPL de 20–40 €</td><td>Test A/B del H1 y del CTA de /prueba/; negativas desde términos de búsqueda; reforzar el formato social que mejor funciona</td></tr>
+    <tr><td><b>Malo</b></td><td>&lt; 10, CPL &gt; 40 € o conversión &lt; 2 %</td><td>Pausar el peor grupo; alinear anuncio y landing; quitar campos; si el simulador engancha poco, llevar tráfico a la lección</td></tr>
+  </table>
+  <div class="foot"><span>CapitalZero · Misión 8 · Responsable: Manuel Flores Clemente</span><span>12</span></div>
+</section>
+
+<!-- 13 · Imprevisto y diario -->
+<section class="page">
+  <div class="kicker">Misión 9 · El imprevisto · Diario de herramientas</div>
+  <h2>Preparados para cambiar el plan, con cada decisión trazada</h2>
+  <div class="card" style="border-left:4px solid var(--coral)">
+    <h3>Misión 9: <span class="pend">pendiente del imprevisto oficial</span></h3>
+    <p>Aún no se ha recibido. La plantilla (anexo 10) recoge: texto literal, partes del plan afectadas, respuesta priorizada (1. proteger la conversión y el cumplimiento; 2. lo que afecta a más etapas; 3. coste y tiempo), al menos un cambio aplicado con su evidencia y una defensa de 2 minutos. Las respuestas preparadas para recorte de presupuesto, cambio de público, crisis de reputación, cambio normativo o caída de la web están marcadas como <b>SIMULACIÓN</b>.</p>
+  </div>
+  <h3>Diario: herramienta → dato → interpretación → decisión</h3>
+  <table class="small">
+    <tr><th>Herramienta</th><th>Dato</th><th>Interpretación</th><th>Decisión</th></tr>
+    <tr><td>ECF 2021 (BdE)</td><td>50 % acierta diversificación (18–34) <span class="tag V">V</span></td><td>No se domina por intuición</td><td>Artículo de diversificación y simulador centrado en riesgo</td></tr>
+    <tr><td>CNMV</td><td>≈10 % de unos 100 finfluencers con incumplimientos <span class="tag V">V</span></td><td>Riesgo de recomendaciones en redes</td><td>«Formación, no asesoramiento»; asistente de reglas; carrusel P2</td></tr>
+    <tr><td>Santander (nota oficial)</td><td>42 % interés / 12 % conocimiento <span class="tag V">V</span></td><td>Brecha interés–conocimiento</td><td>Promesa «aprende antes de arriesgar»</td></tr>
+    <tr><td>Webs de los competidores</td><td>Sin simulador; sin meta descriptions <span class="tag V">V</span></td><td>Hueco en la práctica y en SEO on-page</td><td>USP del simulador; keywords de Consideración</td></tr>
+    <tr><td>Playwright (red GA4)</td><td>3 <code>page_view</code> por carga; cookies sin consentimiento <span class="tag M">M</span></td><td>GTM ×2 + gtag: datos inflados</td><td>Una sola instalación con consentimiento</td></tr>
+    <tr><td>Lighthouse</td><td>LCP 3,0 s; elemento LCP = H1 <span class="tag M">M</span></td><td>El problema no era la escena 3D</td><td>H1 sin animación; scripts diferidos</td></tr>
+    <tr><td>Lighthouse (fuentes)</td><td>Google Fonts asíncrono: CLS 0,36 <span class="tag M">M</span></td><td>Un LCP bajo no compensa el salto</td><td>Fuentes autoalojadas: CLS 0</td></tr>
+    <tr><td>Auditoría SEO propia</td><td>Meta de 162–176 caracteres; 4 rutas en 404 <span class="tag M">M</span></td><td>Se cortaban y faltaban páginas</td><td>Meta ≤ 155; rutas creadas</td></tr>
+    <tr><td>E2E (63 pruebas)</td><td>63/63; <code>generate_lead</code> sin duplicados <span class="tag M">M</span></td><td>Conversión fiable y sin datos personales</td><td>Conversión principal definida</td></tr>
+    <tr><td>Trends, Keyword Planner, Ubersuggest, GA4</td><td colspan="2"><span class="pend st">Pendiente</span>: requieren login del equipo</td><td>Validar keywords, CPC y medición en producción</td></tr>
+  </table>
+  <p class="note">Diario completo (20 entradas, con capturas y enlaces) en el anexo 09.</p>
+  <div class="foot"><span>CapitalZero · Misión 9 y diario</span><span>13</span></div>
+</section>
+
+<!-- 14 · Matriz final -->
+<section class="page">
+  <div class="kicker">Matriz final</div>
+  <h2>Hitos A–E y los 10 criterios de evaluación</h2>
+  <table class="small">
+    <tr><th>Hito</th><th>Entregable parcial</th><th>Estado</th><th>Qué falta</th></tr>
+    <tr><td>A · M0–1</td><td>Marca + cliente</td><td><span class="st listo">Hecho</span> (documento)</td><td>Trends y encuesta (equipo)</td></tr>
+    <tr><td>B · M2–3</td><td>Web + SEO</td><td><span class="st listo">Listo para aplicar</span></td><td>Publicar la rama; volúmenes de keywords</td></tr>
+    <tr><td>C · M4–5</td><td>Contenido + social</td><td><span class="st pub">Publicado</span> (3 artículos) + <span class="st listo">prototipos</span></td><td>Crear los perfiles y publicar las piezas</td></tr>
+    <tr><td>D · M6–7</td><td>Paid + conversión</td><td><span class="st listo">Listo para aplicar</span> + documento</td><td>CPC real (Keyword Planner)</td></tr>
+    <tr><td>E · M8–9</td><td>Medición + imprevisto</td><td><span class="st listo">Hecho</span> (medición) · <span class="st pend">Pendiente</span> (imprevisto)</td><td>Recibir el imprevisto; marcar <code>generate_lead</code> como evento clave</td></tr>
+  </table>
+  <table class="small">
+    <tr><th>Criterio (1 punto cada uno)</th><th>Evidencia principal</th><th>Publicado</th><th>Listo para aplicar</th><th>Pendiente</th></tr>
+    <tr><td><b>Estrategia y coherencia global</b></td><td>Propuesta de valor → personas → journey → un único KPI de conversión</td><td>Home con propuesta y personas</td><td>—</td><td>Validar con encuesta</td></tr>
+    <tr><td><b>Web, UX y accesibilidad</b></td><td>Mapa web; 5 decisiones UX; accesibilidad 100; E2E 63/63</td><td>Web base</td><td>Menú móvil, landing, asistente, 404 corregidos</td><td>Lighthouse en la URL publicada</td></tr>
+    <tr><td><b>SEO</b></td><td>Keyword map; auditoría reproducible; competencia on-page</td><td>—</td><td>Titles, meta, canonical, rutas, velocidad</td><td>Volúmenes y dificultad (login)</td></tr>
+    <tr><td><b>Contenido y blog</b></td><td>3 artículos con keyword, etapa y CTA; 2 fichas SEO; calendario</td><td>3 artículos</td><td>Versiones optimizadas y firmadas</td><td>2 artículos nuevos planificados</td></tr>
+    <tr><td><b>Social media</b></td><td>Redes justificadas; SMART; calendario; 6 + 2 piezas</td><td>—</td><td>Piezas prototipadas</td><td>Perfiles y publicación</td></tr>
+    <tr><td><b>SEM / paid media</b></td><td>4 grupos, negativas, anuncios, activos, presupuesto, escenarios, optimización</td><td>—</td><td>Landings por grupo</td><td>CPC real; política de anuncios</td></tr>
+    <tr><td><b>Conversión e inbound</b></td><td>Landing accesible; <code>generate_lead</code> único; email y secuencia</td><td>—</td><td>Landing y confirmación</td><td>Envío real (Brevo)</td></tr>
+    <tr><td><b>Analítica y decisiones</b></td><td>Tabla KPI; dashboard con «sin datos»; 3 tipos de dato; 3 decisiones</td><td>—</td><td>GA4 único con consentimiento</td><td>Datos de campaña</td></tr>
+    <tr><td><b>Respuesta al imprevisto</b></td><td>Plantilla y respuestas preparadas (SIMULACIÓN)</td><td>—</td><td>—</td><td>Imprevisto oficial</td></tr>
+    <tr><td><b>Defensa y profesionalidad</b></td><td>Pitch de 15 min con reparto y banco de preguntas</td><td>—</td><td>Guion y demo</td><td>Ensayos</td></tr>
+  </table>
+  <div class="foot"><span>CapitalZero · Matriz final</span><span>14</span></div>
+</section>
+
+<!-- 15 · IA, pendientes y defensa -->
+<section class="page">
+  <div class="kicker">Cierre</div>
+  <h2>Uso de IA, lo que falta y cómo lo defendemos</h2>
+  <div class="cols">
+    <div>
+      <h3>Uso declarado de IA</h3>
+      <p>Claude (Anthropic), en Claude Code, asistió en el código de la web (medición con consentimiento, landing, simulador, asistente de reglas), en las pruebas automáticas (E2E, red de GA4, Lighthouse), en la auditoría SEO reproducible, en las plantillas de las piezas sociales y en los borradores de estos documentos. El equipo decidió marca, público, reparto y nombres, y revisó que cada cifra tuviera fuente.</p>
+      <ul class="dots">
+        <li>Ninguna cifra sin fuente: lo no verificable se marca «pendiente».</li>
+        <li>La IA detectó y retiró un dato no sustentado (el «19 %»).</li>
+        <li>El asistente de la web no usa IA: es de reglas y nunca recomienda inversiones.</li>
+      </ul>
+      <h3>Pendiente del equipo (en orden)</h3>
+      <ol class="dots" style="padding-left:5mm">
+        <li>Publicar la rama <code>cierre-proyecto</code> en <code>main</code> y repetir Lighthouse y la prueba de GA4 en la URL publicada.</li>
+        <li>Marcar <code>generate_lead</code> como evento clave en GA4; prueba UTM externa.</li>
+        <li>Google Trends, Keyword Planner y Ubersuggest: capturas y volúmenes.</li>
+        <li>Crear los perfiles de Instagram y TikTok.</li>
+        <li>Distribuir la encuesta (si hay autorización) y registrar resultados como MEDIDO.</li>
+        <li>Responder a la misión 9 en cuanto llegue.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Pitch de 15 minutos</h3>
+      <table class="small">
+        <tr><th>Min.</th><th>Bloque</th><th>Quién</th></tr>
+        <tr><td>0–3</td><td>Problema, marca, cliente y competencia</td><td>Ruben Retuerta Gamarra</td></tr>
+        <tr><td>3–5:30</td><td>Web, UX y SEO + demo móvil</td><td>Guillermo Casado Diaz</td></tr>
+        <tr><td>5:30–8</td><td>Contenido y redes</td><td>Pol Sanabria Gris</td></tr>
+        <tr><td>8–12:30</td><td>SEM, conversión (demo del formulario) y medición</td><td>Manuel Flores Clemente</td></tr>
+        <tr><td>12:30–14</td><td>Imprevisto</td><td>Por decidir</td></tr>
+        <tr><td>14–15</td><td>Cierre y aprendizajes</td><td>Ruben Retuerta Gamarra</td></tr>
+      </table>
+      <div class="card" style="margin-top:3mm"><h3>Lo que queremos que se recuerde</h3><p>1. Tomamos decisiones con evidencias, y cuando no había dato lo dijimos.<br>2. Todo el plan converge en una sola conversión, medida una vez y sin datos personales.<br>3. Las mejoras están probadas (63/63, Lighthouse) y listas para publicar.</p></div>
+      <p class="note">Anexos (no cuentan para el límite): 00 Matriz de requisitos · 01 Dossier · 02 Journey · 03 Web y UX · 04 SEO · 05 Contenidos y redes · 06 SEM · 07 Conversión · 08 Medición · 09 Diario · 10 Misión 9 · 11 Defensa · 12 Uso de IA · Dashboard (Excel) · Piezas sociales · Evidencias.</p>
+    </div>
+  </div>
+  <div class="foot"><span>CapitalZero · Portfolio · 02/12/2026</span><span>15</span></div>
+</section>
+
+</body>
+</html>

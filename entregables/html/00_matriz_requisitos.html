@@ -1,0 +1,699 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Matriz de requisitos · CapitalZero</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+:root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
+h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
+</style></head>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Matriz de requisitos · CapitalZero</h1>
+<p><strong>Fuente de verdad</strong>: PDF del profesor «Digital Launch Challenge · Yincana práctica de Marketing Digital» (Dr. José Manuel Martín Herrero, Grado en Business Analytics, UNIE Universidad, curso 2026/2027, 11 páginas). Contrastado el 02/12/2026.</p>
+<p><strong>Equipo</strong>: Ruben Retuerta Gamarra (Estrategia y posicionamiento) · Guillermo Casado Diaz (Web y SEO) · Pol Sanabria Gris (Contenidos y redes) · Manuel Flores Clemente (Medios pagados y analítica).</p>
+<p><strong>Estados</strong>
+- <strong>Publicado</strong>: visible hoy en https://capital-zero.netlify.app/.
+- <strong>Listo para aplicar</strong>: hecho y probado en la rama <code>cierre-proyecto</code>. Se publica al fusionar en <code>main</code>, con permiso del equipo.
+- <strong>Hecho (documento)</strong>: está en <code>entregables/</code>.
+- <strong>Pendiente (equipo)</strong>: necesita una cuenta, un login o una decisión del equipo. Se explica qué falta.
+- <strong>Pendiente (profesor)</strong>: depende de algo que todavía no se ha recibido.</p>
+<p><strong>Etiquetas de datos</strong> (convención del equipo, en línea con la misión 8 del PDF, que pide «distinguir entre datos reales obtenidos durante la actividad y datos objetivo/estimados»): <strong>VERIFICADO</strong> (fuente original con URL y fecha), <strong>MEDIDO</strong> (dato observado, con fuente, fecha, periodo y contexto, e indicando si es prueba técnica o campaña), <strong>ESTIMADO</strong> (cálculo con supuesto explícito) e <strong>HIPÓTESIS</strong> (decisión de diseño por validar).</p>
+<h2>Diferencias entre el PDF y lo que dábamos por supuesto</h2>
+<table>
+<thead>
+<tr>
+<th>Supuesto anterior (CLAUDE.md)</th>
+<th>Lo que dice el PDF</th>
+<th>Consecuencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Portfolio de 15 páginas «sin anexos»</td>
+<td>«Máximo recomendado: 15 páginas, <strong>sin contar anexos</strong>» (p. 9)</td>
+<td>Se pueden adjuntar anexos. El portfolio resume y enlaza; el detalle va en anexos.</td>
+</tr>
+<tr>
+<td>Las cuatro etiquetas son «del profesor»</td>
+<td>El PDF no las nombra; pide distinguir datos reales y estimados (misión 8)</td>
+<td>Se mantienen como convención del equipo y se explica su relación con la misión 8.</td>
+</tr>
+<tr>
+<td>Un competidor verificado (Value School)</td>
+<td>La misión 0 pide <strong>dos</strong> competidores</td>
+<td>Se añade Finanzas para Todos (CNMV, Banco de España y Ministerio), VERIFICADO el 02/12/2026.</td>
+</tr>
+<tr>
+<td>«Contacto» como sección de Quiénes somos</td>
+<td>La misión 2 pide Home, producto/servicio, quiénes somos, <strong>contacto</strong> y blog</td>
+<td>Cumple como sección enlazada desde el pie (<code>/quienes-somos/#contacto</code>). Decisión pendiente del equipo: subirlo a la navegación principal o crear <code>/contacto/</code>.</td>
+</tr>
+<tr>
+<td>Social Media Pack con «ocho piezas»</td>
+<td><strong>Mínimo 6 publicaciones y 2 vídeos cortos</strong>, con al menos una pieza de interacción y otra de tráfico o conversión (misión 5)</td>
+<td>Las 8 piezas se reparten 6 + 2 y se marca la función de cada una.</td>
+</tr>
+<tr>
+<td>Calendario solo social</td>
+<td>La misión 4 pide además un <strong>calendario editorial de 1 mes</strong> para el blog</td>
+<td>El calendario maestro integra blog y redes.</td>
+</tr>
+<tr>
+<td>—</td>
+<td>El PDF pide «Perfiles» en redes (p. 2)</td>
+<td>Crear los perfiles es tarea del equipo (requiere cuentas). Se dejan definidos el nombre de usuario, la bio y el enlace con UTM.</td>
+</tr>
+</tbody>
+</table>
+<h2>Matriz por misión</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Misión · requisito del PDF</th>
+<th>Estado</th>
+<th>Evidencia</th>
+<th>Acción web</th>
+<th>Acción documental</th>
+<th>Criterio de cierre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M0.1</td>
+<td>Nombre e identidad visual básica</td>
+<td>Publicado</td>
+<td>Web; <code>01_dossier_hito_A.md</code> §1</td>
+<td>—</td>
+<td>Ficha con logotipo, paleta y tipografías</td>
+<td>Ficha de marca de 1 página</td>
+</tr>
+<tr>
+<td>M0.2</td>
+<td>Producto o servicio en ≤100 palabras</td>
+<td>Hecho (documento)</td>
+<td>Dossier §1</td>
+<td>—</td>
+<td>Texto de 100 palabras como máximo, contado</td>
+<td>≤100 palabras</td>
+</tr>
+<tr>
+<td>M0.3</td>
+<td>Propuesta de valor y USP</td>
+<td>Publicado</td>
+<td>Home («Nuestra postura»), dossier §1</td>
+<td>—</td>
+<td>Propuesta de valor y USP en una frase</td>
+<td>Coinciden web y dossier</td>
+</tr>
+<tr>
+<td>M0.4</td>
+<td>Mercado, dos competidores y diferencial</td>
+<td>Hecho (documento)</td>
+<td>Dossier §2; <code>evidencias/fuentes/valueschool*</code>, <code>finanzasparatodos*</code></td>
+<td>—</td>
+<td>Tabla comparativa con fuentes VERIFICADAS</td>
+<td>2 competidores con URL y fecha</td>
+</tr>
+<tr>
+<td>M1.1</td>
+<td>Público objetivo y segmentos prioritarios</td>
+<td>Hecho (documento)</td>
+<td>Dossier §3</td>
+<td>Home: «Formación online para toda España»</td>
+<td>Segmento 18–27 (HIPÓTESIS) y segmentos por plan</td>
+<td>Segmentos ligados a planes y personas</td>
+</tr>
+<tr>
+<td>M1.2</td>
+<td>≥3 buyer personas: necesidades, frenos, objetivos y comportamiento digital</td>
+<td>Publicado (resumen) + Hecho (documento)</td>
+<td>Home («Para quién es»); dossier §4</td>
+<td>—</td>
+<td>3 fichas completas</td>
+<td>4 campos por persona</td>
+</tr>
+<tr>
+<td>M1.3</td>
+<td>Investigación digital: mercado, tendencias, competencia y conversación</td>
+<td>Parcial</td>
+<td>Dossier §5; <code>evidencias/fuentes/</code></td>
+<td>—</td>
+<td>5 evidencias VERIFICADAS; Trends y encuesta pendientes</td>
+<td>Trends: captura de España y 12 meses (equipo). Encuesta: solo si hay respuestas reales</td>
+</tr>
+<tr>
+<td>M1.4</td>
+<td>Customer journey: descubrimiento, consideración, conversión y relación</td>
+<td>Hecho (documento)</td>
+<td><a href="02_customer_journey.html"><code>02_customer_journey</code></a></td>
+<td>CTA por fase en los artículos</td>
+<td>Journey único con canal, contenido, CTA y KPI</td>
+<td>Cada canal y pieza cae en una etapa</td>
+</tr>
+<tr>
+<td>M1.E</td>
+<td>Entrega: buyer persona + journey + 3–5 evidencias que condicionaron decisiones</td>
+<td>Hecho (documento)</td>
+<td>Dossier §5 (columna «decisión»)</td>
+<td>—</td>
+<td>—</td>
+<td>Cada evidencia cambia una decisión</td>
+</tr>
+<tr>
+<td>M2.1</td>
+<td>Web real o prototipo con Home, producto/servicio, quiénes somos, contacto y blog</td>
+<td>Publicado (parcial) / Listo para aplicar</td>
+<td><code>/</code>, <code>/planes/</code>, <code>/simulador/</code>, <code>/leccion/</code>, <code>/quienes-somos/#contacto</code>, <code>/blog/</code></td>
+<td><code>/blog/</code> y <code>/planes/</code> dan 404 en lo publicado; existen en la rama</td>
+<td>Mapa web en <a href="03_web_ux.html"><code>03_web_ux</code></a></td>
+<td>Todas las rutas 200 en la URL publicada</td>
+</tr>
+<tr>
+<td>M2.2</td>
+<td>Arquitectura coherente y fácil de navegar</td>
+<td>Listo para aplicar</td>
+<td>Mapa web; navegación común</td>
+<td>Menú móvil, «Saltar al contenido»</td>
+<td>Mapa web</td>
+<td>E2E 63/63</td>
+</tr>
+<tr>
+<td>M2.3</td>
+<td>Llamadas a la acción claras</td>
+<td>Listo para aplicar</td>
+<td>CTA «Solicitar prueba» en todas las páginas; un CTA por fase en los artículos</td>
+<td><code>data-track</code> en los CTA</td>
+<td>Tabla de CTA en el journey</td>
+<td>CTA medidos con evento</td>
+</tr>
+<tr>
+<td>M2.4</td>
+<td>Adaptación móvil, usabilidad y accesibilidad básica</td>
+<td>Listo para aplicar</td>
+<td>Lighthouse accesibilidad 100 (Home) y 96 → corregido (artículo); E2E de teclado, alt y etiquetas</td>
+<td>Asistente cerrado al cargar; menú móvil; contraste del manifiesto</td>
+<td>5 capturas UX comentadas</td>
+<td>Sin scroll horizontal de 320 a 768 px; foco visible</td>
+</tr>
+<tr>
+<td>M2.E</td>
+<td>Entrega: URL + mapa web + 5 capturas UX</td>
+<td>Hecho (documento)</td>
+<td><a href="03_web_ux.html"><code>03_web_ux</code></a>; <code>evidencias/e2e_local/ux*.png</code></td>
+<td>—</td>
+<td>—</td>
+<td>5 capturas con comentario</td>
+</tr>
+<tr>
+<td>M3.1</td>
+<td>Diccionario de keywords por intención</td>
+<td>Hecho (documento); volúmenes pendientes</td>
+<td><a href="04_seo.html"><code>04_seo</code></a> §1</td>
+<td>—</td>
+<td>Diccionario con intención y página</td>
+<td>Volúmenes de Keyword Planner (equipo)</td>
+</tr>
+<tr>
+<td>M3.2</td>
+<td>Keywords que trabajan los competidores</td>
+<td>Parcial</td>
+<td><code>evidencias/seo/competencia_onpage_20261202.txt</code></td>
+<td>—</td>
+<td>Análisis on-page VERIFICADO; Ubersuggest o Ahrefs pendiente</td>
+<td>Captura de la herramienta (equipo)</td>
+</tr>
+<tr>
+<td>M3.3</td>
+<td>Optimizar títulos, meta, encabezados, URL, imágenes y enlazado interno</td>
+<td>Listo para aplicar</td>
+<td><code>evidencias/seo/auditoria_seo.md</code></td>
+<td>Titles, meta ≤155, H1, canonical absoluta, alt, enlaces</td>
+<td>Antes/después por página</td>
+<td>Auditoría sin incidencias</td>
+</tr>
+<tr>
+<td>M3.4</td>
+<td>Revisión técnica: velocidad, enlaces rotos, duplicidades y errores</td>
+<td>Listo para aplicar</td>
+<td>Lighthouse antes/después; 0 enlaces internos rotos; GA4 duplicado corregido</td>
+<td>404 corregidos; sitemap y <code>og:url</code> con el dominio correcto</td>
+<td>Auditoría técnica</td>
+<td>Repetir en la URL publicada</td>
+</tr>
+<tr>
+<td>M3.5</td>
+<td>Registro de mejoras aplicadas y su objetivo</td>
+<td>Hecho (documento)</td>
+<td><a href="04_seo.html"><code>04_seo</code></a> §5</td>
+<td>—</td>
+<td>Tabla mejora → objetivo → evidencia</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M3.E</td>
+<td>Entrega: keyword map + auditoría + capturas</td>
+<td>Hecho (documento)</td>
+<td><a href="04_seo.html"><code>04_seo</code></a></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M4.1</td>
+<td>3–4 pilares de contenido</td>
+<td>Listo para aplicar</td>
+<td><code>/blog/</code> (4 pilares)</td>
+<td>—</td>
+<td><a href="05_contenidos_y_social.html"><code>05_contenidos_y_social</code></a> §1</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M4.2</td>
+<td>≥2 contenidos publicados en el blog</td>
+<td>Publicado (3 artículos)</td>
+<td><code>/blog/diversificacion/</code>, <code>/blog/balance/</code>, <code>/blog/buffett/</code></td>
+<td>Versión optimizada en la rama</td>
+<td>—</td>
+<td>2 artículos optimizados en la URL publicada</td>
+</tr>
+<tr>
+<td>M4.3</td>
+<td>Optimizados para una keyword principal y términos relacionados</td>
+<td>Listo para aplicar</td>
+<td>Fichas SEO en <a href="04_seo.html"><code>04_seo</code></a> §4</td>
+<td>—</td>
+<td>Ficha SEO por artículo</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M4.4</td>
+<td>Enlaces, elementos visuales, CTA y texto alternativo</td>
+<td>Listo para aplicar</td>
+<td>E2E «todas las imágenes tienen alt»</td>
+<td>Gráficos WebP con alt; CTA por fase</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M4.5</td>
+<td>Fase del journey de cada contenido</td>
+<td>Hecho (documento)</td>
+<td>Journey; fichas SEO</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M4.E</td>
+<td>Entrega: 2 entradas + ficha SEO de cada una + calendario editorial de 1 mes</td>
+<td>Hecho (documento)</td>
+<td><a href="04_seo.html"><code>04_seo</code></a> §4; <a href="05_contenidos_y_social.html"><code>05_contenidos_y_social</code></a> §4</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M5.1</td>
+<td>Redes elegidas y justificadas</td>
+<td>Hecho (documento)</td>
+<td><a href="05_contenidos_y_social.html"><code>05_contenidos_y_social</code></a> §2</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M5.2</td>
+<td>Objetivos SMART y pilares</td>
+<td>Hecho (documento)</td>
+<td>Idem §3</td>
+<td>—</td>
+<td>—</td>
+<td>Cada objetivo con KPI, meta y fecha</td>
+</tr>
+<tr>
+<td>M5.3</td>
+<td>Calendario editorial de lanzamiento</td>
+<td>Hecho (documento)</td>
+<td>Idem §4</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M5.4</td>
+<td>≥6 publicaciones y 2 vídeos cortos</td>
+<td>Hecho (prototipos)</td>
+<td><code>entregables/social/</code> (6 imágenes + 2 guiones con fotogramas)</td>
+<td>—</td>
+<td>Copy, formato y CTA por pieza</td>
+<td>8 piezas</td>
+</tr>
+<tr>
+<td>M5.5</td>
+<td>≥1 pieza de interacción y ≥1 de tráfico o conversión</td>
+<td>Hecho (prototipos)</td>
+<td>Idem, columna «función»</td>
+<td>Enlaces con UTM a la web</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M5.P</td>
+<td>Perfiles creados (p. 2: «Perfiles, contenidos y planificación»)</td>
+<td>Pendiente (equipo)</td>
+<td>—</td>
+<td>—</td>
+<td>Usuario, bio y enlace propuestos</td>
+<td>Captura de los perfiles creados</td>
+</tr>
+<tr>
+<td>M6.1</td>
+<td>Objetivo de campaña y KPI principal</td>
+<td>Hecho (documento)</td>
+<td><a href="06_sem.html"><code>06_sem</code></a> §1</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M6.2</td>
+<td>Plataforma elegida y justificada</td>
+<td>Hecho (documento)</td>
+<td>Idem §2</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M6.3</td>
+<td>Estructura, grupos, segmentación y keywords</td>
+<td>Hecho (documento)</td>
+<td>Idem §3–4</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M6.4</td>
+<td>Negativas</td>
+<td>Hecho (documento)</td>
+<td>Idem §5</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M6.5</td>
+<td>Anuncios y extensiones o activos</td>
+<td>Hecho (documento)</td>
+<td>Idem §6</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M6.6</td>
+<td>Presupuesto, duración, CPC estimado y criterio de optimización</td>
+<td>Hecho (documento, ESTIMADO)</td>
+<td>Idem §7–8</td>
+<td>—</td>
+<td>Supuestos explícitos</td>
+<td>CPC de Keyword Planner (equipo)</td>
+</tr>
+<tr>
+<td>M6.7</td>
+<td>Cada anuncio conectado con una landing adecuada</td>
+<td>Listo para aplicar</td>
+<td>Idem §6 (URL final con UTM)</td>
+<td><code>/prueba/</code>, <code>/simulador/</code>, <code>/leccion/</code></td>
+<td>—</td>
+<td>Landings con 200 en la URL publicada</td>
+</tr>
+<tr>
+<td>M7.1</td>
+<td>Conversión prioritaria</td>
+<td>Listo para aplicar</td>
+<td><code>generate_lead</code> en <code>/prueba/gracias/</code></td>
+<td>—</td>
+<td><a href="07_conversion.html"><code>07_conversion</code></a></td>
+<td>—</td>
+</tr>
+<tr>
+<td>M7.2</td>
+<td>Landing o formulario</td>
+<td>Listo para aplicar</td>
+<td><code>/prueba/</code></td>
+<td>Formulario accesible con validación</td>
+<td>—</td>
+<td>E2E casos 1–3</td>
+</tr>
+<tr>
+<td>M7.3</td>
+<td>Propuesta de intercambio de valor</td>
+<td>Listo para aplicar</td>
+<td><code>/prueba/</code>, <code>/planes/</code></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M7.4</td>
+<td>Mensaje de seguimiento</td>
+<td>Listo para aplicar (email de bienvenida) + Hecho (documento, secuencia)</td>
+<td><code>/prueba/gracias/</code>; <a href="07_conversion.html"><code>07_conversion</code></a> §4</td>
+<td>—</td>
+<td>Secuencia de nurturing</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M7.5</td>
+<td>Flujo completo de captación a conversión</td>
+<td>Hecho (documento)</td>
+<td><a href="07_conversion.html"><code>07_conversion</code></a> §3 (diagrama)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M8.1</td>
+<td>Objetivo → KPI → métrica</td>
+<td>Hecho (documento)</td>
+<td><a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M8.2</td>
+<td>Fuente de datos y frecuencia</td>
+<td>Hecho (documento)</td>
+<td>Idem</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M8.3</td>
+<td>Cuadro de mando sencillo</td>
+<td>Hecho (hoja de cálculo)</td>
+<td><code>entregables/dashboard_capitalzero.xlsx</code></td>
+<td>—</td>
+<td>Looker Studio pendiente (equipo, requiere acceso a GA4)</td>
+<td>Se rellena con datos de GA4</td>
+</tr>
+<tr>
+<td>M8.4</td>
+<td>Distinguir datos reales y estimados</td>
+<td>Hecho (documento)</td>
+<td>Columna «tipo de dato» del dashboard</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M8.5</td>
+<td>≥3 decisiones ante resultados buenos, medios y malos</td>
+<td>Hecho (documento)</td>
+<td><a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a> §5</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>M9</td>
+<td>Imprevisto: incidencia, partes afectadas, respuesta priorizada, cambio aplicado y defensa</td>
+<td>Pendiente (profesor)</td>
+<td><a href="10_mision9_plantilla.html"><code>10_mision9_plantilla</code></a></td>
+<td>—</td>
+<td>Plantilla lista</td>
+<td>Respuesta aplicada al recibir el imprevisto</td>
+</tr>
+</tbody>
+</table>
+<h2>Hitos de control (PDF, p. 8–9)</h2>
+<table>
+<thead>
+<tr>
+<th>Hito</th>
+<th>Entregable parcial</th>
+<th>Misiones</th>
+<th>Estado</th>
+<th>Documento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Marca + cliente</td>
+<td>0–1</td>
+<td>Hecho; Trends y encuesta pendientes</td>
+<td><code>01_dossier_hito_A.md</code>, <a href="02_customer_journey.html"><code>02_customer_journey</code></a></td>
+</tr>
+<tr>
+<td>B</td>
+<td>Web + SEO</td>
+<td>2–3</td>
+<td>Listo para aplicar (falta publicar)</td>
+<td><a href="03_web_ux.html"><code>03_web_ux</code></a>, <a href="04_seo.html"><code>04_seo</code></a></td>
+</tr>
+<tr>
+<td>C</td>
+<td>Contenido + Social</td>
+<td>4–5</td>
+<td>Hecho (prototipos); perfiles pendientes</td>
+<td><a href="05_contenidos_y_social.html"><code>05_contenidos_y_social</code></a>, <code>social/</code></td>
+</tr>
+<tr>
+<td>D</td>
+<td>Paid + Conversión</td>
+<td>6–7</td>
+<td>Hecho (documento) + listo para aplicar</td>
+<td><a href="06_sem.html"><code>06_sem</code></a>, <a href="07_conversion.html"><code>07_conversion</code></a></td>
+</tr>
+<tr>
+<td>E</td>
+<td>Medición + Imprevisto</td>
+<td>8–9</td>
+<td>Medición hecha; imprevisto pendiente</td>
+<td><a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a>, <a href="10_mision9_plantilla.html"><code>10_mision9_plantilla</code></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Requisitos transversales</h2>
+<table>
+<thead>
+<tr>
+<th>Requisito del PDF</th>
+<th>Dónde se cumple</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«Las palabras clave deben aparecer en la web y el blog» (p. 3)</td>
+<td>Keyword map en <a href="04_seo.html"><code>04_seo</code></a>; auditoría: la keyword aparece en el title de 9 de 10 páginas (la excepción es Quiénes somos, de marca)</td>
+</tr>
+<tr>
+<td>«El contenido social debe responder al público definido»</td>
+<td>Cada pieza de <code>social/</code> nombra su persona y su etapa</td>
+</tr>
+<tr>
+<td>«Las campañas deben dirigir a una landing»</td>
+<td><a href="06_sem.html"><code>06_sem</code></a> §6: URL final por anuncio</td>
+</tr>
+<tr>
+<td>«Las métricas deben medir objetivos reales»</td>
+<td><a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a>: conversión <code>generate_lead</code> y KPI ligados a objetivos</td>
+</tr>
+<tr>
+<td>Diario: herramienta → dato/evidencia → interpretación → decisión (p. 9)</td>
+<td><a href="09_diario_herramientas.html"><code>09_diario_herramientas</code></a> con las columnas del formato recomendado</td>
+</tr>
+<tr>
+<td>Pitch de 15 minutos; todos conocen el proyecto completo</td>
+<td><a href="11_defensa.html"><code>11_defensa</code></a>: reparto por persona y banco de preguntas cruzadas</td>
+</tr>
+<tr>
+<td>Declarar el uso de IA (misión 4: «IA con uso declarado»)</td>
+<td><a href="12_uso_ia.html"><code>12_uso_ia</code></a> y apartado en el portfolio</td>
+</tr>
+</tbody>
+</table>
+<h2>Entregables obligatorios (PDF, p. 9–10)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Entregable</th>
+<th>Qué debe contener</th>
+<th>Dónde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>Portfolio o dossier estratégico</td>
+<td>Sintético, visual y profesional; máximo recomendado de 15 páginas sin contar anexos</td>
+<td><code>portfolio/portfolio_capitalzero.pdf</code></td>
+</tr>
+<tr>
+<td>02</td>
+<td>Web</td>
+<td>URL o prototipo navegable</td>
+<td>https://capital-zero.netlify.app/ (tras publicar la rama)</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Blog</td>
+<td>Al menos dos contenidos publicados y optimizados</td>
+<td><code>/blog/</code> + fichas SEO</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Social Media Pack</td>
+<td>Plan, calendario y piezas</td>
+<td><a href="05_contenidos_y_social.html"><code>05_contenidos_y_social</code></a> + <code>social/</code></td>
+</tr>
+<tr>
+<td>05</td>
+<td>Paid Media / SEM</td>
+<td>Anuncios, segmentación, presupuesto y landing</td>
+<td><a href="06_sem.html"><code>06_sem</code></a></td>
+</tr>
+<tr>
+<td>06</td>
+<td>Conversión</td>
+<td>Landing, formulario, CTA y flujo de seguimiento</td>
+<td><a href="07_conversion.html"><code>07_conversion</code></a></td>
+</tr>
+<tr>
+<td>07</td>
+<td>SEO</td>
+<td>Diccionario, auditoría y evidencias de optimización</td>
+<td><a href="04_seo.html"><code>04_seo</code></a></td>
+</tr>
+<tr>
+<td>08</td>
+<td>Dashboard</td>
+<td>Cuadro de mando y sistema de KPI</td>
+<td><a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a> + <code>dashboard_capitalzero.xlsx</code></td>
+</tr>
+<tr>
+<td>09</td>
+<td>Diario de herramientas</td>
+<td>Evidencias de uso y decisiones</td>
+<td><a href="09_diario_herramientas.html"><code>09_diario_herramientas</code></a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Defensa final</td>
+<td>Pitch y preguntas</td>
+<td><a href="11_defensa.html"><code>11_defensa</code></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Rúbrica (PDF, p. 10–11): 10 criterios, 1 punto cada uno</h2>
+<p>La matriz final con el estado de cada criterio está en el portfolio (<code>portfolio/</code>).</p></main></body></html>

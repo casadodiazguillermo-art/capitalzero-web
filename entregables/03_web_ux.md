@@ -1,0 +1,65 @@
+# Web y UX · Hito B, misión 2
+
+Responsable: Guillermo Casado Diaz (Web y SEO). URL: https://capital-zero.netlify.app/ · Repositorio: `rubenretuertagamarra-cell/capitalzero-web`, rama `cierre-proyecto` (pendiente de fusionar en `main`, que despliega en Netlify).
+
+## 1. Mapa web
+
+```
+/  Home · «cómo empezar a invertir»
+├── /#como-funciona          Cómo funciona (aprende, practica, compárate)
+├── /simulador/              Producto: simulador de bolsa con dinero virtual
+├── /planes/                 Producto: Starter, Pro y Elite con comparativa
+├── /prueba/                 Landing de conversión (formulario de 30 días gratis)
+│   └── /prueba/gracias/     Confirmación + email de seguimiento  → generate_lead
+├── /leccion/                Lección gratis «La peor caída»
+├── /blog/                   Blog: 4 pilares
+│   ├── /blog/buffett/           Descubrimiento · Mentalidad del inversor
+│   ├── /blog/diversificacion/   Consideración · Construir cartera
+│   └── /blog/balance/           Consideración · Analizar empresas
+├── /quienes-somos/          Misión, datos de contexto, equipo
+│   └── #contacto            Contacto (formulario de prototipo)
+├── /legal/aviso-legal/ · /legal/privacidad/ · /legal/condiciones/ · /legal/cookies/
+└── 404.html
+```
+
+Requisito del PDF → página: Home `/` · producto o servicio `/simulador/`, `/planes/` y `/leccion/` · quiénes somos `/quienes-somos/` · contacto `/quienes-somos/#contacto` (enlazado desde el pie de todas las páginas) · blog `/blog/`.
+
+**Navegación principal** (igual en todas las páginas): Cómo funciona · Simulador · Planes · Blog · Lección gratis · Quiénes somos · botón «Solicitar prueba». En móvil, botón de menú de 44 px.
+
+**Decisión pendiente del equipo**: el formulario de contacto valida pero no envía (prototipo). Opciones: dejarlo así y declararlo, o conectarlo a un servicio de formularios (Netlify Forms) aceptando que se guardarían datos personales, lo que exige revisar la política de privacidad.
+
+## 2. Cinco decisiones de diseño y UX (capturas comentadas)
+
+Capturas generadas por la prueba E2E (`tests/e2e_cierre.js`, 02/12/2026) en local. Las de «antes» son de la web publicada antes de los cambios (`evidencias/partida/`).
+
+| # | Captura | Problema de partida | Decisión | Cómo se comprueba |
+|---|---|---|---|---|
+| 1 | `evidencias/partida/home_movil.png` → `evidencias/e2e_local/ux1_home_movil.png` | En móvil el asistente se abría solo y tapaba la Home (`.cz-chat{display:flex}` anulaba `hidden`) | Asistente cerrado al cargar; el H1 (elemento LCP) se pinta sin animación; dos CTA jerarquizados («Solicita tus 30 días gratis», «Probar el simulador») | E2E «Móvil: el panel del asistente está cerrado al cargar» |
+| 2 | `evidencias/e2e_local/ux1b_menu_movil.png` | No había menú por debajo de 980 px (`.nav ul{display:none}`) | Botón de menú de 44 px con texto oculto «Menú»; el menú se superpone sin mover la cabecera (sin CLS) | E2E «Móvil: el menú se abre y muestra Blog y Planes»; sin scroll horizontal de 320 a 768 px |
+| 3 | `evidencias/e2e_local/ux2_ancla_planes_movil.png` | Al saltar a `#planes`, la cabecera fija tapaba el titular | `scroll-padding-top: 80px` en la página (más que la altura de la cabecera fija, 65 px) | E2E: el menú termina en 65 px y el titular empieza en 218 px (móvil) |
+| 4 | `evidencias/e2e_local/ux3_landing_errores.png` | No existía landing (`/prueba/` daba 404) | Formulario accesible: resumen de errores con foco y enlaces a cada campo, `aria-invalid`, mensajes concretos y aviso de prototipo antes del botón | E2E casos 2 y 2b (vacío y email inválido): `generate_lead` = 0 |
+| 5 | `evidencias/e2e_local/ux5_asistente_acepta_y_rechaza.png` | El asistente dependía de un modelo de IA que no existe en Netlify | Asistente de reglas: responde conceptos y dudas de la escuela, rechaza «qué comprar» y enlaza al registro de la CNMV | `tests/asistente.test.js` (19/19) y E2E |
+
+Captura adicional: `evidencias/e2e_local/ux4_confirmacion.png` (confirmación con el siguiente paso y el email de seguimiento).
+
+## 3. Accesibilidad y adaptación móvil
+
+| Comprobación | Resultado | Etiqueta |
+|---|---|---|
+| Lighthouse accesibilidad (móvil) | Home 100; artículo de diversificación 96 → 100 (migas subrayadas) | MEDIDO, prueba técnica en local, 02/12/2026 |
+| «Saltar al contenido» como primer elemento de foco | Sí en `/`, `/blog/diversificacion/` y `/prueba/` | MEDIDO (E2E) |
+| Imágenes con texto alternativo | Todas | MEDIDO (E2E) |
+| Campos de formulario con etiqueta | Todos | MEDIDO (E2E) |
+| Contraste del manifiesto | 1,41:1 → 5,79:1 (arena) y 4,16:1 (oro, texto grande) | Calculado (fórmula WCAG) |
+| Movimiento reducido | Con `prefers-reduced-motion` no se carga la escena 3D | Revisión de código |
+
+## 4. Rendimiento (Lighthouse móvil)
+
+| Versión | Rendimiento | LCP | CLS | Fuente |
+|---|---|---|---|---|
+| Web publicada antes de los cambios (URL real, 3 pasadas) | 58 | 3,0 s | — | `evidencias/lighthouse/antes_publicado/` |
+| Copia local de la Home publicada (3 pasadas) | 75 | 3,17 s | 0,002 | `evidencias/lighthouse/comparable_local/` |
+| Home de la rama final (3 pasadas) | 94 | 2,48 s | 0,002 | `evidencias/lighthouse/cierre_20261202/` |
+| Artículo de diversificación, antes → después | 91 → 98 | 3,37 → 2,10 s | 0,218 → 0 (máx.) | Idem |
+
+Todas son MEDIDO, prueba técnica. Las locales no llevan compresión. Referencia del profesor: 65 y LCP de 5,6 s. **Pendiente**: repetir sobre la URL publicada tras desplegar.

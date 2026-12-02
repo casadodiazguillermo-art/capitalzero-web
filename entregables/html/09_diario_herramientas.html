@@ -1,0 +1,231 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Diario de herramientas y evidencias</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+:root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
+nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
+h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
+</style></head>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Diario de herramientas y evidencias</h1>
+<p>Regla de oro del PDF (p. 9): <strong>herramienta → dato/evidencia → interpretación → decisión</strong>. Columnas del formato recomendado: herramienta, para qué, evidencia obtenida, decisión tomada y captura o enlace. Se añade la columna «interpretación» y la etiqueta del dato.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Fecha</th>
+<th>Herramienta</th>
+<th>Para qué</th>
+<th>Evidencia obtenida (etiqueta)</th>
+<th>Interpretación</th>
+<th>Decisión tomada</th>
+<th>Captura / enlace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>02/12/2026</td>
+<td>Fuente secundaria: Banco de España, ECF 2021</td>
+<td>Medir el conocimiento financiero del público</td>
+<td>18–34 años: 50 % acierta diversificación y 44 % interés compuesto (VERIFICADO)</td>
+<td>La diversificación no se domina por intuición</td>
+<td>Artículo de diversificación en Consideración; pieza P5; artículo planificado sobre interés compuesto</td>
+<td><code>evidencias/fuentes/ECF_2021.pdf</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td>02/12/2026</td>
+<td>Fuente secundaria: CNMV (nota y guía de finfluencers)</td>
+<td>Entender la conversación online sobre inversión</td>
+<td>≈10 % de unos 100 perfiles con incumplimientos (VERIFICADO)</td>
+<td>El público recibe recomendaciones de riesgo en redes</td>
+<td>Posicionamiento «formación, no asesoramiento»; carrusel P2; el asistente rechaza «qué comprar»</td>
+<td><code>evidencias/fuentes/cnmv_es_*.pdf</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>02/12/2026</td>
+<td>Fuente secundaria: nota de prensa de Banco Santander</td>
+<td>Validar el interés del segmento joven</td>
+<td>42 % interés muy elevado; 12 % conocimientos muy altos (VERIFICADO en la nota oficial del 2/10/2026; sin tamaño de muestra)</td>
+<td>Brecha entre interés y conocimiento</td>
+<td>Promesa «aprende antes de arriesgar»; corregida la fuente en Quiénes somos (ahora enlazada)</td>
+<td><a href="https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/10/solo-uno-de-cada-diez-jovenes-consultados-por-santander-cree-tener-conocimientos-elevados-sobre-inversion-pese-al-interes-por-aprender">Nota de Santander</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>02/12/2026</td>
+<td>Buscador + curl: valueschool.es</td>
+<td>Analizar el competidor directo</td>
+<td>Cursos de 90 a 680 €; Summit online 125 €; sin simulador en las páginas revisadas (VERIFICADO)</td>
+<td>El hueco competitivo está en la práctica</td>
+<td>USP del simulador; Starter a 9 €/mes</td>
+<td><code>evidencias/fuentes/valueschool.es_*.txt</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td>02/12/2026</td>
+<td>Buscador + curl: finanzasparatodos.es</td>
+<td>Segundo competidor (sustituto gratuito)</td>
+<td>Plan público (CNMV, BdE y Ministerio), gratuito, calculadoras y programa escolar; sin simulador de bolsa en lo revisado (VERIFICADO)</td>
+<td>No competir en contenido básico gratuito</td>
+<td>Contenido gratuito como entrada; enlazar a CNMV y BdE como fuentes fiables</td>
+<td><code>evidencias/fuentes/finanzasparatodos.es_*.txt</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td>02/12/2026</td>
+<td>curl + análisis on-page (title, meta, H1)</td>
+<td>Ver qué keywords trabajan los competidores</td>
+<td>Value School sin meta description y con varios H1; Finanzas para Todos posiciona «cómo invertir mi dinero» (VERIFICADO)</td>
+<td>La consulta genérica tiene un actor institucional; las de Consideración y «simulador» están menos trabajadas</td>
+<td>Priorizar «simulador de bolsa» y las keywords de Consideración</td>
+<td><code>evidencias/seo/competencia_onpage_20261202.txt</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td>02/12/2026</td>
+<td>Playwright (prueba de red sobre la URL publicada)</td>
+<td>Comprobar la medición GA4</td>
+<td>3 <code>page_view</code> por carga; cookies <code>_ga</code> sin consentimiento y tras rechazar (MEDIDO, prueba técnica <code>qa_ga4_20261202</code>)</td>
+<td>GTM cargado dos veces más gtag directo: datos inflados e incumplimiento del consentimiento</td>
+<td>Una sola instalación (gtag) con consentimiento básico; retirar GTM</td>
+<td><code>evidencias/ga4/ga4_red_publicado_20261202.txt</code></td>
+</tr>
+<tr>
+<td>8</td>
+<td>02/12/2026</td>
+<td>Lighthouse 12 (URL publicada)</td>
+<td>Rendimiento y LCP de partida</td>
+<td>Rendimiento 58; LCP 3,0 s; elemento LCP: el H1 (MEDIDO, prueba técnica)</td>
+<td>El cuello de botella no es la escena 3D, sino el H1 animado y los scripts</td>
+<td>H1 sin animación; scripts con <code>defer</code>; escena 3D diferida</td>
+<td><code>evidencias/lighthouse/antes_publicado/</code></td>
+</tr>
+<tr>
+<td>9</td>
+<td>02/12/2026</td>
+<td>Lighthouse 12 (local, antes/después de las fuentes)</td>
+<td>Validar la decisión sobre las fuentes</td>
+<td>Con Google Fonts asíncrono: LCP 1,70 s pero CLS de hasta 0,36. Autoalojadas: artículo con LCP 3,37 → 2,10 s y CLS máx. 0,218 → 0 (MEDIDO)</td>
+<td>Un LCP bajo no compensa un salto de diseño</td>
+<td>Fuentes autoalojadas en todas las páginas</td>
+<td><code>evidencias/lighthouse/cierre_20261202/RESUMEN.md</code></td>
+</tr>
+<tr>
+<td>10</td>
+<td>02/12/2026</td>
+<td>Lighthouse 12 (auditoría SEO)</td>
+<td>Revisión técnica SEO</td>
+<td><code>link-text</code>: enlace «Más información» no descriptivo (MEDIDO)</td>
+<td>Penaliza la accesibilidad y la comprensión del enlace</td>
+<td>«Más información sobre cookies»: SEO de la Home 92 → 100</td>
+<td>Idem</td>
+</tr>
+<tr>
+<td>11</td>
+<td>02/12/2026</td>
+<td>Script propio <code>tools/auditoria_seo.py</code></td>
+<td>Auditoría on-page antes/después</td>
+<td>Meta descriptions de 162–176 caracteres; title de la lección sin keyword; 4 rutas en 404 (MEDIDO)</td>
+<td>Se cortaban en los resultados de búsqueda y faltaban páginas por keyword</td>
+<td>Meta ≤ 155; title con keyword; rutas creadas</td>
+<td><code>evidencias/seo/auditoria_seo.md</code></td>
+</tr>
+<tr>
+<td>12</td>
+<td>02/12/2026</td>
+<td>Playwright (E2E, 63 pruebas)</td>
+<td>Validar UX, accesibilidad y conversión</td>
+<td>63/63 OK; <code>generate_lead</code> solo con envío válido y sin duplicados (MEDIDO, prueba técnica)</td>
+<td>La conversión es fiable y no envía datos personales</td>
+<td>Conversión principal = <code>generate_lead</code> en <code>/prueba/gracias/</code></td>
+<td><code>evidencias/e2e_local/resultados_e2e.json</code></td>
+</tr>
+<tr>
+<td>13</td>
+<td>02/12/2026</td>
+<td>Pruebas del asistente (<code>tests/asistente.test.js</code>)</td>
+<td>Evitar asesoramiento en el chat</td>
+<td>19/19 casos: rechaza qué comprar, recomendaciones personalizadas y promesas (MEDIDO)</td>
+<td>En Netlify no hay modelo de IA; uno de reglas es más seguro y predecible</td>
+<td>Asistente de reglas con filtro de rechazo previo</td>
+<td><code>tests/asistente.test.js</code></td>
+</tr>
+<tr>
+<td>14</td>
+<td>02/12/2026</td>
+<td>Hoja de cálculo (dashboard)</td>
+<td>Cuadro de mando con reglas</td>
+<td>34 fórmulas sin errores; «sin datos» con denominador 0 (comprobado)</td>
+<td>Sin campaña no hay conclusiones de captación</td>
+<td>Separar campaña, prueba técnica y estimado</td>
+<td><code>dashboard_capitalzero.xlsx</code></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Pendiente</td>
+<td>Google Trends</td>
+<td>Validar el interés y la estacionalidad</td>
+<td>—</td>
+<td>—</td>
+<td>Validar el keyword map y el calendario</td>
+<td>Captura pendiente (equipo)</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Pendiente</td>
+<td>Google Ads Keyword Planner</td>
+<td>Volumen y CPC</td>
+<td>—</td>
+<td>—</td>
+<td>Sustituir el CPC ESTIMADO del SEM</td>
+<td>Captura pendiente (equipo)</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Pendiente</td>
+<td>Ubersuggest o Ahrefs</td>
+<td>Dificultad y keywords de los competidores</td>
+<td>—</td>
+<td>—</td>
+<td>Completar §3 del SEO</td>
+<td>Captura pendiente (equipo)</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Pendiente</td>
+<td>GA4 (Tiempo real, DebugView e informes)</td>
+<td>Verificar la medición en producción</td>
+<td>—</td>
+<td>—</td>
+<td>Marcar <code>generate_lead</code> como evento clave</td>
+<td>Captura pendiente (equipo)</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Pendiente</td>
+<td>Google Forms (encuesta)</td>
+<td>Validar canales, frenos y precio</td>
+<td>—</td>
+<td>—</td>
+<td>Ver dossier §6</td>
+<td>Sin distribuir</td>
+</tr>
+<tr>
+<td>20</td>
+<td>02/12/2026</td>
+<td>IA generativa (Claude Code, Anthropic)</td>
+<td>Asistir en código, pruebas, auditorías y redacción</td>
+<td>Ver <a href="12_uso_ia.html"><code>12_uso_ia</code></a></td>
+<td>Acelera, pero exige verificar cada dato</td>
+<td>Toda cifra lleva fuente; la IA no sustituye las herramientas con login</td>
+<td><a href="12_uso_ia.html"><code>12_uso_ia</code></a></td>
+</tr>
+</tbody>
+</table></main></body></html>
