@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<script src="/assets/cz-analytics.js"></script>
+<script src="/cookies.js" defer></script>
+<title>Solicita tu prueba gratuita de 30 días · CapitalZero</title>
+<meta name="description" content="Solicita 30 días de prueba en CapitalZero, la escuela online para aprender a invertir desde cero con dinero virtual. Prototipo académico: no se cobra nada.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://capital-zero.netlify.app/prueba/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Solicita tu prueba gratuita de 30 días · CapitalZero">
+<meta property="og:description" content="Solicita 30 días de prueba en CapitalZero, la escuela online para aprender a invertir desde cero con dinero virtual. Prototipo académico: no se cobra nada.">
+<meta property="og:url" content="https://capital-zero.netlify.app/prueba/">
+<meta name="theme-color" content="#0f3e66">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f3e66'/%3E%3Cpath d='M29 17a15 15 0 1 0 0 30' fill='none' stroke='%23f4e3d1' stroke-width='7'/%3E%3Cpath d='M33 20.5h15L35 43.5h15' fill='none' stroke='%2317a2b8' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/cz-paginas.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="mast">
+  <div class="wrap mast-row">
+    <a class="logo" href="/">Capital<span>Zero</span></a>
+    <nav aria-label="Principal"><ul><li><a href="/#como-funciona">Cómo funciona</a></li><li><a href="/simulador/">Simulador</a></li><li><a href="/planes/">Planes</a></li><li><a href="/blog/">Blog</a></li><li><a href="/leccion/">Lección gratis</a></li><li><a href="/quienes-somos/">Quiénes somos</a></li></ul></nav>
+    <a class="btn btn-sm" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="nav">Solicitar prueba</a>
+  </div>
+</header>
+<main id="contenido">
+
+  <div class="wrap page-head">
+    <p class="crumbs"><a href="/">Inicio</a> / Solicitar prueba</p>
+    <span class="eyebrow">Prueba de 30 días</span>
+    <h1>Solicita tu prueba gratuita de 30 días</h1>
+    <p class="lede">Aprende a invertir desde cero con lecciones de 10 minutos y practica con dinero virtual antes de arriesgar tus ahorros.</p>
+    <p class="note warn"><strong>Esto es un prototipo académico.</strong> Al enviar el formulario se registra la solicitud en la demo y verás la confirmación. No se crea ninguna cuenta, no se pide ningún medio de pago, no se guarda tu nombre ni tu email y no se envía ninguna comunicación.</p>
+  </div>
+  <div class="wrap section" style="padding-top:0">
+    <form class="lead" id="leadForm" novalidate aria-describedby="formIntro">
+      <p id="formIntro" class="hint" style="margin-bottom:1rem">Todos los campos son obligatorios salvo que se indique lo contrario.</p>
+      <div class="error-summary" id="errSummary" role="alert" tabindex="-1" hidden>
+        <h2>Revisa estos campos</h2>
+        <ul class="list" id="errList"></ul>
+      </div>
+      <div class="field">
+        <label for="fNombre">Nombre</label>
+        <input type="text" id="fNombre" name="nombre" autocomplete="given-name" required aria-describedby="eNombre">
+        <p class="error" id="eNombre" hidden></p>
+      </div>
+      <div class="field">
+        <label for="fEmail">Email</label>
+        <input type="email" id="fEmail" name="email" autocomplete="email" inputmode="email" required aria-describedby="hEmail eEmail">
+        <p class="hint" id="hEmail">En la versión real lo usaríamos para activar tu prueba y avisarte antes de que termine.</p>
+        <p class="error" id="eEmail" hidden></p>
+      </div>
+      <fieldset aria-describedby="ePlan">
+        <legend>Plan que quieres probar</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="plan" value="starter"><span><strong>Starter</strong><br><small>9 €/mes tras la prueba</small></span></label>
+          <label class="choice"><input type="radio" name="plan" value="pro"><span><strong>Pro</strong><br><small>29 €/mes tras la prueba</small></span></label>
+          <label class="choice"><input type="radio" name="plan" value="elite"><span><strong>Elite</strong><br><small>99 €/mes tras la prueba</small></span></label>
+        </div>
+        <p class="error" id="ePlan" hidden></p>
+      </fieldset>
+      <div class="field">
+        <label for="fNivel">¿Desde dónde empiezas? <span class="hint">(opcional)</span></label>
+        <select id="fNivel" name="nivel">
+          <option value="">Prefiero no decirlo</option>
+          <option value="cero">Empiezo de cero</option>
+          <option value="algo">Ya invierto algo</option>
+          <option value="regular">Invierto con regularidad</option>
+        </select>
+      </div>
+      <div class="field">
+        <div class="check"><input type="checkbox" id="fPriv" name="privacidad" required aria-describedby="ePriv"><label for="fPriv">He leído la <a href="/legal/privacidad/">política de privacidad</a> y entiendo que esto es una demo.</label></div>
+        <p class="error" id="ePriv" hidden></p>
+      </div>
+      <button type="submit" class="btn" id="fSend">Solicitar mi prueba</button>
+    </form>
+    <h2>Qué pasa después</h2>
+    <ol class="steps-list">
+      <li><strong>Ves la confirmación</strong> con el plan elegido.</li>
+      <li><strong>En la versión real</strong> recibirías un email para activar tu acceso. En esta demo te enseñamos ese email, pero no se envía.</li>
+      <li><strong>Mientras tanto</strong> puedes hacer la <a href="/leccion/">lección gratuita</a> o probar el <a href="/simulador/">simulador</a>.</li>
+    </ol>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="logo" href="/">Capital<span>Zero</span></a><p style="margin-top:.6rem">Escuela de inversión online para jóvenes de toda España. Sede en Madrid.</p></div>
+      <div><h2>La escuela</h2><ul><li><a href="/quienes-somos/">Quiénes somos</a></li><li><a href="/planes/">Planes</a></li><li><a href="/prueba/">Solicitar prueba</a></li><li><a href="/quienes-somos/#contacto">Contacto</a></li></ul></div>
+      <div><h2>Aprende</h2><ul><li><a href="/blog/">Blog</a></li><li><a href="/simulador/">Simulador</a></li><li><a href="/leccion/">Lección gratis</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="/legal/aviso-legal/">Aviso legal</a></li><li><a href="/legal/privacidad/">Privacidad</a></li><li><a href="/legal/condiciones/">Condiciones</a></li><li><a href="/legal/cookies/">Cookies</a></li><li><a href="#" data-cookie-settings>Preferencias de cookies</a></li></ul></div>
+    </div>
+    <p class="disclaimer">CapitalZero es una escuela de formación. No presta servicios de asesoramiento en materia de inversión ni recomienda la compra o venta de instrumentos financieros concretos. El simulador usa dinero virtual y sus resultados no garantizan resultados con dinero real. Invertir conlleva riesgo de pérdida. © 2026 CapitalZero Escuela de Inversión · Proyecto académico: esta web es un prototipo.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  "use strict";
+  var form = document.getElementById("leadForm"), q = new URLSearchParams(location.search);
+  var plan = (q.get("plan") || "").toLowerCase();
+  var last = null; try { last = sessionStorage.getItem("cz_last_cta"); } catch (e) {}
+  // Ubicación del CTA: parámetro cta, utm_content (campañas externas), último CTA pulsado en la web o acceso directo
+  var cta = (q.get("cta") || q.get("utm_content") || last || (document.referrer.indexOf(location.host) > -1 ? "interno" : "directo")).replace(/[^a-z0-9_]/gi, "").slice(0, 40);
+  var r = form.querySelector('input[name="plan"][value="' + plan + '"]'); if (r) r.checked = true;
+  var rules = [
+    { el: "fNombre", err: "eNombre", ok: function (v) { return v.trim().length >= 2; }, msg: "Escribe tu nombre (al menos 2 letras)." },
+    { el: "fEmail", err: "eEmail", ok: function (v, e) { return e.checkValidity() && /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v.trim()); }, msg: "Escribe un email válido, por ejemplo nombre@dominio.es." },
+    { el: "plan", err: "ePlan", ok: function () { return !!form.querySelector('input[name="plan"]:checked'); }, msg: "Elige el plan que quieres probar." },
+    { el: "fPriv", err: "ePriv", ok: function (v, e) { return e.checked; }, msg: "Marca la casilla de privacidad para continuar." }
+  ];
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var bad = [];
+    rules.forEach(function (r) {
+      var e = r.el === "plan" ? form.querySelector('input[name="plan"]') : document.getElementById(r.el);
+      var ok = r.ok(e.value || "", e), msgEl = document.getElementById(r.err);
+      if (r.el !== "plan") e.setAttribute("aria-invalid", String(!ok));
+      msgEl.hidden = ok; msgEl.textContent = ok ? "" : r.msg;
+      if (!ok) bad.push({ id: r.el === "plan" ? form.querySelector('input[name="plan"]').id || "" : r.el, msg: r.msg, el: e });
+    });
+    var sum = document.getElementById("errSummary"), list = document.getElementById("errList");
+    if (bad.length) {
+      list.innerHTML = "";
+      bad.forEach(function (b) { var li = document.createElement("li"); var a = document.createElement("a"); a.href = "#"; a.textContent = b.msg; a.onclick = function (e) { e.preventDefault(); b.el.focus(); }; li.appendChild(a); list.appendChild(li); });
+      sum.hidden = false; sum.focus();
+      return;   // formulario inválido: no se registra nada en Analytics
+    }
+    sum.hidden = true;
+    var btn = document.getElementById("fSend"); btn.disabled = true; btn.textContent = "Registrando…";
+    var chosen = form.querySelector('input[name="plan"]:checked').value;
+    try {
+      // Solo datos no personales. Nombre y email NO se guardan ni se envían a ningún sitio.
+      sessionStorage.setItem("cz_lead_pendiente", JSON.stringify({ plan: chosen, cta_location: cta, nivel: form.nivel.value || "no_indica", t: Date.now() }));
+    } catch (e) {}
+    form.reset();
+    location.href = "/prueba/gracias/?plan=" + encodeURIComponent(chosen);
+  });
+})();
+</script>
+</body>
+</html>

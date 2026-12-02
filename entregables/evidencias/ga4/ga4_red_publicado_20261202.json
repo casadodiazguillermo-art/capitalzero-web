@@ -1,0 +1,999 @@
+[
+  {
+    "hora_utc": "2026-12-02T13:08:00.435Z",
+    "pagina": "/",
+    "estado_http": 200,
+    "consentimiento": "sin_eleccion",
+    "cz_consent": null,
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796216880",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796216881",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796216880",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:08:09.305Z",
+    "pagina": "/quienes-somos/",
+    "estado_http": 200,
+    "consentimiento": "sin_eleccion",
+    "cz_consent": null,
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796216889",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796216889",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796216889",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:08:18.035Z",
+    "pagina": "/blog/diversificacion/",
+    "estado_http": 200,
+    "consentimiento": "sin_eleccion",
+    "cz_consent": null,
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796216898",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796216898",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796216898",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:08:26.630Z",
+    "pagina": "/leccion/",
+    "estado_http": 200,
+    "consentimiento": "sin_eleccion",
+    "cz_consent": null,
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796216907",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796216907",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796216907",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:08:35.233Z",
+    "pagina": "/blog/",
+    "estado_http": 404,
+    "consentimiento": "sin_eleccion",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  },
+  {
+    "hora_utc": "2026-12-02T13:08:43.014Z",
+    "pagina": "/planes/",
+    "estado_http": 404,
+    "consentimiento": "sin_eleccion",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  },
+  {
+    "hora_utc": "2026-12-02T13:08:50.788Z",
+    "pagina": "/prueba/",
+    "estado_http": 404,
+    "consentimiento": "sin_eleccion",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  },
+  {
+    "hora_utc": "2026-12-02T13:08:58.597Z",
+    "pagina": "/",
+    "estado_http": 200,
+    "consentimiento": "rechazar",
+    "cz_consent": "denied",
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 1,
+      "eventos": [
+        "page_view"
+      ],
+      "gcs": [
+        "G100"
+      ]
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796216939",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796216939",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796216939",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:09:23.423Z",
+    "pagina": "/quienes-somos/",
+    "estado_http": 200,
+    "consentimiento": "rechazar",
+    "cz_consent": "denied",
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 1,
+      "eventos": [
+        "page_view"
+      ],
+      "gcs": [
+        "G100"
+      ]
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796216963",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796216963",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796216963",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:09:47.446Z",
+    "pagina": "/blog/diversificacion/",
+    "estado_http": 200,
+    "consentimiento": "rechazar",
+    "cz_consent": "denied",
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 1,
+      "eventos": [
+        "page_view"
+      ],
+      "gcs": [
+        "G100"
+      ]
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796216987",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796216988",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796216987",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:10:11.680Z",
+    "pagina": "/leccion/",
+    "estado_http": 200,
+    "consentimiento": "rechazar",
+    "cz_consent": "denied",
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 1,
+      "eventos": [
+        "page_view"
+      ],
+      "gcs": [
+        "G100"
+      ]
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796217012",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796217012",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796217012",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:10:35.980Z",
+    "pagina": "/blog/",
+    "estado_http": 404,
+    "consentimiento": "rechazar",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  },
+  {
+    "hora_utc": "2026-12-02T13:10:51.962Z",
+    "pagina": "/planes/",
+    "estado_http": 404,
+    "consentimiento": "rechazar",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  },
+  {
+    "hora_utc": "2026-12-02T13:11:08.051Z",
+    "pagina": "/prueba/",
+    "estado_http": 404,
+    "consentimiento": "rechazar",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  },
+  {
+    "hora_utc": "2026-12-02T13:11:24.042Z",
+    "pagina": "/",
+    "estado_http": 200,
+    "consentimiento": "aceptar",
+    "cz_consent": "granted",
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [
+        "user_engagement"
+      ],
+      "gcs": [
+        "G101"
+      ]
+    },
+    "recarga": {
+      "page_view": 1,
+      "eventos": [
+        "page_view"
+      ],
+      "gcs": [
+        "G101"
+      ]
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796217085",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796217085",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/?…",
+        "sid": "1796217085",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:11:48.711Z",
+    "pagina": "/quienes-somos/",
+    "estado_http": 200,
+    "consentimiento": "aceptar",
+    "cz_consent": "granted",
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [
+        "user_engagement"
+      ],
+      "gcs": [
+        "G101"
+      ]
+    },
+    "recarga": {
+      "page_view": 1,
+      "eventos": [
+        "page_view"
+      ],
+      "gcs": [
+        "G101"
+      ]
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796217109",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796217109",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/quienes-somos/?…",
+        "sid": "1796217109",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:12:12.425Z",
+    "pagina": "/blog/diversificacion/",
+    "estado_http": 200,
+    "consentimiento": "aceptar",
+    "cz_consent": "granted",
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 3,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [
+        "user_engagement"
+      ],
+      "gcs": [
+        "G101"
+      ]
+    },
+    "recarga": {
+      "page_view": 1,
+      "eventos": [
+        "page_view"
+      ],
+      "gcs": [
+        "G101"
+      ]
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796217132",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796217133",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/blog/diversificacion/?…",
+        "sid": "1796217132",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:12:36.279Z",
+    "pagina": "/leccion/",
+    "estado_http": 200,
+    "consentimiento": "aceptar",
+    "cz_consent": "granted",
+    "cookies_ga": [
+      "_ga",
+      "_ga_RT4VM4F7YQ"
+    ],
+    "carga1": {
+      "hits": 4,
+      "page_view": 3,
+      "eventos": [
+        "page_view",
+        "page_view",
+        "page_view",
+        "scroll"
+      ],
+      "gcs": [
+        null,
+        "G100"
+      ]
+    },
+    "tras_eleccion": {
+      "eventos": [
+        "user_engagement"
+      ],
+      "gcs": [
+        "G101"
+      ]
+    },
+    "recarga": {
+      "page_view": 1,
+      "eventos": [
+        "page_view"
+      ],
+      "gcs": [
+        "G101"
+      ]
+    },
+    "muestra": [
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796217156",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "gcs": "G100",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796217156",
+        "_fv": "1",
+        "_ss": "1",
+        "params": {}
+      },
+      {
+        "tid": "G-RT4VM4F7YQ",
+        "en": "page_view",
+        "dl": "https://capital-zero.netlify.app/leccion/?…",
+        "sid": "1796217156",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-02T13:13:00.217Z",
+    "pagina": "/blog/",
+    "estado_http": 404,
+    "consentimiento": "aceptar",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  },
+  {
+    "hora_utc": "2026-12-02T13:13:15.991Z",
+    "pagina": "/planes/",
+    "estado_http": 404,
+    "consentimiento": "aceptar",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  },
+  {
+    "hora_utc": "2026-12-02T13:13:31.769Z",
+    "pagina": "/prueba/",
+    "estado_http": 404,
+    "consentimiento": "aceptar",
+    "cz_consent": null,
+    "cookies_ga": [],
+    "carga1": {
+      "hits": 0,
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "tras_eleccion": {
+      "eventos": [],
+      "gcs": []
+    },
+    "recarga": {
+      "page_view": 0,
+      "eventos": [],
+      "gcs": []
+    },
+    "muestra": []
+  }
+]

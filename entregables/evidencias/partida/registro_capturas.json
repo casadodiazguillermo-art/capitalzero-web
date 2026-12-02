@@ -1,0 +1,114 @@
+[
+  {
+    "route": "/",
+    "device": "escritorio",
+    "status": 200,
+    "title": "Escuela de inversión para aprender desde cero · CapitalZero",
+    "when": "2026-12-02T13:01:29.434Z"
+  },
+  {
+    "route": "/quienes-somos/",
+    "device": "escritorio",
+    "status": 200,
+    "title": "Quiénes somos y contacto · CapitalZero",
+    "when": "2026-12-02T13:01:32.865Z"
+  },
+  {
+    "route": "/blog/",
+    "device": "escritorio",
+    "status": 404,
+    "title": "Page not found",
+    "when": "2026-12-02T13:01:35.277Z"
+  },
+  {
+    "route": "/planes/",
+    "device": "escritorio",
+    "status": 404,
+    "title": "Page not found",
+    "when": "2026-12-02T13:01:37.667Z"
+  },
+  {
+    "route": "/blog/balance/",
+    "device": "escritorio",
+    "status": 200,
+    "title": "Cómo analizar el balance de una empresa · CapitalZero",
+    "when": "2026-12-02T13:01:41.044Z"
+  },
+  {
+    "route": "/blog/diversificacion/",
+    "device": "escritorio",
+    "status": 200,
+    "title": "Cómo diversificar una cartera de inversión · CapitalZero",
+    "when": "2026-12-02T13:01:44.341Z"
+  },
+  {
+    "route": "/blog/buffett/",
+    "device": "escritorio",
+    "status": 200,
+    "title": "Warren Buffett: 10 lecciones de inversión · CapitalZero",
+    "when": "2026-12-02T13:01:47.642Z"
+  },
+  {
+    "route": "/leccion/",
+    "device": "escritorio",
+    "status": 200,
+    "title": "Qué es el drawdown: lección gratis · CapitalZero",
+    "when": "2026-12-02T13:01:50.990Z"
+  },
+  {
+    "route": "/",
+    "device": "movil",
+    "status": 200,
+    "title": "Escuela de inversión para aprender desde cero · CapitalZero",
+    "when": "2026-12-02T13:01:54.663Z"
+  },
+  {
+    "route": "/quienes-somos/",
+    "device": "movil",
+    "status": 200,
+    "title": "Quiénes somos y contacto · CapitalZero",
+    "when": "2026-12-02T13:01:58.151Z"
+  },
+  {
+    "route": "/blog/",
+    "device": "movil",
+    "status": 404,
+    "title": "Page not found",
+    "when": "2026-12-02T13:02:00.523Z"
+  },
+  {
+    "route": "/planes/",
+    "device": "movil",
+    "status": 404,
+    "title": "Page not found",
+    "when": "2026-12-02T13:02:02.910Z"
+  },
+  {
+    "route": "/blog/balance/",
+    "device": "movil",
+    "status": 200,
+    "title": "Cómo analizar el balance de una empresa · CapitalZero",
+    "when": "2026-12-02T13:02:06.273Z"
+  },
+  {
+    "route": "/blog/diversificacion/",
+    "device": "movil",
+    "status": 200,
+    "title": "Cómo diversificar una cartera de inversión · CapitalZero",
+    "when": "2026-12-02T13:02:09.547Z"
+  },
+  {
+    "route": "/blog/buffett/",
+    "device": "movil",
+    "status": 200,
+    "title": "Warren Buffett: 10 lecciones de inversión · CapitalZero",
+    "when": "2026-12-02T13:02:12.832Z"
+  },
+  {
+    "route": "/leccion/",
+    "device": "movil",
+    "status": 200,
+    "title": "Qué es el drawdown: lección gratis · CapitalZero",
+    "when": "2026-12-02T13:02:16.143Z"
+  }
+]

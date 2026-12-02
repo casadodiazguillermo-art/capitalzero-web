@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<script src="/assets/cz-analytics.js"></script>
+<script src="/cookies.js" defer></script>
+<title>Simulador de bolsa con dinero virtual (demo) · CapitalZero</title>
+<meta name="description" content="Prueba gratis un simulador de bolsa con dinero virtual: compara tres carteras de ejemplo con el S&amp;P 500 y mira su rentabilidad junto a su peor caída. Datos simulados.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://capital-zero.netlify.app/simulador/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Simulador de bolsa con dinero virtual (demo) · CapitalZero">
+<meta property="og:description" content="Prueba gratis un simulador de bolsa con dinero virtual: compara tres carteras de ejemplo con el S&amp;P 500 y mira su rentabilidad junto a su peor caída. Datos simulados.">
+<meta property="og:url" content="https://capital-zero.netlify.app/simulador/">
+<meta name="theme-color" content="#0f3e66">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f3e66'/%3E%3Cpath d='M29 17a15 15 0 1 0 0 30' fill='none' stroke='%23f4e3d1' stroke-width='7'/%3E%3Cpath d='M33 20.5h15L35 43.5h15' fill='none' stroke='%2317a2b8' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/cz-paginas.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="mast">
+  <div class="wrap mast-row">
+    <a class="logo" href="/">Capital<span>Zero</span></a>
+    <nav aria-label="Principal"><ul><li><a href="/#como-funciona">Cómo funciona</a></li><li><a href="/simulador/" aria-current="page">Simulador</a></li><li><a href="/planes/">Planes</a></li><li><a href="/blog/">Blog</a></li><li><a href="/leccion/">Lección gratis</a></li><li><a href="/quienes-somos/">Quiénes somos</a></li></ul></nav>
+    <a class="btn btn-sm" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="nav">Solicitar prueba</a>
+  </div>
+</header>
+<main id="contenido">
+
+  <div class="wrap page-head">
+    <p class="crumbs"><a href="/">Inicio</a> / Simulador</p>
+    <span class="eyebrow">Simulador · demo</span>
+    <h1>Simulador de bolsa con dinero virtual</h1>
+    <p class="lede">Elige una cartera de ejemplo y mira 24 meses frente al S&amp;P 500. Rentabilidad y riesgo, siempre juntos. Es una demo con datos simulados: en la escuela practicas con 50.000 € virtuales sobre empresas reales.</p>
+  </div>
+  <div class="wrap section" style="padding-top:0">
+    <div class="sim" data-sim-root data-page-type="simulador">
+      <div>
+        <p class="sim-tag">Datos simulados · 24 meses</p>
+        <div class="presets" role="group" aria-label="Carteras de ejemplo">
+          <button type="button" class="preset" data-preset="prudente" aria-pressed="false"><b>Prudente · 30/70</b><small>30 % acciones, 70 % renta fija</small></button>
+          <button type="button" class="preset" data-preset="equilibrada" aria-pressed="true"><b>Equilibrada · 60/40</b><small>60 % acciones, 40 % renta fija</small></button>
+          <button type="button" class="preset" data-preset="atrevida" aria-pressed="false"><b>Atrevida · 95/5</b><small>95 % acciones, concentrada en tecnología</small></button>
+        </div>
+        <p class="note-sim" style="margin-top:1rem">Ejemplo educativo: no son rentabilidades reales, pasadas ni futuras, ni una recomendación de inversión.</p>
+      </div>
+      <div>
+        <svg class="chart" viewBox="0 0 600 280" role="img" aria-labelledby="simDesc">
+          <desc id="simDesc" data-sim="desc">Evolución simulada de la cartera frente al S&amp;P 500 durante 24 meses</desc>
+          <g data-sim="grid"></g><path class="ap" data-sim="area"/><path class="li" data-sim="idx"/><path class="lp" data-sim="port"/><circle class="dot" r="5" data-sim="dot"/>
+        </svg>
+        <div class="legend" aria-hidden="true"><span>— Tu cartera</span><span>- - S&amp;P 500 simulado</span></div>
+        <div class="metrics">
+          <div class="metric"><span>Rentabilidad</span><b data-sim="ret">0</b></div>
+          <div class="metric"><span>Volatilidad</span><b data-sim="vol">0</b></div>
+          <div class="metric"><span>Peor caída</span><b class="down" data-sim="dd">0</b></div>
+          <div class="metric"><span>Frente al S&amp;P 500</span><b data-sim="vs">0</b></div>
+        </div>
+        <p class="verdict" data-sim="verdict" aria-live="polite"></p>
+      </div>
+    </div>
+    <h2>Resultados de las tres carteras</h2>
+    <div class="table-wrap" data-sim-root-table>
+      <table>
+        <caption>Datos simulados a 24 meses (base 100)</caption>
+        <thead><tr><th scope="col">Cartera</th><th scope="col">Rentabilidad</th><th scope="col">Volatilidad anual</th><th scope="col">Peor caída</th><th scope="col">Frente al S&amp;P 500</th></tr></thead>
+        <tbody data-sim="tabla">
+          <tr><th scope='row'>Prudente <small>(30/70)</small></th><td>+8,9 %</td><td>4,6 %</td><td>−4,4 %</td><td>−3,9 pp</td></tr><tr><th scope='row'>Equilibrada <small>(60/40)</small></th><td>+9,5 %</td><td>8,5 %</td><td>−8,0 %</td><td>−3,3 pp</td></tr><tr><th scope='row'>Atrevida <small>(95/5)</small></th><td>+18,2 %</td><td>19,6 %</td><td>−22,7 %</td><td>+5,4 pp</td></tr>
+          <tr><th scope='row'>S&amp;P 500 simulado</th><td>+12,8 %</td><td>12,8 %</td><td>−14,2 %</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h2>Qué significa cada cifra</h2>
+    <ul class="list">
+      <li><strong>Rentabilidad:</strong> cuánto sube o baja la cartera en los 24 meses.</li>
+      <li><strong>Volatilidad:</strong> cuánto oscila mes a mes, expresada en términos anuales.</li>
+      <li><strong>Peor caída:</strong> la mayor bajada desde un máximo. Es la cifra que decide si aguantas o vendes en pánico. La explicamos en la <a href="/leccion/">lección gratuita</a>.</li>
+      <li><strong>Frente al S&amp;P 500:</strong> diferencia en puntos porcentuales con el índice simulado.</li>
+    </ul>
+    <h2>Las carteras en imágenes</h2>
+    <figure>
+      <img src="/assets/img/simulador-rentabilidad-vs-peor-caida-tres-carteras.webp" width="1200" height="630" loading="lazy" decoding="async"
+           alt="Gráfico de barras, datos simulados. Rentabilidad y peor caída: Prudente +8,9 % y −4,4 %; Equilibrada +9,5 % y −8,0 %; Atrevida +18,2 % y −22,7 %; S&amp;P 500 simulado +12,8 % y −14,2 %.">
+      <figcaption>Más rentabilidad esperada viene con caídas más profundas: la cartera atrevida gana más, pero llega a caer un 22,7 %.</figcaption>
+    </figure>
+      <figure>
+        <img src="/assets/img/simulador-cartera-prudente-vs-sp500-24-meses.webp" width="1200" height="630" loading="lazy" decoding="async"
+             alt="Gráfico de líneas, datos simulados: la cartera prudente (30/70) termina los 24 meses en +8,9 % frente al +12,8 % del S&amp;P 500 simulado, con una peor caída de −4,4 % frente al −14,2 % del índice.">
+        <figcaption>Cartera prudente (30/70) frente al S&amp;P 500 simulado. Rentabilidad +8,9 %, volatilidad 4,6 %, peor caída −4,4 %, diferencia −3,9 pp.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/img/simulador-cartera-equilibrada-vs-sp500-24-meses.webp" width="1200" height="630" loading="lazy" decoding="async"
+             alt="Gráfico de líneas, datos simulados: la cartera equilibrada (60/40) termina los 24 meses en +9,5 % frente al +12,8 % del S&amp;P 500 simulado, con una peor caída de −8,0 % frente al −14,2 % del índice.">
+        <figcaption>Cartera equilibrada (60/40) frente al S&amp;P 500 simulado. Rentabilidad +9,5 %, volatilidad 8,5 %, peor caída −8,0 %, diferencia −3,3 pp.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/img/simulador-cartera-atrevida-vs-sp500-24-meses.webp" width="1200" height="630" loading="lazy" decoding="async"
+             alt="Gráfico de líneas, datos simulados: la cartera atrevida (95/5) termina los 24 meses en +18,2 % frente al +12,8 % del S&amp;P 500 simulado, con una peor caída de −22,7 % frente al −14,2 % del índice.">
+        <figcaption>Cartera atrevida (95/5) frente al S&amp;P 500 simulado. Rentabilidad +18,2 %, volatilidad 19,6 %, peor caída −22,7 %, diferencia +5,4 pp.</figcaption>
+      </figure>
+    <p><a class="btn" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="simulador">Practica con 50.000 € virtuales: solicita la prueba</a></p>
+    <p class="note">Para entender por qué repartir el riesgo cambia estas cifras, lee <a href="/blog/diversificacion/">cómo diversificar una cartera de inversión</a>.</p>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="logo" href="/">Capital<span>Zero</span></a><p style="margin-top:.6rem">Escuela de inversión online para jóvenes de toda España. Sede en Madrid.</p></div>
+      <div><h2>La escuela</h2><ul><li><a href="/quienes-somos/">Quiénes somos</a></li><li><a href="/planes/">Planes</a></li><li><a href="/prueba/">Solicitar prueba</a></li><li><a href="/quienes-somos/#contacto">Contacto</a></li></ul></div>
+      <div><h2>Aprende</h2><ul><li><a href="/blog/">Blog</a></li><li><a href="/simulador/">Simulador</a></li><li><a href="/leccion/">Lección gratis</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="/legal/aviso-legal/">Aviso legal</a></li><li><a href="/legal/privacidad/">Privacidad</a></li><li><a href="/legal/condiciones/">Condiciones</a></li><li><a href="/legal/cookies/">Cookies</a></li><li><a href="#" data-cookie-settings>Preferencias de cookies</a></li></ul></div>
+    </div>
+    <p class="disclaimer">CapitalZero es una escuela de formación. No presta servicios de asesoramiento en materia de inversión ni recomienda la compra o venta de instrumentos financieros concretos. El simulador usa dinero virtual y sus resultados no garantizan resultados con dinero real. Invertir conlleva riesgo de pérdida. © 2026 CapitalZero Escuela de Inversión · Proyecto académico: esta web es un prototipo.</p>
+  </div>
+</footer>
+<script src="/assets/cz-simulador.js"></script>
+<script>CZSim.mount(document.querySelector("[data-sim-root]"));</script>
+</body>
+</html>

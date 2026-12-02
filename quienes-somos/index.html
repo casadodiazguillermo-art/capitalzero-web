@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MPFWSC4R"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -10,6 +9,8 @@
 <meta charset="UTF-8">
 <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("anim")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="/assets/cz-analytics.js"></script>
+<script src="/cookies.js" defer></script>
 <title>Quiénes somos y contacto · CapitalZero</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f3e66'/%3E%3Cpath d='M29 17a15 15 0 1 0 0 30' fill='none' stroke='%23f4e3d1' stroke-width='7'/%3E%3Cpath d='M33 20.5h15L35 43.5h15' fill='none' stroke='%2317a2b8' stroke-width='7'/%3E%3C/svg%3E">
 <meta name="description" content="Conoce a CapitalZero: la escuela de inversión para jóvenes que enseña a invertir a largo plazo practicando con dinero virtual. Misión, valores, equipo y contacto.">
@@ -18,7 +19,7 @@
 <meta property="og:title" content="Quiénes somos · CapitalZero">
 <meta property="og:description" content="Que ninguna persona joven arriesgue su primer euro en bolsa sin haber aprendido y practicado antes.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"Quiénes somos · CapitalZero","inLanguage":"es-ES","about":{"@type":"EducationalOrganization","name":"CapitalZero Escuela de Inversión","url":"https://capital-zero.netlify.app/","areaServed":"ES","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"slogan":"Aprende a invertir antes de arriesgar tu primer euro"}}</script>
-<link rel="canonical" href="/quienes-somos/">
+<link rel="canonical" href="https://capital-zero.netlify.app/quienes-somos/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
@@ -264,6 +265,7 @@ a:hover { text-decoration-thickness: 2px; }
 </style>
 </head>
 <body>
+<a class="skip" href="#contenido" style="position:absolute;left:12px;top:-60px;z-index:100;background:#0f3e66;color:#f4e3d1;padding:10px 16px;border-radius:99px;font-weight:700" onfocus="this.style.top='12px'" onblur="this.style.top='-60px'">Saltar al contenido</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <header class="mast">
   <div class="wrap mast-row">
@@ -271,16 +273,18 @@ a:hover { text-decoration-thickness: 2px; }
     <nav aria-label="Secciones">
       <ul>
         <li><a href="/#como-funciona">Cómo funciona</a></li>
-        <li><a href="/#planes">Planes</a></li>
-        <li><a href="/#blog">Blog</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="/simulador/">Simulador</a></li>
+        <li><a href="/planes/">Planes</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/leccion/">Lección gratis</a></li>
+        <li><a href="/quienes-somos/">Quiénes somos</a></li>
       </ul>
     </nav>
-    <a class="btn btn-sm" href="/#planes">Prueba 30 días gratis</a>
+    <a class="btn btn-sm" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="nav_quienes-somos">Solicitar prueba</a>
   </div>
 </header>
 
-<main>
+<main id="contenido">
   <header class="art-head" id="artHead">
     <div class="wrap">
       <p class="crumbs"><a href="/">Inicio</a><span>/</span>Quiénes somos</p>
@@ -313,9 +317,9 @@ a:hover { text-decoration-thickness: 2px; }
   <h2>Por qué existimos</h2>
   <p>Tres datos públicos explican el hueco que queremos cubrir:</p>
   <div class="cols">
-    <div><span class="stat num">19&nbsp;%</span><p>de los adultos en España responde bien a las tres preguntas financieras básicas (inflación, interés compuesto y diversificación).</p><span class="src">Banco de España y CNMV, Encuesta de Competencias Financieras 2021</span></div>
-    <div><span class="stat num">42&nbsp;%</span><p>de los jóvenes de 18 a 30 años tiene un interés muy alto en invertir, pero solo 1 de cada 10 cree que sabe mucho de inversión.</p><span class="src">Banco Santander, encuesta a jóvenes, octubre de 2026</span></div>
-    <div><span class="stat num">10&nbsp;%</span><p>de unos 100 perfiles de finfluencers revisados por la CNMV incumplía la normativa o podía estar asesorando sin autorización.</p><span class="src">CNMV, revisión de perfiles en redes, abril de 2026</span></div>
+    <div><span class="stat num">50&nbsp;%</span><p>de las personas de 18 a 34 años en España responde bien a la pregunta sobre diversificación del riesgo, y solo el 44 % a la de interés compuesto.</p><span class="src"><a href="https://www.bde.es/f/webbe/SES/AnalisisEconomico/Competencis_Financieras/EncuestaCompetencias_2021.pdf" rel="noopener">Banco de España, Encuesta de Competencias Financieras 2021</a> (trabajo de campo de noviembre de 2021 a julio de 2022, publicada en noviembre de 2023)</span></div>
+    <div><span class="stat num">42&nbsp;%</span><p>de los jóvenes de 18 a 30 años consultados tiene un interés muy alto en invertir, pero solo el 12 % cree que sus conocimientos son muy altos.</p><span class="src">Banco Santander, estudio exploratorio, octubre de 2026 (nota de prensa; no publica el tamaño de la muestra)</span></div>
+    <div><span class="stat num">10&nbsp;%</span><p>de unos 100 perfiles de finfluencers revisados por la CNMV incumplía las normas sobre recomendaciones o podía estar asesorando sin autorización.</p><span class="src"><a href="https://www.cnmv.es/webservices/verdocumento/ver?t=%7b0ada4936-561e-4e5b-abde-c2a8802b1eb7%7d" rel="noopener">CNMV, nota de prensa del 9 de abril de 2026</a></span></div>
   </div>
   <p>Interés hay de sobra. Lo que falta es formación seria, independiente y práctica, explicada en el lenguaje y en los formatos que usamos los jóvenes.</p>
 </div>
@@ -346,7 +350,7 @@ a:hover { text-decoration-thickness: 2px; }
   <p>Las mentorías y tutorías las imparten analistas con experiencia en gestión de carteras, con perfiles públicos que podrás consultar antes de reservar.</p>
   <div class="ctas">
     <a class="btn" href="/leccion/">Haz una lección gratis</a>
-    <a class="btn btn-ghost" href="/#planes">Ver planes</a>
+    <a class="btn btn-ghost" href="/planes/">Ver planes</a>
   </div>
 </div>
 
@@ -372,7 +376,7 @@ a:hover { text-decoration-thickness: 2px; }
 <footer class="foot">
   <div class="wrap foot-row">
     <a class="logo logo-sm" href="/">Capital<span>Zero</span></a>
-    <p>© 2026 CapitalZero Escuela de Inversión. Proyecto académico: esta web es una maqueta.</p>
+    <p><a href="/quienes-somos/">Quiénes somos</a> · <a href="/quienes-somos/#contacto">Contacto</a> · <a href="/legal/aviso-legal/">Aviso legal</a> · <a href="/legal/privacidad/">Privacidad</a> · <a href="/legal/cookies/">Cookies</a> · <a href="#" data-cookie-settings>Preferencias de cookies</a> · © 2026 CapitalZero Escuela de Inversión. Proyecto académico: esta web es un prototipo.</p>
   </div>
 </footer>
 <script>

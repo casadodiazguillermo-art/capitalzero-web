@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MPFWSC4R"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -10,6 +9,8 @@
 <meta charset="UTF-8">
 <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("anim")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="/assets/cz-analytics.js"></script>
+<script src="/cookies.js" defer></script>
 <title>Qué es el drawdown: lección gratis · CapitalZero</title>
 <meta name="description" content="Lección gratis y sin registro: qué es la peor caída (drawdown) de una inversión, cómo se calcula y por qué decide si aguantas. Con pregunta y calculadora para practicar.">
 <meta property="og:type" content="article">
@@ -19,7 +20,7 @@
 <meta property="og:url" content="https://capital-zero.netlify.app/leccion/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f3e66'/%3E%3Cpath d='M29 17a15 15 0 1 0 0 30' fill='none' stroke='%23f4e3d1' stroke-width='7'/%3E%3Cpath d='M33 20.5h15L35 43.5h15' fill='none' stroke='%2317a2b8' stroke-width='7'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "La peor caída (drawdown)", "description": "Lección gratis y sin registro: qué es la peor caída (drawdown) de una inversión, cómo se calcula y por qué decide si aguantas. Con pregunta y calculadora para practicar.", "inLanguage": "es-ES", "educationalLevel": "Inicial", "timeRequired": "PT10M", "isAccessibleForFree": true, "learningResourceType": "Lección", "provider": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}, "url": "https://capital-zero.netlify.app/leccion/"}</script>
-<link rel="canonical" href="/leccion/">
+<link rel="canonical" href="https://capital-zero.netlify.app/leccion/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
@@ -323,23 +324,26 @@ a:hover { text-decoration-thickness: 2px; }
 </style>
 </head>
 <body>
+<a class="skip" href="#contenido" style="position:absolute;left:12px;top:-60px;z-index:100;background:#0f3e66;color:#f4e3d1;padding:10px 16px;border-radius:99px;font-weight:700" onfocus="this.style.top='12px'" onblur="this.style.top='-60px'">Saltar al contenido</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <header class="mast">
   <div class="wrap mast-row">
     <a class="logo" href="/">Capital<span>Zero</span></a>
     <nav aria-label="Secciones">
       <ul>
-        <li><a href="/#blog">Blog</a></li>
         <li><a href="/#como-funciona">Cómo funciona</a></li>
-        <li><a href="/#planes">Planes</a></li>
+        <li><a href="/simulador/">Simulador</a></li>
+        <li><a href="/planes/">Planes</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/leccion/">Lección gratis</a></li>
         <li><a href="/quienes-somos/">Quiénes somos</a></li>
       </ul>
     </nav>
-    <a class="btn btn-sm" href="/#planes">Prueba 30 días gratis</a>
+    <a class="btn btn-sm" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="nav_leccion">Solicitar prueba</a>
   </div>
 </header>
 
-<main>
+<main id="contenido">
   <header class="art-head" id="artHead">
     <div class="wrap">
       <h1>La peor caída</h1>
@@ -449,7 +453,7 @@ a:hover { text-decoration-thickness: 2px; }
       <section class="art-cta" aria-labelledby="cta-title">
         <h2 id="cta-title">Así son todas las lecciones</h2>
         <p>Diez minutos, una idea, una pregunta y un ejercicio en el simulador con dinero virtual. Empieza con la ruta de la primera semana y compara tu cartera con el S&amp;P 500. Los primeros 30 días son gratis.</p>
-        <a class="btn" href="/#planes">Empieza tus 30 días gratis
+        <a class="btn" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="leccion">Solicita tus 30 días gratis
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </section>
       <p class="disclaimer">Contenido educativo. No constituye asesoramiento en materia de inversión ni una recomendación de compra o venta de ningún instrumento financiero. Invertir conlleva riesgo de pérdida.</p>
@@ -460,9 +464,9 @@ a:hover { text-decoration-thickness: 2px; }
     <div class="wrap">
       <h2 id="more-title">Sigue aprendiendo en el blog</h2>
       <div class="more-grid">
-<a class="more-item" href="/blog/balance/"><span class="more-meta"><b>Análisis</b> · 12 min</span><span class="more-title">Cómo analizar un balance empresarial</span></a>
-<a class="more-item" href="/blog/diversificacion/"><span class="more-meta"><b>Estrategia</b> · 14 min</span><span class="more-title">Diversificación: tu mejor aliada</span></a>
-<a class="more-item" href="/blog/buffett/"><span class="more-meta"><b>Grandes inversores</b> · 15 min</span><span class="more-title">Warren Buffett: lecciones de inversión</span></a>
+<a class="more-item" href="/blog/balance/"><span class="more-meta"><b>Analizar empresas</b> · 12 min</span><span class="more-title">Cómo analizar el balance de una empresa</span></a>
+<a class="more-item" href="/blog/diversificacion/"><span class="more-meta"><b>Construir cartera</b> · 14 min</span><span class="more-title">Cómo diversificar una cartera de inversión</span></a>
+<a class="more-item" href="/blog/buffett/"><span class="more-meta"><b>Mentalidad del inversor</b> · 15 min</span><span class="more-title">Warren Buffett: 10 lecciones de inversión</span></a>
       </div>
     </div>
   </section>
@@ -471,7 +475,7 @@ a:hover { text-decoration-thickness: 2px; }
 <footer class="foot">
   <div class="wrap foot-row">
     <a class="logo logo-sm" href="/">Capital<span>Zero</span></a>
-    <p><a href="/quienes-somos/">Quiénes somos</a> · <a href="/quienes-somos/#contacto">Contacto</a> · © 2026 CapitalZero Escuela de Inversión. Proyecto académico: esta web es una maqueta.</p>
+    <p><a href="/quienes-somos/">Quiénes somos</a> · <a href="/quienes-somos/#contacto">Contacto</a> · <a href="/legal/aviso-legal/">Aviso legal</a> · <a href="/legal/privacidad/">Privacidad</a> · <a href="/legal/cookies/">Cookies</a> · <a href="#" data-cookie-settings>Preferencias de cookies</a> · © 2026 CapitalZero Escuela de Inversión. Proyecto académico: esta web es un prototipo.</p>
   </div>
 </footer>
 

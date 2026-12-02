@@ -1,0 +1,322 @@
+{
+  "base": "http://127.0.0.1:8080",
+  "fecha": "2026-12-02T13:32:13.434Z",
+  "fallos": 0,
+  "resultados": [
+    {
+      "prueba": "Ruta / responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /blog/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /planes/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /prueba/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /prueba/gracias/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /simulador/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /blog/diversificacion/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /blog/balance/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /blog/buffett/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /leccion/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /quienes-somos/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /quienes-somos/#contacto responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /legal/aviso-legal/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /legal/privacidad/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /legal/condiciones/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta /legal/cookies/ responde 200 sin errores JS",
+      "resultado": "OK",
+      "detalle": "HTTP 200"
+    },
+    {
+      "prueba": "Ruta inexistente devuelve 404 con página propia",
+      "resultado": "OK",
+      "detalle": "HTTP 404"
+    },
+    {
+      "prueba": "Enlaces internos sin errores",
+      "resultado": "OK",
+      "detalle": "17 URL internas revisadas"
+    },
+    {
+      "prueba": "Consentimiento «sin elección» en /",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «sin elección» en /blog/",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «sin elección» en /blog/diversificacion/",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «sin elección» en /planes/",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «sin elección» en /prueba/",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «rechazar» en /",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «rechazar» en /blog/",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «rechazar» en /blog/diversificacion/",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «rechazar» en /planes/",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «rechazar» en /prueba/",
+      "resultado": "OK",
+      "detalle": "page_view=0 · hits=0 · gtag.js cargado=0 · cookies _ga=0"
+    },
+    {
+      "prueba": "Consentimiento «aceptar» en /",
+      "resultado": "OK",
+      "detalle": "page_view=1 · hits=1 · gtag.js cargado=1 · cookies _ga=2 · gcs=G101"
+    },
+    {
+      "prueba": "Recarga con consentimiento: 1 page_view por carga",
+      "resultado": "OK",
+      "detalle": "page_view acumulados=2"
+    },
+    {
+      "prueba": "Consentimiento «aceptar» en /blog/",
+      "resultado": "OK",
+      "detalle": "page_view=1 · hits=1 · gtag.js cargado=1 · cookies _ga=2 · gcs=G101"
+    },
+    {
+      "prueba": "Consentimiento «aceptar» en /blog/diversificacion/",
+      "resultado": "OK",
+      "detalle": "page_view=1 · hits=1 · gtag.js cargado=1 · cookies _ga=2 · gcs=G101"
+    },
+    {
+      "prueba": "Consentimiento «aceptar» en /planes/",
+      "resultado": "OK",
+      "detalle": "page_view=1 · hits=1 · gtag.js cargado=1 · cookies _ga=2 · gcs=G101"
+    },
+    {
+      "prueba": "Consentimiento «aceptar» en /prueba/",
+      "resultado": "OK",
+      "detalle": "page_view=1 · hits=1 · gtag.js cargado=1 · cookies _ga=2 · gcs=G101"
+    },
+    {
+      "prueba": "Banner visible sin elección previa",
+      "resultado": "OK",
+      "detalle": ""
+    },
+    {
+      "prueba": "Aceptar en el banner envía 1 page_view; rechazar después borra cookies _ga",
+      "resultado": "OK",
+      "detalle": "page_view=1 · cookies tras aceptar=2 · tras rechazar=0"
+    },
+    {
+      "prueba": "Caso 1 · clic en CTA sin enviar: generate_lead = 0",
+      "resultado": "OK",
+      "detalle": "cta_trial_click=1 (plan=pro, ubicación=articulo_balance) · generate_lead=0"
+    },
+    {
+      "prueba": "Plan preseleccionado desde el CTA",
+      "resultado": "OK",
+      "detalle": ""
+    },
+    {
+      "prueba": "Caso 2 · formulario vacío: errores accesibles y generate_lead = 0",
+      "resultado": "OK",
+      "detalle": "resumen de errores con foco=true · aria-invalid nombre=true · generate_lead=0"
+    },
+    {
+      "prueba": "Caso 2b · email inválido: generate_lead = 0",
+      "resultado": "OK",
+      "detalle": "Escribe un email válido, por ejemplo nombre@dominio.es."
+    },
+    {
+      "prueba": "Caso 3 · envío válido: generate_lead = 1",
+      "resultado": "OK",
+      "detalle": "parámetros: plan=pro, cta_location=articulo_balance, form_id=prueba_30_dias, nivel=no_indica"
+    },
+    {
+      "prueba": "Recargar la confirmación no duplica generate_lead",
+      "resultado": "OK",
+      "detalle": "generate_lead acumulados=1 · page_view de confirmación=2"
+    },
+    {
+      "prueba": "Ningún hit contiene nombre ni email",
+      "resultado": "OK",
+      "detalle": "6 hits revisados"
+    },
+    {
+      "prueba": "UTM de la sesión visible en el primer hit (atribución)",
+      "resultado": "OK",
+      "detalle": "dl con utm_source=prueba_tecnica"
+    },
+    {
+      "prueba": "Ancla #planes deja visible el titular (escritorio)",
+      "resultado": "OK",
+      "detalle": "menú termina en 65 px · titular empieza en 300 px"
+    },
+    {
+      "prueba": "Ancla #planes deja visible el titular (móvil)",
+      "resultado": "OK",
+      "detalle": "menú termina en 65 px · titular empieza en 218 px"
+    },
+    {
+      "prueba": "Móvil: el panel del asistente está cerrado al cargar",
+      "resultado": "OK",
+      "detalle": ""
+    },
+    {
+      "prueba": "Móvil: escena 3D sustituida por imagen estática (sin three.js)",
+      "resultado": "OK",
+      "detalle": "peticiones a three.js=0"
+    },
+    {
+      "prueba": "Móvil: el menú se abre y muestra Blog y Planes",
+      "resultado": "OK",
+      "detalle": ""
+    },
+    {
+      "prueba": "Teclado en /: primer Tab = «Saltar al contenido» visible",
+      "resultado": "OK",
+      "detalle": "foco en «Saltar al contenido», top=12"
+    },
+    {
+      "prueba": "Teclado en /blog/diversificacion/: primer Tab = «Saltar al contenido» visible",
+      "resultado": "OK",
+      "detalle": "foco en «Saltar al contenido», top=12"
+    },
+    {
+      "prueba": "Teclado en /prueba/: primer Tab = «Saltar al contenido» visible",
+      "resultado": "OK",
+      "detalle": "foco en «Saltar al contenido», top=12"
+    },
+    {
+      "prueba": "Todas las imágenes tienen texto alternativo",
+      "resultado": "OK",
+      "detalle": ""
+    },
+    {
+      "prueba": "Campos del formulario con etiqueta",
+      "resultado": "OK",
+      "detalle": ""
+    },
+    {
+      "prueba": "Simulador / · prudente: tarjeta y explicación = datos de las imágenes",
+      "resultado": "OK",
+      "detalle": "rentabilidad +8,9 % · peor caída −4,4 %"
+    },
+    {
+      "prueba": "Simulador / · equilibrada: tarjeta y explicación = datos de las imágenes",
+      "resultado": "OK",
+      "detalle": "rentabilidad +9,5 % · peor caída −8,0 %"
+    },
+    {
+      "prueba": "Simulador / · atrevida: tarjeta y explicación = datos de las imágenes",
+      "resultado": "OK",
+      "detalle": "rentabilidad +18,2 % · peor caída −22,7 %"
+    },
+    {
+      "prueba": "Simulador /simulador/ · prudente: tarjeta y explicación = datos de las imágenes",
+      "resultado": "OK",
+      "detalle": "rentabilidad +8,9 % · peor caída −4,4 %"
+    },
+    {
+      "prueba": "Simulador /simulador/ · equilibrada: tarjeta y explicación = datos de las imágenes",
+      "resultado": "OK",
+      "detalle": "rentabilidad +9,5 % · peor caída −8,0 %"
+    },
+    {
+      "prueba": "Simulador /simulador/ · atrevida: tarjeta y explicación = datos de las imágenes",
+      "resultado": "OK",
+      "detalle": "rentabilidad +18,2 % · peor caída −22,7 %"
+    },
+    {
+      "prueba": "Uso del simulador registra simulator_use (una vez por cartera y página)",
+      "resultado": "OK",
+      "detalle": "simulator_use=6"
+    },
+    {
+      "prueba": "Asistente: responde a un concepto general",
+      "resultado": "OK",
+      "detalle": "Diversificar es repartir el dinero entre activos que no se mueven igual (sectores, países,"
+    },
+    {
+      "prueba": "Asistente: rechaza qué comprar",
+      "resultado": "OK",
+      "detalle": "No puedo decirte qué comprar, vender o mantener. CapitalZero es formación, no asesoramient"
+    }
+  ]
+}

@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MPFWSC4R"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -10,6 +9,8 @@
 <meta charset="UTF-8">
 <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("anim")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="/assets/cz-analytics.js"></script>
+<script src="/cookies.js" defer></script>
 <title>Cómo analizar el balance de una empresa · CapitalZero</title>
 <meta name="description" content="Aprende a analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios financieros clave (liquidez, endeudamiento, solvencia y ROE) y un ejemplo resuelto.">
 <meta property="og:type" content="article">
@@ -20,7 +21,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f3e66'/%3E%3Cpath d='M29 17a15 15 0 1 0 0 30' fill='none' stroke='%23f4e3d1' stroke-width='7'/%3E%3Cpath d='M33 20.5h15L35 43.5h15' fill='none' stroke='%2317a2b8' stroke-width='7'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cómo analizar el balance de una empresa", "description": "Aprende a analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios financieros clave (liquidez, endeudamiento, solvencia y ROE) y un ejemplo resuelto.", "inLanguage": "es-ES", "datePublished": "2026-09-28", "dateModified": "2026-10-27", "author": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}, "publisher": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}, "mainEntityOfPage": "https://capital-zero.netlify.app/blog/balance/", "keywords": "análisis de balances, ratios financieros, balance de situación"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://capital-zero.netlify.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://capital-zero.netlify.app/#blog"}, {"@type": "ListItem", "position": 3, "name": "Cómo analizar el balance de una empresa", "item": "https://capital-zero.netlify.app/blog/balance/"}]}</script>
-<link rel="canonical" href="/blog/balance/">
+<link rel="canonical" href="https://capital-zero.netlify.app/blog/balance/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
@@ -245,29 +246,32 @@ a:hover { text-decoration-thickness: 2px; }
 </style>
 </head>
 <body>
+<a class="skip" href="#contenido" style="position:absolute;left:12px;top:-60px;z-index:100;background:#0f3e66;color:#f4e3d1;padding:10px 16px;border-radius:99px;font-weight:700" onfocus="this.style.top='12px'" onblur="this.style.top='-60px'">Saltar al contenido</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <header class="mast">
   <div class="wrap mast-row">
     <a class="logo" href="/">Capital<span>Zero</span></a>
     <nav aria-label="Secciones">
       <ul>
-        <li><a href="/#blog">Blog</a></li>
         <li><a href="/#como-funciona">Cómo funciona</a></li>
-        <li><a href="/#planes">Planes</a></li>
+        <li><a href="/simulador/">Simulador</a></li>
+        <li><a href="/planes/">Planes</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/leccion/">Lección gratis</a></li>
         <li><a href="/quienes-somos/">Quiénes somos</a></li>
       </ul>
     </nav>
-    <a class="btn btn-sm" href="/#planes">Prueba 30 días gratis</a>
+    <a class="btn btn-sm" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="nav_blog_balance">Solicitar prueba</a>
   </div>
 </header>
 
-<main>
+<main id="contenido">
   <header class="art-head" id="artHead">
     <div class="wrap">
-      <p class="crumbs"><a href="/#blog">Blog</a><span>/</span>Análisis</p>
+      <p class="crumbs"><a href="/blog/">Blog</a><span>/</span>Analizar empresas</p>
       <h1>Cómo analizar el balance de una empresa</h1>
       <p class="standfirst fade" style="--d: 450ms">El balance es la fotografía del patrimonio de una empresa: qué tiene, qué debe y qué queda para sus accionistas. Aprende a leerlo con cuatro ratios y un ejemplo completo.</p>
-      <p class="byline num fade" style="--d: 600ms"><b>Análisis</b> · 28 de septiembre de 2026 · 12 min de lectura · Equipo de CapitalZero</p>
+      <p class="byline num fade" style="--d: 600ms"><b>Análisis</b> · 28 de septiembre de 2026 · 12 min de lectura · <a href="/quienes-somos/#equipo">Equipo de Web y SEO de CapitalZero</a></p>
     </div>
   </header>
 
@@ -424,6 +428,11 @@ a:hover { text-decoration-thickness: 2px; }
             <h2>Análisis práctico: ejemplo real</h2>
             
             <p>Imaginemos que analizamos el balance de una empresa de tecnología (datos ficticios pero realistas):</p>
+            <figure style="margin:1.2rem 0">
+              <img src="/assets/img/balance-empresa-ejemplo-activo-pasivo-patrimonio-neto.webp" width="1200" height="690" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"
+                   alt="Balance de una empresa ficticia en dos barras de 160 millones de euros. Activo: 110 M€ no corriente y 50 M€ corriente. Pasivo y patrimonio neto: 90 M€ de patrimonio neto, 45 M€ de pasivo no corriente y 25 M€ de pasivo corriente. Ratios: liquidez 2,0, endeudamiento 0,78 y solvencia 2,29.">
+              <figcaption>El balance siempre cuadra: lo que la empresa tiene (activo) es igual a lo que debe (pasivo) más lo que es de sus dueños (patrimonio neto). Datos ficticios del ejemplo.</figcaption>
+            </figure>
 
             <div class="table-wrap"><table class="data num">
                 <tr>
@@ -585,10 +594,12 @@ a:hover { text-decoration-thickness: 2px; }
 
             <p>El análisis de balances es una habilidad que mejora con la práctica. Cada balance cuenta una historia financiera. Con estas herramientas empezarás a entender de verdad la salud de las empresas que estudias. Practícalo en el simulador antes de usarlo con dinero real.</p>
         </div>
+      <p>Las cuentas anuales de las empresas cotizadas españolas son públicas: puedes consultarlas en la web de la CNMV. Para empezar, sus <a href="https://www.cnmv.es/portal/Inversor/Indice" rel="noopener">guías para el inversor</a> explican cómo leer la información financiera.</p>
+      <aside class="note" aria-label="Autoría" style="margin-top:2rem"><p><strong>Escrito por Equipo de Web y SEO de CapitalZero</strong> (Web y SEO). Área del equipo fundador de CapitalZero, proyecto académico del Grado en Business Analytics. Revisión de contenidos: equipo de CapitalZero. Última revisión: 2 de diciembre de 2026.</p></aside>
       <section class="art-cta" aria-labelledby="cta-title">
-        <h2 id="cta-title">Ahora, practícalo</h2>
-        <p>En CapitalZero aplicas lo que acabas de leer en un simulador con empresas reales y dinero virtual, y comparas tu cartera con el S&amp;P 500. Los primeros 30 días son gratis.</p>
-        <a class="btn" href="/#planes">Empieza tus 30 días gratis
+        <h2 id="cta-title">Analiza empresas reales, sin arriesgar dinero</h2>
+        <p>En el plan Pro analizas balances de empresas cotizadas con más de 50 cursos y lo pones a prueba en el simulador. Solicita 30 días de prueba (demo académica: no se cobra nada).</p>
+        <a class="btn" href="/prueba/?plan=pro" data-track="cta_trial_click" data-plan="pro" data-cta-location="articulo_balance">Solicitar prueba Pro
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </section>
       <p class="disclaimer">Contenido educativo. No constituye asesoramiento en materia de inversión ni una recomendación de compra o venta de ningún instrumento financiero. Invertir conlleva riesgo de pérdida.</p>
@@ -599,8 +610,8 @@ a:hover { text-decoration-thickness: 2px; }
     <div class="wrap">
       <h2 id="more-title">Sigue leyendo</h2>
       <div class="more-grid">
-<a class="more-item" href="/blog/diversificacion/"><span class="more-meta"><b>Estrategia</b> · 14 min</span><span class="more-title">Diversificación: tu mejor aliada</span></a>
-<a class="more-item" href="/blog/buffett/"><span class="more-meta"><b>Grandes inversores</b> · 15 min</span><span class="more-title">Warren Buffett: lecciones de inversión</span></a>
+<a class="more-item" href="/blog/diversificacion/"><span class="more-meta"><b>Construir cartera</b> · 14 min</span><span class="more-title">Cómo diversificar una cartera de inversión</span></a>
+<a class="more-item" href="/blog/buffett/"><span class="more-meta"><b>Mentalidad del inversor</b> · 15 min</span><span class="more-title">Warren Buffett: 10 lecciones de inversión</span></a>
 <a class="more-item" href="/leccion/"><span class="more-meta"><b>Lección gratis</b> · 10 min</span><span class="more-title">La peor caída: qué es el drawdown</span></a>
       </div>
     </div>
@@ -610,7 +621,7 @@ a:hover { text-decoration-thickness: 2px; }
 <footer class="foot">
   <div class="wrap foot-row">
     <a class="logo logo-sm" href="/">Capital<span>Zero</span></a>
-    <p><a href="/quienes-somos/">Quiénes somos</a> · <a href="/quienes-somos/#contacto">Contacto</a> · © 2026 CapitalZero Escuela de Inversión. Proyecto académico: esta web es una maqueta.</p>
+    <p><a href="/quienes-somos/">Quiénes somos</a> · <a href="/quienes-somos/#contacto">Contacto</a> · <a href="/legal/aviso-legal/">Aviso legal</a> · <a href="/legal/privacidad/">Privacidad</a> · <a href="/legal/cookies/">Cookies</a> · <a href="#" data-cookie-settings>Preferencias de cookies</a> · © 2026 CapitalZero Escuela de Inversión. Proyecto académico: esta web es un prototipo.</p>
   </div>
 </footer>
 

@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://capital-zero.netlify.app/</loc></url>
-  <url><loc>https://capital-zero.netlify.app/blog/balance/</loc></url>
-  <url><loc>https://capital-zero.netlify.app/blog/diversificacion/</loc></url>
-  <url><loc>https://capital-zero.netlify.app/blog/buffett/</loc></url>
-  <url><loc>https://capital-zero.netlify.app/leccion/</loc></url>
-  <url><loc>https://capital-zero.netlify.app/quienes-somos/</loc></url>
+  <url><loc>https://capital-zero.netlify.app/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://capital-zero.netlify.app/simulador/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://capital-zero.netlify.app/planes/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://capital-zero.netlify.app/blog/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://capital-zero.netlify.app/blog/diversificacion/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://capital-zero.netlify.app/blog/balance/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://capital-zero.netlify.app/blog/buffett/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://capital-zero.netlify.app/leccion/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://capital-zero.netlify.app/quienes-somos/</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>

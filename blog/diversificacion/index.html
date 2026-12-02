@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MPFWSC4R"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -10,6 +9,8 @@
 <meta charset="UTF-8">
 <script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("anim")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="/assets/cz-analytics.js"></script>
+<script src="/cookies.js" defer></script>
 <title>Cómo diversificar una cartera de inversión · CapitalZero</title>
 <meta name="description" content="Qué es la diversificación, qué riesgo elimina y cuál no, los 5 tipos de diversificación y 3 carteras de ejemplo para practicar en el simulador sin arriesgar dinero.">
 <meta property="og:type" content="article">
@@ -20,7 +21,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f3e66'/%3E%3Cpath d='M29 17a15 15 0 1 0 0 30' fill='none' stroke='%23f4e3d1' stroke-width='7'/%3E%3Cpath d='M33 20.5h15L35 43.5h15' fill='none' stroke='%2317a2b8' stroke-width='7'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cómo diversificar tu cartera de inversión", "description": "Qué es la diversificación, qué riesgo elimina y cuál no, los 5 tipos de diversificación y 3 carteras de ejemplo para practicar en el simulador sin arriesgar dinero.", "inLanguage": "es-ES", "datePublished": "2026-09-25", "dateModified": "2026-10-27", "author": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}, "publisher": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}, "mainEntityOfPage": "https://capital-zero.netlify.app/blog/diversificacion/", "keywords": "diversificar cartera, riesgo sistemático, asignación de activos"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://capital-zero.netlify.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://capital-zero.netlify.app/#blog"}, {"@type": "ListItem", "position": 3, "name": "Cómo diversificar tu cartera de inversión", "item": "https://capital-zero.netlify.app/blog/diversificacion/"}]}</script>
-<link rel="canonical" href="/blog/diversificacion/">
+<link rel="canonical" href="https://capital-zero.netlify.app/blog/diversificacion/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
@@ -245,29 +246,32 @@ a:hover { text-decoration-thickness: 2px; }
 </style>
 </head>
 <body>
+<a class="skip" href="#contenido" style="position:absolute;left:12px;top:-60px;z-index:100;background:#0f3e66;color:#f4e3d1;padding:10px 16px;border-radius:99px;font-weight:700" onfocus="this.style.top='12px'" onblur="this.style.top='-60px'">Saltar al contenido</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <header class="mast">
   <div class="wrap mast-row">
     <a class="logo" href="/">Capital<span>Zero</span></a>
     <nav aria-label="Secciones">
       <ul>
-        <li><a href="/#blog">Blog</a></li>
         <li><a href="/#como-funciona">Cómo funciona</a></li>
-        <li><a href="/#planes">Planes</a></li>
+        <li><a href="/simulador/">Simulador</a></li>
+        <li><a href="/planes/">Planes</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/leccion/">Lección gratis</a></li>
         <li><a href="/quienes-somos/">Quiénes somos</a></li>
       </ul>
     </nav>
-    <a class="btn btn-sm" href="/#planes">Prueba 30 días gratis</a>
+    <a class="btn btn-sm" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="nav_blog_diversificacion">Solicitar prueba</a>
   </div>
 </header>
 
-<main>
+<main id="contenido">
   <header class="art-head" id="artHead">
     <div class="wrap">
-      <p class="crumbs"><a href="/#blog">Blog</a><span>/</span>Estrategia</p>
-      <h1>Cómo diversificar tu cartera de inversión</h1>
+      <p class="crumbs"><a href="/blog/">Blog</a><span>/</span>Construir cartera</p>
+      <h1>Cómo diversificar una cartera de inversión</h1>
       <p class="standfirst fade" style="--d: 450ms">Repartir tu dinero entre activos distintos reduce el riesgo sin renunciar necesariamente a la rentabilidad. Qué riesgo elimina, cuál no, y cómo se construye una cartera diversificada.</p>
-      <p class="byline num fade" style="--d: 600ms"><b>Estrategia</b> · 25 de septiembre de 2026 · 14 min de lectura · Equipo de CapitalZero</p>
+      <p class="byline num fade" style="--d: 600ms"><b>Estrategia</b> · 25 de septiembre de 2026 · 14 min de lectura · <a href="/quienes-somos/#equipo">Equipo de Contenidos de CapitalZero</a></p>
     </div>
   </header>
 
@@ -286,7 +290,8 @@ a:hover { text-decoration-thickness: 2px; }
     <article class="prose" id="prose">
 <div class="part" id="intro">
             <h2>¿Por qué la diversificación es tu mejor aliada?</h2>
-            <p>La diversificación es la única comida gratis en finanzas. Se trata de repartir tu dinero entre diferentes activos para reducir el riesgo sin necesariamente reducir el rendimiento esperado.</p>
+            <p>Diversificar es repartir tu dinero entre activos distintos para reducir el riesgo sin renunciar necesariamente a la rentabilidad esperada. Por eso se suele decir, en una frase atribuida al economista Harry Markowitz, que es lo más parecido a una «comida gratis» en finanzas.</p>
+            <p>No es un concepto que se domine por intuición: en la <a href="https://www.bde.es/f/webbe/SES/AnalisisEconomico/Competencis_Financieras/EncuestaCompetencias_2021.pdf" rel="noopener">Encuesta de Competencias Financieras 2021 del Banco de España</a> (trabajo de campo entre noviembre de 2021 y julio de 2022, publicada en noviembre de 2023), solo el 50 % de las personas de 18 a 34 años respondió bien a la pregunta sobre diversificación del riesgo.</p>
             
             <p>Imagina que inviertes todo tu dinero en una sola acción. Si esa acción sube 50 %, ¡genial! Pero si baja 50 %, pierdes la mitad de tu patrimonio. Ahora imagina que inviertes en 10 acciones diferentes. Es poco probable que todas bajen 50 % simultáneamente. Este es el poder de la diversificación.</p>
 
@@ -333,7 +338,7 @@ a:hover { text-decoration-thickness: 2px; }
             <h3>La desviación estándar y correlación</h3>
             <p>Dos conceptos importantes:</p>
 
-            <p><strong>Desviación estándar (volatilidad):</strong> Mide cuánto fluctúa un activo. Una acción con desviación estándar de 30 % fluctúa más que una con 10 %. En 68 % de los años, sus retornos estarán ±30 % del promedio.</p>
+            <p><strong>Desviación estándar (volatilidad):</strong> Mide cuánto fluctúa un activo. Una acción con desviación estándar de 30 % fluctúa más que una con 10 %. Si sus rentabilidades siguieran una distribución normal, en torno a 2 de cada 3 años quedarían a menos de 30 puntos del promedio.</p>
 
             <p><strong>Correlación:</strong> Mide cómo se mueven dos activos juntos. Correlación de +1 significa que siempre suben/bajan juntos (no diversifica). Correlación de 0 significa que no hay relación (diversifica bien). Correlación de -1 significa que se mueven en direcciones opuestas (diversificación perfecta, rara en la práctica).</p>
         </div>
@@ -488,34 +493,19 @@ a:hover { text-decoration-thickness: 2px; }
         </div>
 
         <div class="part" id="ejemplos">
-            <h2>Ejemplos prácticos de carteras diversificadas</h2>
-            <p>Son ejemplos ilustrativos para entender el concepto y practicar en el simulador, no recomendaciones de inversión.</p>
-
-            <h3>Cartera 1: Principiante (10.000 €)</h3>
-            <div class="box box-ex">
-                <strong>5.000 € (50 %)</strong> - Fondo S&P 500 (Vanguard o iShares)<br>
-                <strong>3.000 € (30 %)</strong> - Fondo Eurostoxx (principales empresas europeas)<br>
-                <strong>2.000 € (20 %)</strong> - Bonos de gobierno a 10 años<br>
-                <p><strong>Resultado:</strong> Exposición global equilibrada con mínimo esfuerzo.</p>
-            </div>
-
-            <h3>Cartera 2: Inversor Activo (30.000 €)</h3>
-            <div class="box box-ex">
-                <strong>8.000 € (27 %)</strong> - 8 acciones tecnología (Microsoft, Google, Apple, Nvidia, TSMC, ASML, SAP, Intel)<br>
-                <strong>6.000 € (20 %)</strong> - 6 acciones finanzas (BBVA, Santander, JP Morgan, Allianz, AXA, ING)<br>
-                <strong>6.000 € (20 %)</strong> - 6 acciones otros sectores (Nestlé, Shell, Repsol, Siemens, LVMH, Johnson & Johnson)<br>
-                <strong>6.000 € (20 %)</strong> - Fondo indexado mundial<br>
-                <strong>4.000 € (13 %)</strong> - Bonos + Efectivo<br>
-                <p><strong>Resultado:</strong> Cartera diversificada con exposición selectiva a oportunidades.</p>
-            </div>
-
-            <h3>Cartera 3: Estrategia Defensiva (20.000 €) - Para recesión</h3>
-            <div class="box box-ex">
-                <strong>10.000 € (50 %)</strong> - Bonos de gobierno (menos riesgo, menos rentabilidad)<br>
-                <strong>6.000 € (30 %)</strong> - Acciones defensivas (Nestlé, P&G, servicios básicos)<br>
-                <strong>4.000 € (20 %)</strong> - Efectivo + Oro<br>
-                <p><strong>Resultado:</strong> Cartera pensada para caer menos si llega una crisis, a cambio de crecer menos cuando el mercado sube.</p>
-            </div>
+            <h2>Ejemplos prácticos: tres carteras para probar en el simulador</h2>
+            <p>Son las tres carteras de ejemplo del <a href="/simulador/">simulador de CapitalZero</a>, con datos simulados a 24 meses. Sirven para ver el efecto de repartir el riesgo. No son recomendaciones de inversión ni rentabilidades reales.</p>
+            <figure style="margin:1.2rem 0">
+              <img src="/assets/img/simulador-rentabilidad-vs-peor-caida-tres-carteras.webp" width="1200" height="630" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:14px"
+                   alt="Gráfico de barras, datos simulados. Prudente 30/70: +8,9 % de rentabilidad y peor caída −4,4 %. Equilibrada 60/40: +9,5 % y −8,0 %. Atrevida 95/5: +18,2 % y −22,7 %. S&amp;P 500 simulado: +12,8 % y −14,2 %.">
+              <figcaption>Más rentabilidad esperada viene con caídas más profundas. Fuente: simulador de CapitalZero (datos simulados).</figcaption>
+            </figure>
+            <h3>Cartera prudente (30/70)</h3>
+            <div class="box box-ex"><p>30 % acciones y 70 % renta fija. En el simulador: +8,9 % en 24 meses, con una peor caída de −4,4 %. Crece menos, pero cae poco.</p></div>
+            <h3>Cartera equilibrada (60/40)</h3>
+            <div class="box box-ex"><p>60 % acciones y 40 % renta fija. En el simulador: +9,5 % y peor caída de −8,0 %. Es el reparto clásico para entender el equilibrio entre riesgo y rentabilidad.</p></div>
+            <h3>Cartera atrevida (95/5, concentrada en tecnología)</h3>
+            <div class="box box-ex"><p>95 % acciones, casi todas de un mismo sector. En el simulador: +18,2 %, pero con una peor caída de −22,7 %, peor que la del índice (−14,2 %). Así se ve la <em>falsa diversificación</em>: muchas posiciones que se mueven a la vez.</p></div>
         </div>
 
         <div class="part" id="errores">
@@ -543,10 +533,12 @@ a:hover { text-decoration-thickness: 2px; }
                 <strong>La regla de oro:</strong> Diversifica lo suficiente para eliminar riesgo no sistemático, pero concentrado lo suficiente para que tus mejores ideas tengan peso real en el rendimiento.
             </div>
         </div>
+      <p>Para ampliar con fuentes oficiales, la CNMV tiene <a href="https://www.cnmv.es/portal/Inversor/Indice" rel="noopener">guías y fichas para el inversor</a> sobre productos, riesgos y diversificación.</p>
+      <aside class="note" aria-label="Autoría" style="margin-top:2rem"><p><strong>Escrito por Equipo de Contenidos de CapitalZero</strong> (Contenidos y redes). Área del equipo fundador de CapitalZero, proyecto académico del Grado en Business Analytics. Revisión de contenidos: equipo de CapitalZero. Última revisión: 2 de diciembre de 2026.</p></aside>
       <section class="art-cta" aria-labelledby="cta-title">
-        <h2 id="cta-title">Ahora, practícalo</h2>
-        <p>En CapitalZero aplicas lo que acabas de leer en un simulador con empresas reales y dinero virtual, y comparas tu cartera con el S&amp;P 500. Los primeros 30 días son gratis.</p>
-        <a class="btn" href="/#planes">Empieza tus 30 días gratis
+        <h2 id="cta-title">Ahora, compara las tres carteras</h2>
+        <p>Abre el simulador y mira cómo cambian la rentabilidad y la peor caída al repartir el riesgo. Es gratis y usa dinero virtual.</p>
+        <a class="btn" href="/simulador/" data-track="cta_simulator_click" data-plan="sin_plan" data-cta-location="articulo_diversificacion">Probar el simulador
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </section>
       <p class="disclaimer">Contenido educativo. No constituye asesoramiento en materia de inversión ni una recomendación de compra o venta de ningún instrumento financiero. Invertir conlleva riesgo de pérdida.</p>
@@ -557,8 +549,8 @@ a:hover { text-decoration-thickness: 2px; }
     <div class="wrap">
       <h2 id="more-title">Sigue leyendo</h2>
       <div class="more-grid">
-<a class="more-item" href="/blog/balance/"><span class="more-meta"><b>Análisis</b> · 12 min</span><span class="more-title">Cómo analizar un balance empresarial</span></a>
-<a class="more-item" href="/blog/buffett/"><span class="more-meta"><b>Grandes inversores</b> · 15 min</span><span class="more-title">Warren Buffett: lecciones de inversión</span></a>
+<a class="more-item" href="/blog/balance/"><span class="more-meta"><b>Analizar empresas</b> · 12 min</span><span class="more-title">Cómo analizar el balance de una empresa</span></a>
+<a class="more-item" href="/blog/buffett/"><span class="more-meta"><b>Mentalidad del inversor</b> · 15 min</span><span class="more-title">Warren Buffett: 10 lecciones de inversión</span></a>
 <a class="more-item" href="/leccion/"><span class="more-meta"><b>Lección gratis</b> · 10 min</span><span class="more-title">La peor caída: qué es el drawdown</span></a>
       </div>
     </div>
@@ -568,7 +560,7 @@ a:hover { text-decoration-thickness: 2px; }
 <footer class="foot">
   <div class="wrap foot-row">
     <a class="logo logo-sm" href="/">Capital<span>Zero</span></a>
-    <p><a href="/quienes-somos/">Quiénes somos</a> · <a href="/quienes-somos/#contacto">Contacto</a> · © 2026 CapitalZero Escuela de Inversión. Proyecto académico: esta web es una maqueta.</p>
+    <p><a href="/quienes-somos/">Quiénes somos</a> · <a href="/quienes-somos/#contacto">Contacto</a> · <a href="/legal/aviso-legal/">Aviso legal</a> · <a href="/legal/privacidad/">Privacidad</a> · <a href="/legal/cookies/">Cookies</a> · <a href="#" data-cookie-settings>Preferencias de cookies</a> · © 2026 CapitalZero Escuela de Inversión. Proyecto académico: esta web es un prototipo.</p>
   </div>
 </footer>
 

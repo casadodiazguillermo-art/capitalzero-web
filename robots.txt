@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /prueba/gracias/
+Disallow: /entregables/
 
 Sitemap: https://capital-zero.netlify.app/sitemap.xml
