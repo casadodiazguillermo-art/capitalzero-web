@@ -1,6 +1,14 @@
 # CLAUDE.md · CapitalZero (cierre del «Digital Launch Challenge»)
 
-Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de diciembre de 2026 a partir de la sesión de cierre del proyecto.
+Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de diciembre de 2026 a partir de la sesión de cierre del proyecto; última actualización a las 13:45 UTC de ese día.
+
+## 0. Cómo retomar en otra sesión (leer primero)
+
+1. Clona el repo y cambia a la rama de trabajo: `git clone https://github.com/rubenretuertagamarra-cell/capitalzero-web && cd capitalzero-web && git checkout cierre-proyecto`.
+2. Arranca el servidor local con `python3 tests/servidor_local.py . 8080` y pasa `node tests/e2e_cierre.js http://127.0.0.1:8080 entregables/evidencias/e2e_local`. **La última E2E completa (63/63) es anterior a los cambios de fuentes y rendimiento de la sección 6. Hay que volver a pasarla.**
+3. Sigue la lista de la sección 10 («Siguiente trabajo»), en orden.
+4. Si la sesión es en la nube, la red debe permitir `capital-zero.netlify.app`, `cdnjs.cloudflare.com`, `www.googletagmanager.com`, `*.google-analytics.com` (región 1 y www) y, para fuentes, `www.cnmv.es`, `www.bde.es` y `valueschool.es`. Playwright y Chromium vienen preinstalados. Lighthouse se instala con `npm i lighthouse@12` en una carpeta temporal y se ejecuta con `CHROME_PATH=/opt/pw-browsers/chromium`.
+5. Prompt sugerido para la nueva sesión: «Lee CLAUDE.md y continúa el cierre de CapitalZero desde la sección 10. No toques `main` sin preguntarme».
 
 ## 1. Qué es esto
 
@@ -40,6 +48,9 @@ Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de
 | FAQPage | Se **retira** el JSON-LD FAQPage de la Home: no es objetivo de resultados enriquecidos. Se mantiene EducationalOrganization. |
 | Medición | **Una sola instalación**: gtag.js `G-RT4VM4F7YQ`, sin GTM. **Consentimiento básico**: sin aceptar no se carga GA ni se crean cookies. Al rechazar se borran las `_ga`. |
 | Escena 3D | En móvil o con movimiento reducido, imagen estática WebP (no se descarga three.js). En escritorio, three.js se carga diferido, tras `load` e `requestIdleCallback`. |
+| Rendimiento de la Home | El H1 (elemento LCP) se pinta sin animación por palabras. gsap, ScrollTrigger y los scripts propios van con `defer`, y el JS en línea se ejecuta al disparar `DOMContentLoaded`. |
+| Fuentes | **Autoalojadas** en `assets/fonts/` (Archivo e IBM Plex Mono, licencia OFL, subconjuntos latin y latin-ext). Se precarga `archivo-300-900-latin.woff2`. Así se evita el CLS del cambio de fuente (0,28–0,36 con Google Fonts asíncrono) y no se envía la IP del visitante a Google. La Home lleva `@font-face` en línea y las páginas nuevas usan `/assets/fonts/fuentes.css`. **Los artículos, Quiénes somos y la lección siguen con Google Fonts** (pendiente de unificar). |
+| Menú móvil | Botón de icono de 44 px con texto oculto «Menú». El menú abierto se superpone al contenido (sin cambiar la altura de la cabecera). No hay scroll horizontal de 320 a 768 px. |
 | Asistente | En Netlify no hay modelo de IA (`window.claude` no existe). Se sustituye por un **asistente de reglas**: acepta escuela, planes, prueba, simulador y conceptos generales; rechaza qué comprar o vender, recomendaciones personalizadas y promesas de rentabilidad. El filtro de rechazo se evalúa antes que cualquier respuesta. |
 | Simulador | Fuente única de datos `assets/cz-simulador.js`. Las semillas se recalibraron para que el ejemplo sea coherente: más riesgo implica mayor caída. Datos simulados: Prudente +8,9 % / −4,4 %; Equilibrada +9,5 % / −8,0 %; Atrevida +18,2 % / −22,7 %; S&P 500 simulado +12,8 % / −14,2 %. |
 | Manifiesto | Opacidad inicial de las palabras: 0,14 → **0,6**. El contraste pasa de 1,41:1 a 5,79:1 en arena y 4,16:1 en oro (texto grande ≥ 3:1). |
@@ -92,6 +103,8 @@ Hecho en local, sin desplegar:
 - `assets/cz-simulador.js`: datos y montaje del simulador.
 - `assets/cz-asistente-reglas.js`: reglas del asistente.
 - `assets/cz-paginas.css`: estilos de las páginas interiores.
+- `assets/fonts/`: fuentes autoalojadas y `fuentes.css`.
+- Parches reproducibles: `tools/parche_home.py` (Home), `tools/parche_rendimiento.py` (defer y fuentes), `tools/parche_paginas.py` (artículos, Quiénes somos y lección) y `tools/generar_paginas.py` (páginas nuevas). Los parches se aplican sobre el HTML original de `main` y fallan si no encuentran el texto esperado. No hay que volver a ejecutarlos sobre archivos ya parcheados.
 - `assets/img/*.webp`: gráficos del simulador y del balance, generados con los mismos datos, y las imágenes estáticas de la escena.
 - Páginas nuevas: `/blog/`, `/planes/`, `/prueba/` (landing con formulario accesible), `/prueba/gracias/`, `/simulador/`, `/legal/{aviso-legal,privacidad,condiciones,cookies}/` y `404.html`.
 - Home parcheada:
@@ -120,6 +133,22 @@ Eventos GA4 (sin datos personales):
 
 El nombre y el email **no se guardan ni se envían**.
 
+## 6 bis. Lighthouse móvil, mismo método (MEDIDO, prueba técnica en local, 02/12/2026)
+
+Método: Lighthouse 12 CLI, `--form-factor=mobile`, throttling simulado, `g/collect` y GTM bloqueados. Las dos versiones se sirvieron con `tests/servidor_local.py` en la misma máquina, sin compresión. Informes en `entregables/evidencias/lighthouse/comparable_local/`.
+
+| Versión | Pasadas | Rendimiento | LCP | TBT | CLS | Accesibilidad | SEO |
+|---|---|---|---|---|---|---|---|
+| Antes (copia de la Home publicada) | 3 | 75 | 3,17 s | 596 ms | 0,002 | 96 | 91 |
+| Después (rama, versión final con fuentes autoalojadas) | 5 | **95** | **2,55 s** | 138 ms | 0,002 | 100 | 92 |
+
+Notas:
+- Las cifras son medianas.
+- El elemento LCP es el `<h1>` en ambas versiones.
+- Hubo una versión intermedia con Google Fonts asíncrono: LCP 1,70 s, pero CLS de hasta 0,36 por el cambio de fuente. Se descartó: un LCP bajo no compensa ese salto de diseño.
+- El objetivo de LCP < 2,5 s **está al límite** (2,48–2,71 s). Margen pendiente: subconjunto de fuente más pequeño, CSS crítico más ligero y compresión (Netlify comprime y el servidor local no).
+- **Falta medir sobre la URL publicada** tras desplegar. La referencia del profesor es 65 de rendimiento y LCP 5,6 s; la medición propia de la web publicada antes de los cambios dio 58 y 3,0 s (mediana de 3, en la nube).
+
 ## 7. Pendiente (necesita al usuario o al equipo)
 
 - **PDF del profesor**, para contrastar la matriz de requisitos con la rúbrica real.
@@ -134,11 +163,36 @@ El nombre y el email **no se guardan ni se envían**.
 - **Despliegue**: decidir si `cierre-proyecto` se fusiona en `main`, que despliega en Netlify. Después, repetir sobre la URL publicada Lighthouse, la prueba de red de GA4 y la prueba UTM externa, y revisar los informes procesados de GA4.
 - **GTM `GTM-MPFWSC4R`**: si el equipo lo quiere conservar, debe despublicar en el contenedor la etiqueta de GA4 para no duplicar, o volver a GTM y quitar gtag. No deben convivir.
 
+## 10. Siguiente trabajo (en orden)
+
+1. Volver a pasar la E2E completa y Lighthouse tras los últimos cambios; hacer commit.
+2. Unificar las fuentes autoalojadas en artículos, Quiénes somos y lección (quitar Google Fonts, incluida la variante itálica).
+3. Generar los documentos en `entregables/`. No se ha hecho todavía ninguno:
+   - **Matriz inicial de requisitos**: una fila por requisito y por observación del profesor, con misión, estado, evidencia, acción web, acción documental y criterio de cierre.
+   - **Dossier** del Hito A: ficha de marca, personas, Trends pendiente, encuesta (instrumento), 3–5 evidencias, competencia con Value School y precio.
+   - **Customer journey único**: etapa, canal, contenido, CTA y KPI.
+   - **SEO**: diccionario, keyword map, competencia, auditoría antes/después y dos fichas SEO.
+   - **Social Media Pack**: calendario maestro de un mes, objetivos SMART y ocho piezas.
+   - **SEM**: grupos, keywords, concordancias, negativas, anuncios con UTM, presupuesto y escenario ESTIMADO.
+   - **Conversión**: landing, diagrama de flujo y email de seguimiento (ya está en `/prueba/gracias/`).
+   - **Plan de medición y dashboard**: tabla de objetivo, KPI, fórmula, fuente, frecuencia, responsable, meta y umbral; separa campaña, prueba técnica y estimado; «sin datos» si el denominador es 0; tres decisiones por escenario.
+   - **Diario**: herramienta → dato → interpretación → decisión.
+   - **Defensa**: pitch de 15 minutos, reparto por persona, demo y preguntas.
+   - **Plantilla de la misión 9**.
+   - **Portfolio** de 15 páginas como máximo y **matriz final** de los hitos A–E y los 10 criterios, distinguiendo publicado, listo para aplicar y pendiente.
+4. Hacer las cinco capturas UX comentadas a partir de `entregables/evidencias/e2e_local/ux*.png` y el mapa web.
+5. Con permiso del usuario, fusionar en `main` (despliega). Después:
+   - Repetir la prueba de red de GA4 (`tests/ga4_red.js`) y Lighthouse sobre la URL publicada.
+   - Hacer la prueba UTM externa (por ejemplo, `?utm_source=prueba_externa&utm_medium=test&utm_campaign=qa_utm_AAAAMMDD&utm_content=articulo_diversificacion`) y revisar Tiempo real, DebugView (`?cz_debug=1`) y los informes procesados.
+   - Marcar `generate_lead` como evento clave en GA4 (lo hace el equipo, que es quien tiene acceso).
+
 ## 8. Cómo trabajar y probar
 
 ```bash
 python3 tests/servidor_local.py . 8080                              # servidor tipo Netlify (index.html por carpeta, 404.html)
 node tests/asistente.test.js                                        # límites del asistente (19/19)
+node tests/ga4_red.js https://capital-zero.netlify.app salida.json "/,/blog/"   # prueba de red GA4 en la web publicada (envía hits reales: etiquetar como técnica)
+node tests/capturas_partida.js <url> <carpeta>                    # capturas de escritorio y móvil de las rutas
 node tests/e2e_cierre.js http://127.0.0.1:8080 entregables/evidencias/e2e_local   # rutas, consentimiento, conversión, anclas, simulador, asistente
 python3 tools/generar_graficos.py                                   # regenera las WebP desde cz-simulador.js (requiere matplotlib)
 python3 tools/generar_paginas.py                                    # regenera las páginas interiores nuevas
@@ -150,6 +204,14 @@ python3 tools/generar_paginas.py                                    # regenera l
 - Para cambiar el simulador: editar `assets/cz-simulador.js`, regenerar los gráficos y las páginas, y volver a pasar la E2E, que comprueba que tarjetas, texto e imágenes coinciden.
 - Red de la sesión en la nube: se permitieron los hosts de Netlify, los CDN, GA4, CNMV, BdE, INE, Value School, Santander y Finanzas para Todos. Google Trends y las herramientas SEO no están permitidas ni accesibles sin login.
 
-## 9. Material fuera del repo (sesión de cierre)
+## 9. Evidencias guardadas en el repo
 
-Copias de partida (HTML publicado, capturas, Lighthouse «antes», JSON de la prueba de GA4 y fuentes descargadas) en `/home/user/capitalzero-cierre/`. Ese contenedor es efímero: lo que haga falta conservar debe copiarse a `entregables/evidencias/`.
+`entregables/evidencias/` contiene:
+- `partida/`: capturas de escritorio y móvil de la web publicada antes de los cambios, y el HTML publicado guardado como `.txt` para que no ejecute GA si se sirve.
+- `lighthouse/antes_publicado/`: Lighthouse sobre la URL publicada (58 y 3,0 s).
+- `lighthouse/comparable_local/`: antes y después con el mismo método.
+- `ga4/`: prueba de red de GA4 sobre la web publicada, en JSON y TXT.
+- `e2e_local/`: resultados de la E2E y capturas UX.
+- `fuentes/`: PDF de la ECF 2021 y notas de la CNMV, y textos extraídos de Value School y del BdE.
+
+Netlify sirve `/entregables/` con `noindex`. `CLAUDE.md`, `README.md`, `/tools/` y `/tests/` devuelven 404 en la web publicada.

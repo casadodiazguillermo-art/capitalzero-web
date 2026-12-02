@@ -25,9 +25,8 @@ def head(path, title, desc, robots="index, follow", extra="", og_type="website")
 <meta property="og:url" content="{SITE}{path}">
 <meta name="theme-color" content="#0f3e66">
 <link rel="icon" href="{ICON}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/archivo-300-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fuentes.css">
 <link rel="stylesheet" href="/assets/cz-paginas.css">
 {extra}</head>
 <body>

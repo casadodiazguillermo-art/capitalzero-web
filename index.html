@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<script src="/assets/cz-analytics.js"></script>
+<script src="/assets/cz-analytics.js" defer></script>
 <script src="/cookies.js" defer></script>
 <script>try{if(innerWidth<900||matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("poster")}catch(e){}</script>
 <link rel="preload" as="image" href="/assets/img/escena-cero-particulas-movil.webp" media="(max-width: 899px)">
@@ -19,9 +19,61 @@
 <link rel="canonical" href="https://capital-zero.netlify.app/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/", "description": "Escuela de inversión online para jóvenes de toda España, con sede en Madrid: lecciones de 10 minutos, práctica con dinero virtual y el S&P 500 como referencia.", "areaServed": {"@type": "Country", "name": "España"}, "address": {"@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES"}, "makesOffer": [{"@type": "Offer", "name": "Plan Starter", "price": "9", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Plan Pro", "price": "29", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Plan Elite", "price": "99", "priceCurrency": "EUR"}]}</script>
 <script>(function(){var d=document,h=d.head;d.documentElement.lang="es";d.querySelectorAll('body title,body meta[name],body meta[property],body link[rel="canonical"],body link[rel="icon"],body script[type="application/ld+json"]').forEach(function(n){h.appendChild(n)})})()</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Fuentes autoalojadas (OFL): sin petición a Google Fonts y con la fuente del H1 precargada (LCP/CLS) -->
+<link rel="preload" href="/assets/fonts/archivo-300-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Fuentes autoalojadas (SIL Open Font License): Archivo e IBM Plex Mono, subconjuntos latin y latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 300 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url(/assets/fonts/archivo-300-900-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 300 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url(/assets/fonts/archivo-300-900-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-500-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/fonts/ibm-plex-mono-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
 <style>
 [hidden]:not([hidden="until-found" i]) { display: none !important; }
 /* Cierre: escena estática en móvil y movimiento reducido (mejora LCP/TBT) */
@@ -33,15 +85,18 @@
 /* Cierre: anclas visibles bajo el menú fijo */
 main [id] { scroll-margin-top: 24px; }
 /* Cierre: menú móvil */
-.nav-toggle { display: none; font: 700 0.9rem var(--f-body); color: var(--sand); background: transparent; border: 1px solid var(--line-hi); border-radius: 99px; padding: 0.55rem 1rem; min-height: 44px; cursor: pointer; }
+.nav-toggle { display: none; color: var(--sand); background: transparent; border: 1px solid var(--line-hi); border-radius: 99px; cursor: pointer; }
 @media (max-width: 980px) {
-  .nav-toggle { display: inline-flex; align-items: center; }
-  .nav .wrap { flex-wrap: wrap; }
-  .nav ul.open { display: flex; flex-direction: column; width: 100%; order: 3; padding: 0.4rem 0 1rem; }
+  .nav .wrap { flex-wrap: nowrap; gap: 0.6rem; }
+  .nav-toggle { display: inline-flex; align-items: center; margin-left: auto; }
+  .nav .btn-sm { white-space: nowrap; flex: none; }
+  /* El menú abierto se despliega sobre el contenido: la altura de la cabecera no cambia (sin CLS) */
+  .nav ul.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; padding: 0.4rem max(16px, env(safe-area-inset-left, 0px)) 1rem; background: rgba(6, 24, 42, 0.97); border-bottom: 1px solid var(--line); }
   .nav ul.open a { font-size: 1rem; padding: 0.8rem 0.6rem; }
-  .nav .btn-sm { order: 2; }
 }
-@media (max-width: 420px) { .nav .btn-sm { padding: 0.8em 1em; font-size: 0.85rem; } }
+.nav-toggle { width: 44px; height: 44px; padding: 0; justify-content: center; }
+@media (max-width: 420px) { .nav .logo { font-size: 1.5rem; } .nav .btn-sm { padding: 0.7em 0.85em; font-size: 0.8rem; } }
+@media (max-width: 350px) { .nav .logo { font-size: 1.3rem; } .nav .btn-sm { padding: 0.65em 0.7em; font-size: 0.75rem; } .nav .wrap { gap: 0.4rem; } }
 .sim-more { margin-top: 1rem; font-size: 0.95rem; }
 .sim-more a { color: var(--teal); }
 .demo-note { margin-top: 1rem; font-size: 0.9rem; color: var(--sand-soft); }
@@ -560,7 +615,7 @@ body:has(.legal[open]) { overflow: hidden; }
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top" id="top">Capital<span>Zero</span></a>
-    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr">Menú</span></button>
     <ul id="menu">
       <li><a href="#como-funciona">Cómo funciona</a></li>
       <li><a href="/simulador/">Simulador</a></li>
@@ -1055,12 +1110,13 @@ body:has(.legal[open]) { overflow: hidden; }
   <div class="cz-foot">Asistente de la demo: respuestas preparadas por el equipo. No da recomendaciones de inversión ni promete rentabilidades.</div>
 </div>
 
-<script src="/assets/cz-simulador.js"></script>
-<script src="/assets/cz-asistente-reglas.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="/assets/cz-simulador.js" defer></script>
+<script src="/assets/cz-asistente-reglas.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script>
-(function () {
+/* Cierre: se ejecuta tras los scripts diferidos (DOMContentLoaded) para no bloquear el primer pintado */
+document.addEventListener("DOMContentLoaded", function () {
   "use strict";
   var reduced = false;
   try { reduced = matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
@@ -1507,10 +1563,10 @@ body:has(.legal[open]) { overflow: hidden; }
     menu.addEventListener("click", function (e) { if (e.target.closest("a")) { menu.classList.remove("open"); tog.setAttribute("aria-expanded", "false"); } });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.classList.contains("open")) { menu.classList.remove("open"); tog.setAttribute("aria-expanded", "false"); tog.focus(); } });
   }
-})();
+});
 </script>
 <script>
-(function () {
+document.addEventListener("DOMContentLoaded", function () {
   "use strict";
   var toast = document.getElementById("toast"), tt;
   function say(msg) { toast.textContent = msg; toast.classList.add("show"); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove("show"); }, 4200); }
@@ -1579,7 +1635,7 @@ body:has(.legal[open]) { overflow: hidden; }
   form.onsubmit = function (ev) { ev.preventDefault(); var q = input.value; input.value = ""; input.style.height = ""; ask(q); };
   input.addEventListener("keydown", function (ev) { if (ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); form.requestSubmit(); } });
   input.addEventListener("input", function () { input.style.height = ""; input.style.height = Math.min(input.scrollHeight, 100) + "px"; });
-})();
+});
 </script>
 
 </body>
