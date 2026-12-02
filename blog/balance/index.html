@@ -12,19 +12,18 @@
 <script src="/assets/cz-analytics.js"></script>
 <script src="/cookies.js" defer></script>
 <title>Cómo analizar el balance de una empresa · CapitalZero</title>
-<meta name="description" content="Aprende a analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios financieros clave (liquidez, endeudamiento, solvencia y ROE) y un ejemplo resuelto.">
+<meta name="description" content="Cómo analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios clave (liquidez, deuda, solvencia y ROE) y un ejemplo resuelto.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Cómo analizar el balance de una empresa">
-<meta property="og:description" content="Aprende a analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios financieros clave (liquidez, endeudamiento, solvencia y ROE) y un ejemplo resuelto.">
+<meta property="og:description" content="Cómo analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios clave (liquidez, deuda, solvencia y ROE) y un ejemplo resuelto.">
 <meta property="og:url" content="https://capital-zero.netlify.app/blog/balance/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f3e66'/%3E%3Cpath d='M29 17a15 15 0 1 0 0 30' fill='none' stroke='%23f4e3d1' stroke-width='7'/%3E%3Cpath d='M33 20.5h15L35 43.5h15' fill='none' stroke='%2317a2b8' stroke-width='7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cómo analizar el balance de una empresa", "description": "Aprende a analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios financieros clave (liquidez, endeudamiento, solvencia y ROE) y un ejemplo resuelto.", "inLanguage": "es-ES", "datePublished": "2026-09-28", "dateModified": "2026-10-27", "author": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}, "publisher": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}, "mainEntityOfPage": "https://capital-zero.netlify.app/blog/balance/", "keywords": "análisis de balances, ratios financieros, balance de situación"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cómo analizar el balance de una empresa", "description": "Cómo analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios clave (liquidez, deuda, solvencia y ROE) y un ejemplo resuelto.", "inLanguage": "es-ES", "datePublished": "2026-09-28", "dateModified": "2026-10-27", "author": {"@type": "Person", "name": "Guillermo Casado Diaz", "jobTitle": "Web y SEO", "affiliation": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}}, "publisher": {"@type": "EducationalOrganization", "name": "CapitalZero Escuela de Inversión", "url": "https://capital-zero.netlify.app/"}, "mainEntityOfPage": "https://capital-zero.netlify.app/blog/balance/", "keywords": "análisis de balances, ratios financieros, balance de situación"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://capital-zero.netlify.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://capital-zero.netlify.app/#blog"}, {"@type": "ListItem", "position": 3, "name": "Cómo analizar el balance de una empresa", "item": "https://capital-zero.netlify.app/blog/balance/"}]}</script>
 <link rel="canonical" href="https://capital-zero.netlify.app/blog/balance/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/archivo-300-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fuentes.css">
 <script>(function(){var d=document,h=d.head;d.documentElement.lang="es";d.querySelectorAll('body title,body meta[name],body meta[property],body link[rel="canonical"],body link[rel="icon"],body script[type="application/ld+json"]').forEach(function(n){h.appendChild(n)})})()</script>
 <style>
 [hidden]:not([hidden="until-found" i]) { display: none !important; }
@@ -131,7 +130,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Cabecera del artículo */
 .art-head { padding: clamp(32px, 5vw, 64px) 0 clamp(24px, 3vw, 36px); border-bottom: 4px solid var(--rule); }
 .crumbs { font-size: 0.9rem; font-weight: 700; color: var(--teal); margin-bottom: 0.9rem; }
-.crumbs a { text-decoration: none; color: var(--ink-soft); }
+.crumbs a { text-decoration: underline; text-underline-offset: 3px; color: var(--ink-soft); }
 .crumbs a:hover { color: var(--ink); text-decoration: underline; }
 .crumbs span { color: var(--ink-mute); margin: 0 0.3rem; }
 .art-head h1 { font-stretch: 64%; font-weight: 800; font-size: clamp(2.8rem, 7.2vw, 5.6rem); line-height: 0.94; letter-spacing: -0.012em; max-width: 18ch; text-wrap: balance; margin-bottom: 1.2rem; }
@@ -271,7 +270,7 @@ a:hover { text-decoration-thickness: 2px; }
       <p class="crumbs"><a href="/blog/">Blog</a><span>/</span>Analizar empresas</p>
       <h1>Cómo analizar el balance de una empresa</h1>
       <p class="standfirst fade" style="--d: 450ms">El balance es la fotografía del patrimonio de una empresa: qué tiene, qué debe y qué queda para sus accionistas. Aprende a leerlo con cuatro ratios y un ejemplo completo.</p>
-      <p class="byline num fade" style="--d: 600ms"><b>Análisis</b> · 28 de septiembre de 2026 · 12 min de lectura · <a href="/quienes-somos/#equipo">Equipo de Web y SEO de CapitalZero</a></p>
+      <p class="byline num fade" style="--d: 600ms"><b>Análisis</b> · 28 de septiembre de 2026 · 12 min de lectura · <a href="/quienes-somos/#equipo">Guillermo Casado Diaz</a></p>
     </div>
   </header>
 
@@ -595,7 +594,7 @@ a:hover { text-decoration-thickness: 2px; }
             <p>El análisis de balances es una habilidad que mejora con la práctica. Cada balance cuenta una historia financiera. Con estas herramientas empezarás a entender de verdad la salud de las empresas que estudias. Practícalo en el simulador antes de usarlo con dinero real.</p>
         </div>
       <p>Las cuentas anuales de las empresas cotizadas españolas son públicas: puedes consultarlas en la web de la CNMV. Para empezar, sus <a href="https://www.cnmv.es/portal/Inversor/Indice" rel="noopener">guías para el inversor</a> explican cómo leer la información financiera.</p>
-      <aside class="note" aria-label="Autoría" style="margin-top:2rem"><p><strong>Escrito por Equipo de Web y SEO de CapitalZero</strong> (Web y SEO). Área del equipo fundador de CapitalZero, proyecto académico del Grado en Business Analytics. Revisión de contenidos: equipo de CapitalZero. Última revisión: 2 de diciembre de 2026.</p></aside>
+      <aside class="note" aria-label="Autoría" style="margin-top:2rem"><p><strong>Escrito por Guillermo Casado Diaz</strong> (Web y SEO). Estudiante del Grado en Business Analytics de UNIE Universidad. Revisión de contenidos: equipo de CapitalZero. Última revisión: 2 de diciembre de 2026.</p></aside>
       <section class="art-cta" aria-labelledby="cta-title">
         <h2 id="cta-title">Analiza empresas reales, sin arriesgar dinero</h2>
         <p>En el plan Pro analizas balances de empresas cotizadas con más de 50 cursos y lo pones a prueba en el simulador. Solicita 30 días de prueba (demo académica: no se cobra nada).</p>

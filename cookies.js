@@ -19,7 +19,7 @@
     box.setAttribute("aria-label", "Preferencias de cookies");
     box.innerHTML =
       "<p>Si aceptas, usamos Google Analytics para contar visitas y mejorar la web. Si rechazas, no se carga. " +
-      '<a href="/legal/cookies/">Más información</a>.</p>' +
+      '<a href="/legal/cookies/">Más información sobre cookies</a>.</p>' +
       '<div><button type="button" class="no">Rechazar</button><button type="button" class="yes">Aceptar</button></div>';
     box.querySelector(".yes").onclick = function () { save("granted"); close(); };
     box.querySelector(".no").onclick = function () { save("denied"); close(); };

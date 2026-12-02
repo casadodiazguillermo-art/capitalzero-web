@@ -1,0 +1,50 @@
+Análisis on-page de competidores (title, meta description, H1 y H2). Leído el 02/12/2026 con curl. Prueba técnica, sin herramientas con login.
+
+URL: https://valueschool.es/
+  title: Value School – Inversión Consciente
+  description: —
+  H1: ['La gran historia de la Navidad', 'Las finanzas de tu vecino (y lo que puedes aprender de ellas)', 'La vía de la acción']
+  H2: ['Totales del carrito', 'ETAPAS de la Ruta Value', 'PRÓXIMOS eventos', 'CURSOS destacados', 'PODCAST de ahorro e inversión', 'Apúntate a la lista de espera']
+
+URL: https://valueschool.es/blog/
+  title: Blog – Value School
+  description: —
+  H1: ['Plan de pensiones o fondo: la desgravación no es un regalo', 'Interés compuesto: por qué lo importante no es la rentabilidad, sino no interrumpirlo', 'Cómo saber si una acción está cara o barata: guía sencilla para valorar una empresa']
+  H2: ['Totales del carrito', 'Último artículo', 'ARTÍCULOS más populares', 'Apúntate a la lista de espera']
+
+URL: https://valueschool.es/formacion/
+  title: Formacion Segunda – Value School
+  description: —
+  H1: ['La forja de la espada y el retorno del rey', 'Opciones y value investing, una combinación ganadora', 'Fundamentos de inversión por dividendos']
+  H2: ['Totales del carrito', 'PRÓXIMOS eventos', 'Apúntate a la lista de espera']
+
+URL: https://valueschool.es/value4young/
+  title: Value4Young – Value School
+  description: —
+  H1: ['Consumo responsable y ahorro para los más jóvenes', 'Solicita información', 'Solicita información']
+  H2: ['Totales del carrito', 'Nuestros talleres', 'Potenciamos las destrezas y habilidades con dinámicas activas que faci', 'Actuamos sobre todo el ecosistema educativo porque creemos que en la e', 'Así son nuestros programas presenciales', '¿Quieres saber más sobre Value Kids?', 'Apúntate a la lista de espera']
+
+URL: https://www.finanzasparatodos.es/
+  title: Página de inicio - Finanzas para todos
+  description: 
+  H1: ['Finanzas Para Todos']
+  H2: ['Nueva edición del Programa y el Concurso Escolar de Educación Financie', 'Nueva edición del Programa y el Concurso Escolar de Educación Financie', 'La Competencia Financiera en el Sistema Educativo', 'La Competencia Financiera en el Sistema Educativo', 'Curso sobre Criptoactivos / Blockchain', 'Curso sobre Criptoactivos / Blockchain', 'PARTICIPA', 'HERRAMIENTAS']
+
+URL: https://www.finanzasparatodos.es/blog
+  title: Blog de Actualidad - Finanzas para todos
+  description: 
+  H1: ['Blog']
+  H2: []
+
+URL: https://www.finanzasparatodos.es/c-mo-invertir-tu-dinero
+  title: ¿Cómo invertir mi dinero? - Finanzas para todos
+  description: 
+  H1: ['¿Cómo invertir tu dinero?']
+  H2: []
+
+URL: https://www.finanzasparatodos.es/herramientas
+  title: Herramientas - Finanzas para todos
+  description: 
+  H1: ['Herramientas']
+  H2: ['Mi presupuesto', 'Mis caprichos', 'Mi jubilación', 'Mi bebé', 'Mis objetivos', 'Mis objetivos (infantil)', 'Mis deudas', 'Priorizar objetivos']
+

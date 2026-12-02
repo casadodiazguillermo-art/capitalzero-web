@@ -80,7 +80,7 @@ cards = "".join(f"""
         <p class="meta">{fecha} · {html.escape(autores[a]['firma'])}</p>
       </article>""" for u, t, pilar, fase, d, fecha, a in ART)
 write("/blog/", head("/blog/", "Blog para aprender a invertir desde cero · CapitalZero",
-  "Artículos para aprender a invertir desde cero: diversificación, análisis de balances y lecciones de grandes inversores, explicados con ejemplos y sin recomendaciones.") + f"""
+  "Artículos para aprender a invertir desde cero: diversificación, balances y lecciones de grandes inversores, con ejemplos y sin recomendaciones.") + f"""
   <div class="wrap page-head">
     <p class="crumbs"><a href="/">Inicio</a> / Blog</p>
     <span class="eyebrow">Blog</span>
@@ -313,7 +313,7 @@ figs = "".join(f"""
         <figcaption>Cartera {n.lower()} ({mix}) frente al S&amp;P 500 simulado. Rentabilidad {sg(c[k]['ret'])} %, volatilidad {es(c[k]['vol'])} %, peor caída −{es(abs(c[k]['mdd']))} %, diferencia {sg(c[k]['vs'])} pp.</figcaption>
       </figure>""" for k, n, mix in [("prudente", "Prudente", "30/70"), ("equilibrada", "Equilibrada", "60/40"), ("atrevida", "Atrevida", "95/5")])
 write("/simulador/", head("/simulador/", "Simulador de bolsa con dinero virtual (demo) · CapitalZero",
-  "Prueba gratis un simulador de bolsa con dinero virtual: compara tres carteras de ejemplo con el S&P 500 y mira su rentabilidad junto a su peor caída. Datos simulados.") + f"""
+  "Simulador de bolsa con dinero virtual: compara tres carteras de ejemplo con el S&P 500 y mira su rentabilidad junto a su peor caída. Datos simulados.") + f"""
   <div class="wrap page-head">
     <p class="crumbs"><a href="/">Inicio</a> / Simulador</p>
     <span class="eyebrow">Simulador · demo</span>

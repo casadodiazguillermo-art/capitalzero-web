@@ -1,0 +1,457 @@
+[
+ {
+  "ruta": "/",
+  "keyword": "cómo empezar a invertir",
+  "antes": {
+   "title": "Escuela de inversión para aprender desde cero · CapitalZero",
+   "description": "Escuela de inversión para jóvenes: aprende a invertir desde cero con lecciones de 10 minutos y un simulador de bolsa con dinero virtual. 30 días gratis.",
+   "title_len": 59,
+   "description_len": 152,
+   "h1": [
+    "Aprende a invertir antes de arriesgar tu primer euro ."
+   ],
+   "h1_n": 1,
+   "kw_en_title": false,
+   "kw_en_h1": false,
+   "kw_en_desc": false,
+   "canonical": "/",
+   "og_url": "https://capitalzero-web.netlify.app/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "Answer",
+    "EducationalOrganization",
+    "FAQPage",
+    "Offer",
+    "PostalAddress",
+    "Question"
+   ],
+   "enlaces_internos": 6,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": true,
+   "google_fonts": true
+  },
+  "despues": {
+   "title": "Cómo empezar a invertir desde cero · CapitalZero",
+   "description": "Cómo empezar a invertir desde cero sin arriesgar tus ahorros: escuela online con lecciones de 10 minutos, práctica con dinero virtual y 30 días de prueba.",
+   "title_len": 48,
+   "description_len": 154,
+   "h1": [
+    "Aprende a invertir antes de arriesgar tu primer euro ."
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": false,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/",
+   "og_url": "https://capital-zero.netlify.app/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "Country",
+    "EducationalOrganization",
+    "Offer",
+    "PostalAddress"
+   ],
+   "enlaces_internos": 15,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/simulador/",
+  "keyword": "simulador de bolsa",
+  "antes": null,
+  "despues": {
+   "title": "Simulador de bolsa con dinero virtual (demo) · CapitalZero",
+   "description": "Simulador de bolsa con dinero virtual: compara tres carteras de ejemplo con el S&P 500 y mira su rentabilidad junto a su peor caída. Datos simulados.",
+   "title_len": 58,
+   "description_len": 149,
+   "h1": [
+    "Simulador de bolsa con dinero virtual"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/simulador/",
+   "og_url": "https://capital-zero.netlify.app/simulador/",
+   "img": 4,
+   "img_sin_alt": 0,
+   "jsonld": [],
+   "enlaces_internos": 15,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/blog/",
+  "keyword": "aprender a invertir",
+  "antes": null,
+  "despues": {
+   "title": "Blog para aprender a invertir desde cero · CapitalZero",
+   "description": "Artículos para aprender a invertir desde cero: diversificación, balances y lecciones de grandes inversores, con ejemplos y sin recomendaciones.",
+   "title_len": 54,
+   "description_len": 143,
+   "h1": [
+    "Aprende a invertir, paso a paso"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/blog/",
+   "og_url": "https://capital-zero.netlify.app/blog/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [],
+   "enlaces_internos": 17,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/blog/diversificacion/",
+  "keyword": "cómo diversificar una cartera de inversión",
+  "antes": {
+   "title": "Cómo diversificar una cartera de inversión · CapitalZero",
+   "description": "Qué es la diversificación, qué riesgo elimina y cuál no, los 5 tipos de diversificación y 3 carteras de ejemplo para practicar en el simulador sin arriesgar dinero.",
+   "title_len": 56,
+   "description_len": 164,
+   "h1": [
+    "Cómo diversificar tu cartera de inversión"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": false,
+   "canonical": "/blog/diversificacion/",
+   "og_url": "https://capitalzero-web.netlify.app/blog/diversificacion/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "BlogPosting",
+    "BreadcrumbList",
+    "EducationalOrganization",
+    "ListItem"
+   ],
+   "enlaces_internos": 6,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": true,
+   "google_fonts": true
+  },
+  "despues": {
+   "title": "Cómo diversificar una cartera de inversión · CapitalZero",
+   "description": "Cómo diversificar una cartera de inversión: qué riesgo elimina y cuál no, los 5 tipos de diversificación y 3 carteras para practicar con dinero virtual.",
+   "title_len": 56,
+   "description_len": 152,
+   "h1": [
+    "Cómo diversificar una cartera de inversión"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/blog/diversificacion/",
+   "og_url": "https://capital-zero.netlify.app/blog/diversificacion/",
+   "img": 1,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "BlogPosting",
+    "BreadcrumbList",
+    "EducationalOrganization",
+    "ListItem",
+    "Person"
+   ],
+   "enlaces_internos": 14,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/blog/balance/",
+  "keyword": "cómo analizar el balance de una empresa",
+  "antes": {
+   "title": "Cómo analizar el balance de una empresa · CapitalZero",
+   "description": "Aprende a analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios financieros clave (liquidez, endeudamiento, solvencia y ROE) y un ejemplo resuelto.",
+   "title_len": 53,
+   "description_len": 176,
+   "h1": [
+    "Cómo analizar el balance de una empresa"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "/blog/balance/",
+   "og_url": "https://capitalzero-web.netlify.app/blog/balance/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "BlogPosting",
+    "BreadcrumbList",
+    "EducationalOrganization",
+    "ListItem"
+   ],
+   "enlaces_internos": 6,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": true,
+   "google_fonts": true
+  },
+  "despues": {
+   "title": "Cómo analizar el balance de una empresa · CapitalZero",
+   "description": "Cómo analizar el balance de una empresa: activo, pasivo y patrimonio neto, los 4 ratios clave (liquidez, deuda, solvencia y ROE) y un ejemplo resuelto.",
+   "title_len": 53,
+   "description_len": 151,
+   "h1": [
+    "Cómo analizar el balance de una empresa"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/blog/balance/",
+   "og_url": "https://capital-zero.netlify.app/blog/balance/",
+   "img": 1,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "BlogPosting",
+    "BreadcrumbList",
+    "EducationalOrganization",
+    "ListItem",
+    "Person"
+   ],
+   "enlaces_internos": 14,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/blog/buffett/",
+  "keyword": "lecciones de warren buffett",
+  "antes": {
+   "title": "Warren Buffett: 10 lecciones de inversión · CapitalZero",
+   "description": "Las 10 lecciones de inversión de Warren Buffett explicadas para principiantes: value investing, margen de seguridad y qué enseñan Coca-Cola, American Express y Apple.",
+   "title_len": 55,
+   "description_len": 166,
+   "h1": [
+    "Warren Buffett: 10 lecciones de inversión"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "/blog/buffett/",
+   "og_url": "https://capitalzero-web.netlify.app/blog/buffett/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "BlogPosting",
+    "BreadcrumbList",
+    "EducationalOrganization",
+    "ListItem"
+   ],
+   "enlaces_internos": 6,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": true,
+   "google_fonts": true
+  },
+  "despues": {
+   "title": "Warren Buffett: 10 lecciones de inversión · CapitalZero",
+   "description": "Las 10 lecciones de Warren Buffett para principiantes: value investing, margen de seguridad y qué enseñan Coca-Cola, American Express y Apple.",
+   "title_len": 55,
+   "description_len": 142,
+   "h1": [
+    "Warren Buffett: 10 lecciones de inversión"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/blog/buffett/",
+   "og_url": "https://capital-zero.netlify.app/blog/buffett/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "BlogPosting",
+    "BreadcrumbList",
+    "EducationalOrganization",
+    "ListItem",
+    "Person"
+   ],
+   "enlaces_internos": 14,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/leccion/",
+  "keyword": "peor caída",
+  "antes": {
+   "title": "Qué es el drawdown: lección gratis · CapitalZero",
+   "description": "Lección gratis y sin registro: qué es la peor caída (drawdown) de una inversión, cómo se calcula y por qué decide si aguantas. Con pregunta y calculadora para practicar.",
+   "title_len": 48,
+   "description_len": 169,
+   "h1": [
+    "La peor caída"
+   ],
+   "h1_n": 1,
+   "kw_en_title": false,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "/leccion/",
+   "og_url": "https://capitalzero-web.netlify.app/leccion/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "EducationalOrganization",
+    "LearningResource"
+   ],
+   "enlaces_internos": 6,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": true,
+   "google_fonts": true
+  },
+  "despues": {
+   "title": "Peor caída (drawdown): lección gratis · CapitalZero",
+   "description": "Lección gratis y sin registro: qué es la peor caída (drawdown), cómo se calcula y por qué decide si aguantas. Con pregunta y calculadora para practicar.",
+   "title_len": 51,
+   "description_len": 152,
+   "h1": [
+    "La peor caída"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/leccion/",
+   "og_url": "https://capital-zero.netlify.app/leccion/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "EducationalOrganization",
+    "LearningResource"
+   ],
+   "enlaces_internos": 15,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/planes/",
+  "keyword": "planes",
+  "antes": null,
+  "despues": {
+   "title": "Planes y precios: Starter, Pro y Elite · CapitalZero",
+   "description": "Compara los planes de CapitalZero: Starter 9 €/mes, Pro 29 €/mes y Elite 99 €/mes, con IVA incluido y 30 días de prueba. Formación, nunca asesoramiento.",
+   "title_len": 52,
+   "description_len": 152,
+   "h1": [
+    "Elige cómo quieres aprender"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": false,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/planes/",
+   "og_url": "https://capital-zero.netlify.app/planes/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [],
+   "enlaces_internos": 14,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/prueba/",
+  "keyword": "prueba gratuita",
+  "antes": null,
+  "despues": {
+   "title": "Solicita tu prueba gratuita de 30 días · CapitalZero",
+   "description": "Solicita 30 días de prueba en CapitalZero, la escuela online para aprender a invertir desde cero con dinero virtual. Prototipo académico: no se cobra nada.",
+   "title_len": 52,
+   "description_len": 155,
+   "h1": [
+    "Solicita tu prueba gratuita de 30 días"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": true,
+   "kw_en_desc": false,
+   "canonical": "https://capital-zero.netlify.app/prueba/",
+   "og_url": "https://capital-zero.netlify.app/prueba/",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [],
+   "enlaces_internos": 14,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ },
+ {
+  "ruta": "/quienes-somos/",
+  "keyword": "capitalzero",
+  "antes": {
+   "title": "Quiénes somos y contacto · CapitalZero",
+   "description": "Conoce a CapitalZero: la escuela de inversión para jóvenes que enseña a invertir a largo plazo practicando con dinero virtual. Misión, valores, equipo y contacto.",
+   "title_len": 38,
+   "description_len": 162,
+   "h1": [
+    "Quiénes somos"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": false,
+   "kw_en_desc": true,
+   "canonical": "/quienes-somos/",
+   "og_url": "",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "AboutPage",
+    "EducationalOrganization",
+    "PostalAddress"
+   ],
+   "enlaces_internos": 3,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": true,
+   "google_fonts": true
+  },
+  "despues": {
+   "title": "Quiénes somos y contacto · CapitalZero",
+   "description": "Conoce CapitalZero, la escuela de inversión para jóvenes que enseña a invertir a largo plazo con dinero virtual. Misión, valores, equipo y contacto.",
+   "title_len": 38,
+   "description_len": 148,
+   "h1": [
+    "Quiénes somos"
+   ],
+   "h1_n": 1,
+   "kw_en_title": true,
+   "kw_en_h1": false,
+   "kw_en_desc": true,
+   "canonical": "https://capital-zero.netlify.app/quienes-somos/",
+   "og_url": "",
+   "img": 0,
+   "img_sin_alt": 0,
+   "jsonld": [
+    "AboutPage",
+    "EducationalOrganization",
+    "PostalAddress"
+   ],
+   "enlaces_internos": 12,
+   "enlaces_internos_a_404_en_la_rama": [],
+   "gtm": false,
+   "google_fonts": false
+  }
+ }
+]

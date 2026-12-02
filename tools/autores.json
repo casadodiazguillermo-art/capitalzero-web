@@ -1,7 +1,7 @@
 {
-  "_instrucciones": "Sustituye cada [PENDIENTE] por datos REALES del equipo y ejecuta: python3 tools/generar_paginas.py && python3 tools/parche_paginas.py. La bio debe ser breve y verificable (p. ej. grado, curso y universidad; enlace a LinkedIn opcional). No inventes credenciales.",
-  "estrategia": {"nombre": "[PENDIENTE: nombre y apellidos]", "firma": "Equipo de Estrategia de CapitalZero", "rol": "Estrategia y posicionamiento", "bio": "[PENDIENTE: estudiante de 2.º/3.º/4.º del Grado en Business Analytics, Universidad …]", "enlace": ""},
-  "web_seo": {"nombre": "[PENDIENTE: nombre y apellidos]", "firma": "Equipo de Web y SEO de CapitalZero", "rol": "Web y SEO", "bio": "[PENDIENTE]", "enlace": ""},
-  "contenidos": {"nombre": "[PENDIENTE: nombre y apellidos]", "firma": "Equipo de Contenidos de CapitalZero", "rol": "Contenidos y redes", "bio": "[PENDIENTE]", "enlace": ""},
-  "medios": {"nombre": "[PENDIENTE: nombre y apellidos]", "firma": "Equipo de Medios y analítica de CapitalZero", "rol": "Medios pagados y analítica", "bio": "[PENDIENTE]", "enlace": ""}
+  "_instrucciones": "Datos reales del equipo (dados por el usuario el 02/12/2026). Tras editar, ejecuta: python3 tools/parche_autores.py (idempotente, sirve para el árbol ya parcheado). La bio debe ser breve y verificable. No inventes credenciales.",
+  "estrategia": {"nombre": "Ruben Retuerta Gamarra", "firma": "Ruben Retuerta Gamarra", "rol": "Estrategia y posicionamiento", "bio": "Estudiante del Grado en Business Analytics de UNIE Universidad.", "enlace": ""},
+  "web_seo": {"nombre": "Guillermo Casado Diaz", "firma": "Guillermo Casado Diaz", "rol": "Web y SEO", "bio": "Estudiante del Grado en Business Analytics de UNIE Universidad.", "enlace": ""},
+  "contenidos": {"nombre": "Pol Sanabria Gris", "firma": "Pol Sanabria Gris", "rol": "Contenidos y redes", "bio": "Estudiante del Grado en Business Analytics de UNIE Universidad.", "enlace": ""},
+  "medios": {"nombre": "Manuel Flores Clemente", "firma": "Manuel Flores Clemente", "rol": "Medios pagados y analítica", "bio": "Estudiante del Grado en Business Analytics de UNIE Universidad.", "enlace": ""}
 }
