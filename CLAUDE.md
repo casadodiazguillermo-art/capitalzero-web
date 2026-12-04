@@ -4,6 +4,16 @@ Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de
 
 ## 0. Cómo retomar en otra sesión (leer primero)
 
+**Actualización del 04/12/2026 por la tarde (leer antes que el relevo)**
+
+- Con confirmación del usuario se fusionó `cierre-proyecto` en `main` de este repo (fast-forward `449890c → 1411c45`). Antes, en local: E2E 63/63 y asistente 19/19.
+- **Ese push no publica nada.** El sitio de Netlify `capital-zero` está vinculado a **`casadodiazguillermo-art/capitalzero-web`** (rama `main`), no a este repo. Por eso la web publicada nunca coincidió con este `main`.
+- El `main` de ese repo divergió en `fbc0a11` con 7 commits: GTM `GTM-MPFWSC4R`, banner de cookies, gtag directo y el PR #4 (diálogo de prueba en demo, 25/11/2026).
+- **El PR #4 tampoco está publicado.** El despliegue de producción vigente es del 03/11/2026 (`f56d4f4`, deploy `6aea1b8c1d0a517111432e6a`). En Netlify parece que la publicación automática está bloqueada o los despliegues fallan desde el 25/11. Hay que revisarlo en Netlify (Deploys) antes de dar la web por publicada.
+- En la rama `claude/epic-volta-dtxln0` de este repo está `d86460e`: une el historial de ese repo (`c6a971b`) con estrategia *ours*. El contenido es idéntico al del cierre y ese repo puede avanzar por **fast-forward**, sin conflictos. Si se fusionara normalmente, habría conflictos en la Home, los artículos, la lección, Quiénes somos y `cookies.js`; se resuelven a favor del cierre, que sustituye la medición duplicada.
+- Para publicar, desde un clon de `casadodiazguillermo-art/capitalzero-web`: `git fetch https://github.com/rubenretuertagamarra-cell/capitalzero-web claude/epic-volta-dtxln0 && git push origin FETCH_HEAD:main`. Una sesión en la nube no puede tener los dos repos a la vez, porque se llaman igual: hay que abrir otra sesión con ese repo como fuente. Después: desbloquear la publicación en Netlify si hace falta, y medir GA4 y Lighthouse sobre la URL publicada (§10).
+- La Oficina BA·IA del usuario (artefacto) tiene un proyecto «CapitalZero» con el estado del cierre por especialista.
+
 **Relevo del 04/12/2026 (estado exacto)**
 
 - La rama `cierre-proyecto` está **subida a GitHub** y al día con `origin/cierre-proyecto`. Contiene `main` (`449890c`) más 5 commits del cierre, así que la fusión sería un *fast-forward* sin conflictos.
@@ -26,7 +36,7 @@ Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de
 - **Equipo** (autoría en la web): Ruben Retuerta Gamarra (Estrategia y posicionamiento; artículo de Buffett), Guillermo Casado Diaz (Web y SEO; artículo del balance), Pol Sanabria Gris (Contenidos y redes; artículo de diversificación) y Manuel Flores Clemente (Medios pagados y analítica). Datos en `tools/autores.json`; se aplican con `python3 tools/parche_autores.py` (idempotente).
 - Web publicada: https://capital-zero.netlify.app/ (Netlify, sitio estático, `publish = "."`).
 - Prototipo anterior (artifact de claude.ai): https://claude.ai/artifact/3gM9mg26EmeKmGeDHQgUyQ
-- Repo: `rubenretuertagamarra-cell/capitalzero-web`. Según el README, **`main` se despliega solo en Netlify**.
+- Repo: `rubenretuertagamarra-cell/capitalzero-web`. El README dice que `main` se despliega solo en Netlify, pero **no es así**: Netlify está vinculado a `casadodiazguillermo-art/capitalzero-web` (ver la actualización del 04/12/2026 en la §0).
 
 ## 2. Reglas de trabajo (no negociables)
 
