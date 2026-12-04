@@ -1,8 +1,16 @@
 # CLAUDE.md · CapitalZero (cierre del «Digital Launch Challenge»)
 
-Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de diciembre de 2026 a partir de la sesión de cierre del proyecto; última actualización el mismo día, por la tarde (segunda sesión: PDF del profesor, nombres del equipo y entregables).
+Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de diciembre de 2026 a partir de la sesión de cierre del proyecto; actualizado el 02/12/2026 por la tarde (segunda sesión: PDF del profesor, nombres del equipo y entregables) y el 04/12/2026 (relevo).
 
 ## 0. Cómo retomar en otra sesión (leer primero)
+
+**Relevo del 04/12/2026 (estado exacto)**
+
+- La rama `cierre-proyecto` está **subida a GitHub** y al día con `origin/cierre-proyecto`. Contiene `main` (`449890c`) más 5 commits del cierre, así que la fusión sería un *fast-forward* sin conflictos.
+- `main` **no se ha tocado**: la web publicada sigue siendo la de partida (GTM duplicado, asistente abierto, 404 en `/blog/` y `/planes/`, etc.).
+- **Pregunta abierta al usuario**: «¿Fusiono `cierre-proyecto` en `main` para publicar?». Sin un «sí» explícito, no se fusiona ni se hace push a `main`.
+- Todo lo que depende de la IA está hecho: web, pruebas (E2E 63/63, asistente 19/19), Lighthouse local, auditoría SEO, los 13 documentos de `entregables/`, dashboard, 24 piezas sociales y portfolio PDF de 15 páginas. Lo que queda es del equipo (§7) o va después del despliegue (§10).
+- Si una sesión en la nube no puede clonar o hacer push (403), el repo no está en las fuentes de la sesión: hay que añadirlo (en claude.ai/code, con `add_repo` o desde la configuración de la sesión) antes de trabajar.
 
 1. Clona el repo y cambia a la rama de trabajo: `git clone https://github.com/rubenretuertagamarra-cell/capitalzero-web && cd capitalzero-web && git checkout cierre-proyecto`.
 2. Arranca el servidor local con `python3 tests/servidor_local.py . 8080` y pasa `node tests/e2e_cierre.js http://127.0.0.1:8080 entregables/evidencias/e2e_local`. Última E2E: **63/63 el 02/12/2026**, después de todos los cambios de la web.
@@ -159,7 +167,7 @@ Notas:
 
 ## 7. Pendiente (necesita al usuario o al equipo)
 
-- **Push de la rama**: en la sesión del 02/12/2026 (tarde) el repo no estaba en el conjunto autorizado de la sesión en la nube y `git push` dio 403. Los commits quedaron en local y se entregó un bundle (`capitalzero-cierre.bundle`). Para trabajar en la nube hay que añadir el repo a las fuentes de la sesión.
+- **Fusión en `main`** (pendiente de la confirmación del usuario): despliega la web en Netlify. La rama ya está subida (el 403 del 02/12/2026 se resolvió añadiendo el repo a la sesión; no se usó ningún bundle).
 - **Herramientas con login**: Google Trends (captura España, 12 meses), Keyword Planner (volumen y CPC: sustituye el CPC ESTIMADO del SEM), Ubersuggest o Ahrefs, Search Console y GA4 (Tiempo real, DebugView, informes; marcar `generate_lead` como evento clave).
 - **Encuesta**: instrumento de 10 preguntas en `entregables/01_dossier_hito_A.md` §6. No se distribuye sin acceso, respuestas y autorización. No se inventan resultados.
 - **Perfiles sociales**: crear Instagram y TikTok (usuario propuesto `capitalzero.es`, disponibilidad sin comprobar) y publicar las piezas de `entregables/social/`.
