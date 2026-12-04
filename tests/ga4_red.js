@@ -6,7 +6,7 @@ const fs = require('fs');
 const BASE = process.argv[2];
 const OUT = process.argv[3];
 const routes = (process.argv[4] || '/,/blog/,/blog/diversificacion/,/planes/,/prueba/,/quienes-somos/').split(',');
-const QA = 'utm_source=prueba_tecnica&utm_medium=qa&utm_campaign=qa_ga4_20261202';
+const QA = 'utm_source=prueba_tecnica&utm_medium=qa&utm_campaign=' + (process.env.QA_CAMPAIGN || 'qa_ga4_20261202');
 function parseHit(url, body) {
   const u = new URL(url); const base = Object.fromEntries(u.searchParams);
   const lines = (body || '').split('\n').filter(Boolean);
