@@ -26,22 +26,22 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 <tr>
 <td>Etiqueta</td>
 <td>Una sola instalación: gtag.js <code>G-RT4VM4F7YQ</code>, sin GTM</td>
-<td>Listo para aplicar (la web publicada aún tiene GTM y gtag duplicados)</td>
+<td><strong>Publicado el 04/12/2026</strong>; prueba de red: 1 <code>page_view</code> por carga con consentimiento</td>
 </tr>
 <tr>
 <td>Consentimiento</td>
 <td>Sin aceptar no se carga GA ni se crean cookies; al rechazar se borran las <code>_ga</code></td>
-<td>Listo para aplicar; E2E OK</td>
+<td>Publicado; E2E OK y comprobado en la web publicada (0 hits y 0 cookies sin aceptar o al rechazar)</td>
 </tr>
 <tr>
 <td>Conversión</td>
 <td><code>generate_lead</code>, una vez por solicitud válida</td>
-<td>Listo para aplicar; <strong>marcarlo como evento clave en GA4 (equipo)</strong></td>
+<td>Publicado; <strong>marcarlo como evento clave en GA4 (equipo)</strong></td>
 </tr>
 <tr>
 <td>Depuración</td>
 <td><code>?cz_debug=1</code> activa DebugView; <code>window.czEvents</code> guarda un registro local</td>
-<td>Listo para aplicar</td>
+<td>Publicado</td>
 </tr>
 <tr>
 <td>UTM</td>
@@ -194,7 +194,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 <tr>
 <td><strong>Prueba técnica (MEDIDO)</strong></td>
 <td>Pruebas con UTM <code>prueba_tecnica</code>, <code>qa</code> o <code>qa_*</code> y tests automáticos</td>
-<td>E2E local del 02/12/2026 (1 <code>generate_lead</code>, 6 <code>simulator_use</code>, 1 <code>cta_trial_click</code>; hits interceptados, no llegan a GA4); prueba de red sobre la URL publicada (<code>qa_ga4_20261202</code>): 3 <code>page_view</code> por carga</td>
+<td>E2E local del 02/12/2026 (1 <code>generate_lead</code>, 6 <code>simulator_use</code>, 1 <code>cta_trial_click</code>; hits interceptados, no llegan a GA4); prueba de red sobre la URL publicada antes del despliegue (<code>qa_ga4_20261202</code>): 3 <code>page_view</code> por carga; después del despliegue (<code>qa_ga4_20261204</code>, 7 rutas × 3 estados): 0 hits sin elegir o al rechazar, 1 <code>page_view</code> al aceptar y 1 por recarga</td>
 <td><strong>No</strong></td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 </tbody>
 </table>
 <p><strong>Dato del equipo pendiente de explicar</strong>: el 25/11/2026 GA4 Tiempo real mostró 1 usuario y 2 <code>page_view</code> de la Home, pero el informe de los últimos 7 días mostraba 0 y el aviso «sin datos en 48 h». Hipótesis a comprobar por el equipo: el retraso de procesamiento de GA4 (hasta 24–48 h) o un filtro de tráfico interno o de desarrollador. Mientras no se reproduzca, no se usa.</p>
-<h2>4. Estado del dashboard a 02/12/2026</h2>
+<h2>4. Estado del dashboard a 04/12/2026</h2>
 <p>Todos los KPI de campaña muestran <strong>«sin datos»</strong> porque no hay actividad de campaña. La columna «Pruebas técnicas (excluidas)» muestra los eventos de la E2E para demostrar que la medición funciona, sin mezclarlos con la captación. Indicadores técnicos MEDIDOS:</p>
 <table>
 <thead>
@@ -218,19 +218,24 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 </thead>
 <tbody>
 <tr>
-<td>Rendimiento móvil de la Home (rama, local)</td>
-<td>94</td>
-<td>Antes, en la URL publicada: 58</td>
+<td>Rendimiento móvil de la Home (URL publicada, 04/12/2026)</td>
+<td>80</td>
+<td>Antes: 58. En local, 94. <strong>Por debajo de la meta (≥ 90)</strong>: el TBT (447 ms) es lo que más resta</td>
 </tr>
 <tr>
-<td>LCP móvil de la Home (rama, local)</td>
-<td>2,48 s</td>
-<td>Antes, en la URL publicada: 3,0 s</td>
+<td>LCP móvil de la Home (URL publicada, 04/12/2026)</td>
+<td>2,26 s</td>
+<td>Antes: 3,0 s. Cumple la meta (&lt; 2,5 s)</td>
 </tr>
 <tr>
-<td><code>page_view</code> por carga</td>
-<td>1 (rama)</td>
-<td>Antes: 3 (GA4 duplicado)</td>
+<td>Artículo de diversificación (URL publicada)</td>
+<td>99 y LCP 1,98 s</td>
+<td>Cumple las dos metas</td>
+</tr>
+<tr>
+<td><code>page_view</code> por carga (URL publicada, con consentimiento)</td>
+<td>1</td>
+<td>Antes: 3 (GA4 duplicado) y sin respetar el consentimiento</td>
 </tr>
 <tr>
 <td>E2E</td>
@@ -273,7 +278,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 </table>
 <h2>6. Pendiente (equipo)</h2>
 <ol>
-<li>Publicar la rama (fusión en <code>main</code>) y repetir la prueba de red de GA4 y Lighthouse sobre la URL publicada.</li>
+<li>~~Publicar la rama y repetir la prueba de red de GA4 y Lighthouse sobre la URL publicada~~: hecho el 04/12/2026 (evidencias en <code>evidencias/ga4/ga4_red_publicado_20261204.*</code> y <code>evidencias/lighthouse/publicado_20261204/</code>). Queda bajar el TBT de la Home para llegar a ≥ 90.</li>
 <li>Marcar <code>generate_lead</code> como evento clave en GA4 y, si se usa SEM, importarlo en Google Ads.</li>
 <li>Hacer la prueba UTM externa (<code>?utm_source=prueba_externa&amp;utm_medium=test&amp;utm_campaign=qa_utm_AAAAMMDD&amp;utm_content=articulo_diversificacion</code>) y revisar Tiempo real, DebugView y, a las 48 h, los informes procesados. Registrar el resultado como prueba técnica.</li>
 <li>Decidir sobre GTM <code>GTM-MPFWSC4R</code>: si se conserva, despublicar en el contenedor la etiqueta de GA4 o volver a GTM y quitar gtag. No deben convivir.</li>

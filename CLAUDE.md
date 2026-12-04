@@ -4,6 +4,18 @@ Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de
 
 ## 0. Cómo retomar en otra sesión (leer primero)
 
+**Publicación del 04/12/2026 (estado vigente; leer antes que todo lo demás)**
+
+- **Repo canónico: `casadodiazguillermo-art/capitalzero-web`**, el que despliega Netlify (`main` → https://capital-zero.netlify.app/). El de `rubenretuertagamarra-cell` queda como histórico.
+- Con confirmación del usuario se publicó el cierre: fast-forward `c6a971b → bf3c9d2` en `main`. Netlify lo desplegó solo en unos 2 min: no había bloqueo de publicación. Netlify inyecta en el HTML `/.netlify/scripts/hud?variant=public` (insignia «Powered by Netlify»), que no está en el repo.
+- Medido sobre la URL publicada (MEDIDO, prueba técnica):
+  - GA4 en red (`tests/ga4_red.js`, `QA_CAMPAIGN=qa_ga4_20261204`, 7 rutas × 3 estados): todas 200; sin elegir o al rechazar, 0 hits y 0 cookies `_ga`; al aceptar, 1 `page_view` y 1 por recarga (`gcs=G101`). Evidencia en `entregables/evidencias/ga4/ga4_red_publicado_20261204.*`.
+  - Lighthouse (mismo método, 3 pasadas, mediana): Home **80**, LCP **2,26 s**, TBT 447 ms, CLS 0,005 (máx. 0,284), accesibilidad/BP/SEO 100. Artículo de diversificación **99**, LCP 1,98 s. Evidencia y lectura en `entregables/evidencias/lighthouse/publicado_20261204/RESUMEN.md`.
+  - La Home **no llega a la meta ≥ 90**: siguiente mejora propuesta, diferir gsap/ScrollTrigger y aligerar el JS en línea (sin aplicar).
+- Actualizados `03_web_ux.md` §4, `08_medicion_dashboard.md`, `00_matriz_requisitos.md` (leyenda y filas de publicación), portfolio (páginas 6, 12, 14 y 15), anexos HTML y PDF.
+- Se trabaja en ramas (p. ej. `cierre-mediciones`); **`main` despliega: no se toca sin confirmación explícita del usuario.**
+- Pendiente de §10.1: prueba UTM externa y revisión de GA4 (Tiempo real, DebugView, informes a 48 h), que necesitan el login del equipo.
+
 **Actualización del 04/12/2026 por la tarde (leer antes que el relevo)**
 
 - Con confirmación del usuario se fusionó `cierre-proyecto` en `main` de este repo (fast-forward `449890c → 1411c45`). Antes, en local: E2E 63/63 y asistente 19/19.
@@ -173,7 +185,7 @@ Notas:
 - Hubo una versión intermedia con Google Fonts asíncrono: LCP 1,70 s, pero CLS de hasta 0,36 por el cambio de fuente. Se descartó: un LCP bajo no compensa ese salto de diseño.
 - El objetivo de LCP < 2,5 s **está al límite** (2,48–2,71 s). Margen pendiente: subconjunto de fuente más pequeño, CSS crítico más ligero y compresión (Netlify comprime y el servidor local no).
 - **Cierre del 02/12/2026** (mismo método, 3 pasadas, informes HTML y `RESUMEN.md` en `entregables/evidencias/lighthouse/cierre_20261202/`): Home 94 / LCP 2,48 s / TBT 167 ms / CLS 0,002 / accesibilidad 100 / SEO 100. Artículo de diversificación antes (Google Fonts) → después: 91 → 98, LCP 3,37 → 2,10 s, CLS máx. 0,218 → 0, accesibilidad 96 → 100, SEO 92 → 100.
-- **Falta medir sobre la URL publicada** tras desplegar. La referencia del profesor es 65 de rendimiento y LCP 5,6 s; la medición propia de la web publicada antes de los cambios dio 58 y 3,0 s (mediana de 3, en la nube).
+- **Medido sobre la URL publicada el 04/12/2026**: Home 80 / LCP 2,26 s; artículo 99 / 1,98 s (`lighthouse/publicado_20261204/`). Antes del despliegue: la referencia del profesor es 65 de rendimiento y LCP 5,6 s; la medición propia de la web publicada antes de los cambios dio 58 y 3,0 s (mediana de 3, en la nube).
 
 ## 7. Pendiente (necesita al usuario o al equipo)
 

@@ -61,5 +61,9 @@ Captura adicional: `evidencias/e2e_local/ux4_confirmacion.png` (confirmación co
 | Copia local de la Home publicada (3 pasadas) | 75 | 3,17 s | 0,002 | `evidencias/lighthouse/comparable_local/` |
 | Home de la rama final (3 pasadas) | 94 | 2,48 s | 0,002 | `evidencias/lighthouse/cierre_20261202/` |
 | Artículo de diversificación, antes → después | 91 → 98 | 3,37 → 2,10 s | 0,218 → 0 (máx.) | Idem |
+| **Home publicada tras el despliegue (URL real, 3 pasadas, 04/12/2026)** | **80** | **2,26 s** | 0,005 (máx. 0,284) | `evidencias/lighthouse/publicado_20261204/` |
+| **Artículo de diversificación publicado (URL real, 3 pasadas, 04/12/2026)** | **99** | **1,98 s** | 0,003 | Idem |
 
-Todas son MEDIDO, prueba técnica. Las locales no llevan compresión. Referencia del profesor: 65 y LCP de 5,6 s. **Pendiente**: repetir sobre la URL publicada tras desplegar.
+Todas son MEDIDO, prueba técnica. Las locales no llevan compresión. Referencia del profesor: 65 y LCP de 5,6 s.
+
+**En la URL publicada (04/12/2026)** la Home pasa de 58 a 80 y de 3,0 a 2,26 s de LCP, con accesibilidad, buenas prácticas y SEO de 100. Cumple el objetivo de LCP (< 2,5 s), pero **no el de rendimiento (≥ 90)**. Lo que más resta es el TBT (mediana de 447 ms): el JS de la propia página y gsap. El CLS máximo de 0,284 de una pasada incluye la insignia «Powered by Netlify», que Netlify inyecta y no está en el repo. El artículo de diversificación cumple los dos objetivos (99 y 1,98 s). Mejora propuesta, sin aplicar: cargar gsap y ScrollTrigger tras la interacción o en `requestIdleCallback`.

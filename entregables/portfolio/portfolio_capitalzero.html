@@ -100,7 +100,7 @@ a { color: var(--teal); text-decoration: none; }
       <p class="note">Responden a la misión 8: distinguir datos reales y datos objetivo o estimados.</p></div>
     <div class="card"><h3>Estado de cada requisito</h3>
       <p><span class="st pub">Publicado</span>: visible hoy en la URL.</p>
-      <p><span class="st listo">Listo para aplicar</span>: hecho y probado en la rama <code>cierre-proyecto</code>; se publica al fusionar en <code>main</code>.</p>
+      <p><span class="st listo">Listo para aplicar</span>: hecho y probado en la rama del cierre; <b>publicado el 04/12/2026</b> en capital-zero.netlify.app.</p>
       <p><span class="st pend">Pendiente</span>: necesita una cuenta con login, una decisión del equipo o el imprevisto oficial.</p>
       <p class="note"><b>Regla del proyecto</b>: no inventamos fuentes, volúmenes, resultados de encuesta ni de campaña. Si falta un dato, se escribe «pendiente» y se dice qué hace falta.</p></div>
   </div>
@@ -235,10 +235,11 @@ a { color: var(--teal); text-decoration: none; }
       <table class="small">
         <tr><th>Lighthouse móvil</th><th>Rend.</th><th>LCP</th><th>Accesib.</th></tr>
         <tr><td>URL publicada, antes (3 pasadas)</td><td>58</td><td>3,0 s</td><td>—</td></tr>
-        <tr><td>Home, rama final (local)</td><td>94</td><td>2,48 s</td><td>100</td></tr>
-        <tr><td>Artículo, antes → después (local)</td><td>91 → 98</td><td>3,37 → 2,10 s</td><td>96 → 100</td></tr>
+        <tr><td><b>URL publicada, después</b> (04/12)</td><td><b>80</b></td><td><b>2,26 s</b></td><td>100</td></tr>
+        <tr><td>Artículo publicado (04/12)</td><td>99</td><td>1,98 s</td><td>100</td></tr>
+        <tr><td>Home, rama final (local, 02/12)</td><td>94</td><td>2,48 s</td><td>100</td></tr>
       </table>
-      <p class="note"><span class="tag M">MEDIDO</span> prueba técnica, 02/12/2026, mediana de 3. Locales sin compresión. Referencia del profesor: 65 y 5,6 s. Pendiente: repetir en la URL publicada.</p>
+      <p class="note"><span class="tag M">MEDIDO</span> prueba técnica, mediana de 3, mismo método. Referencia del profesor: 65 y 5,6 s. La Home cumple el LCP (&lt; 2,5 s) pero no el ≥ 90: resta el TBT (447 ms, JS propio y gsap).</p>
     </div>
     <div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm">
@@ -461,11 +462,11 @@ a { color: var(--teal); text-decoration: none; }
     <tr><td>Tráfico desde redes</td><td>Sesiones con <code>utm_medium=social</code></td><td>GA4 · semanal</td><td>150</td><td>&lt; 75</td><td>sin datos</td></tr>
     <tr><td>Interacción</td><td>interacciones / alcance</td><td>Instagram, TikTok</td><td>≥ 4 %</td><td>&lt; 2 %</td><td>sin datos</td></tr>
     <tr><td>Práctica</td><td><code>simulator_use</code> / sesiones</td><td>GA4 · semanal</td><td>15 %</td><td>&lt; 5 %</td><td>sin datos</td></tr>
-    <tr><td>Web rápida</td><td>Lighthouse móvil (mediana de 3)</td><td>Tras cada despliegue</td><td>≥ 90</td><td>&lt; 65</td><td>94 (local) <span class="tag M">MEDIDO</span></td></tr>
+    <tr><td>Web rápida</td><td>Lighthouse móvil (mediana de 3)</td><td>Tras cada despliegue</td><td>≥ 90</td><td>&lt; 65</td><td>80 publicada; LCP 2,26 s <span class="tag M">MEDIDO</span></td></tr>
   </table>
   <div class="cols3">
     <div class="card"><h3>Campaña <span class="tag M">MEDIDO</span></h3><p>Ninguna fila todavía. Entra en las conclusiones.</p></div>
-    <div class="card"><h3>Prueba técnica <span class="tag M">MEDIDO</span></h3><p>E2E: 1 <code>generate_lead</code>, 6 <code>simulator_use</code>. Web publicada: 3 <code>page_view</code> por carga (GA4 duplicado). <b>Excluidas.</b></p></div>
+    <div class="card"><h3>Prueba técnica <span class="tag M">MEDIDO</span></h3><p>E2E: 1 <code>generate_lead</code>, 6 <code>simulator_use</code>. Web publicada (04/12): 0 hits sin consentimiento y 1 <code>page_view</code> al aceptar (antes, 3). <b>Excluidas.</b></p></div>
     <div class="card"><h3>Estimado <span class="tag E">ESTIMADO</span></h3><p>SEM base: 280 €, 350 clics, 14 solicitudes, CPL 20 €. Es previsión, no resultado.</p></div>
   </div>
   <h3>Tres decisiones según el resultado</h3>
@@ -511,7 +512,7 @@ a { color: var(--teal); text-decoration: none; }
   <table class="small">
     <tr><th>Hito</th><th>Entregable parcial</th><th>Estado</th><th>Qué falta</th></tr>
     <tr><td>A · M0–1</td><td>Marca + cliente</td><td><span class="st listo">Hecho</span> (documento)</td><td>Trends y encuesta (equipo)</td></tr>
-    <tr><td>B · M2–3</td><td>Web + SEO</td><td><span class="st listo">Listo para aplicar</span></td><td>Publicar la rama; volúmenes de keywords</td></tr>
+    <tr><td>B · M2–3</td><td>Web + SEO</td><td><span class="st listo">Listo para aplicar</span></td><td>Volúmenes de keywords; Home a ≥ 90</td></tr>
     <tr><td>C · M4–5</td><td>Contenido + social</td><td><span class="st pub">Publicado</span> (3 artículos) + <span class="st listo">prototipos</span></td><td>Crear los perfiles y publicar las piezas</td></tr>
     <tr><td>D · M6–7</td><td>Paid + conversión</td><td><span class="st listo">Listo para aplicar</span> + documento</td><td>CPC real (Keyword Planner)</td></tr>
     <tr><td>E · M8–9</td><td>Medición + imprevisto</td><td><span class="st listo">Hecho</span> (medición) · <span class="st pend">Pendiente</span> (imprevisto)</td><td>Recibir el imprevisto; marcar <code>generate_lead</code> como evento clave</td></tr>
@@ -519,7 +520,7 @@ a { color: var(--teal); text-decoration: none; }
   <table class="small">
     <tr><th>Criterio (1 punto cada uno)</th><th>Evidencia principal</th><th>Publicado</th><th>Listo para aplicar</th><th>Pendiente</th></tr>
     <tr><td><b>Estrategia y coherencia global</b></td><td>Propuesta de valor → personas → journey → un único KPI de conversión</td><td>Home con propuesta y personas</td><td>—</td><td>Validar con encuesta</td></tr>
-    <tr><td><b>Web, UX y accesibilidad</b></td><td>Mapa web; 5 decisiones UX; accesibilidad 100; E2E 63/63</td><td>Web base</td><td>Menú móvil, landing, asistente, 404 corregidos</td><td>Lighthouse en la URL publicada</td></tr>
+    <tr><td><b>Web, UX y accesibilidad</b></td><td>Mapa web; 5 decisiones UX; accesibilidad 100; E2E 63/63</td><td>Web base</td><td>Menú móvil, landing, asistente, 404 corregidos (publicado el 04/12)</td><td>Home a ≥ 90 (hoy 80)</td></tr>
     <tr><td><b>SEO</b></td><td>Keyword map; auditoría reproducible; competencia on-page</td><td>—</td><td>Titles, meta, canonical, rutas, velocidad</td><td>Volúmenes y dificultad (login)</td></tr>
     <tr><td><b>Contenido y blog</b></td><td>3 artículos con keyword, etapa y CTA; 2 fichas SEO; calendario</td><td>3 artículos</td><td>Versiones optimizadas y firmadas</td><td>2 artículos nuevos planificados</td></tr>
     <tr><td><b>Social media</b></td><td>Redes justificadas; SMART; calendario; 6 + 2 piezas</td><td>—</td><td>Piezas prototipadas</td><td>Perfiles y publicación</td></tr>
@@ -547,7 +548,7 @@ a { color: var(--teal); text-decoration: none; }
       </ul>
       <h3>Pendiente del equipo (en orden)</h3>
       <ol class="dots" style="padding-left:5mm">
-        <li>Publicar la rama <code>cierre-proyecto</code> en <code>main</code> y repetir Lighthouse y la prueba de GA4 en la URL publicada.</li>
+        <li>Bajar el TBT de la Home (gsap diferido) para pasar de 80 a ≥ 90 en la URL publicada.</li>
         <li>Marcar <code>generate_lead</code> como evento clave en GA4; prueba UTM externa.</li>
         <li>Google Trends, Keyword Planner y Ubersuggest: capturas y volúmenes.</li>
         <li>Crear los perfiles de Instagram y TikTok.</li>
@@ -566,7 +567,7 @@ a { color: var(--teal); text-decoration: none; }
         <tr><td>12:30–14</td><td>Imprevisto</td><td>Por decidir</td></tr>
         <tr><td>14–15</td><td>Cierre y aprendizajes</td><td>Ruben Retuerta Gamarra</td></tr>
       </table>
-      <div class="card" style="margin-top:3mm"><h3>Lo que queremos que se recuerde</h3><p>1. Tomamos decisiones con evidencias, y cuando no había dato lo dijimos.<br>2. Todo el plan converge en una sola conversión, medida una vez y sin datos personales.<br>3. Las mejoras están probadas (63/63, Lighthouse) y listas para publicar.</p></div>
+      <div class="card" style="margin-top:3mm"><h3>Lo que queremos que se recuerde</h3><p>1. Tomamos decisiones con evidencias, y cuando no había dato lo dijimos.<br>2. Todo el plan converge en una sola conversión, medida una vez y sin datos personales.<br>3. Las mejoras están probadas (63/63, Lighthouse) y publicadas.</p></div>
       <p class="note">Anexos (no cuentan para el límite): 00 Matriz de requisitos · 01 Dossier · 02 Journey · 03 Web y UX · 04 SEO · 05 Contenidos y redes · 06 SEM · 07 Conversión · 08 Medición · 09 Diario · 10 Misión 9 · 11 Defensa · 12 Uso de IA · Dashboard (Excel) · Piezas sociales · Evidencias.</p>
     </div>
   </div>

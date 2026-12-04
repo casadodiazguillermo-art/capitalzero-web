@@ -6,10 +6,10 @@ Responsable: Manuel Flores Clemente (Medios pagados y analítica). Cuadro de man
 
 | Elemento | Decisión | Estado |
 |---|---|---|
-| Etiqueta | Una sola instalación: gtag.js `G-RT4VM4F7YQ`, sin GTM | Listo para aplicar (la web publicada aún tiene GTM y gtag duplicados) |
-| Consentimiento | Sin aceptar no se carga GA ni se crean cookies; al rechazar se borran las `_ga` | Listo para aplicar; E2E OK |
-| Conversión | `generate_lead`, una vez por solicitud válida | Listo para aplicar; **marcarlo como evento clave en GA4 (equipo)** |
-| Depuración | `?cz_debug=1` activa DebugView; `window.czEvents` guarda un registro local | Listo para aplicar |
+| Etiqueta | Una sola instalación: gtag.js `G-RT4VM4F7YQ`, sin GTM | **Publicado el 04/12/2026**; prueba de red: 1 `page_view` por carga con consentimiento |
+| Consentimiento | Sin aceptar no se carga GA ni se crean cookies; al rechazar se borran las `_ga` | Publicado; E2E OK y comprobado en la web publicada (0 hits y 0 cookies sin aceptar o al rechazar) |
+| Conversión | `generate_lead`, una vez por solicitud válida | Publicado; **marcarlo como evento clave en GA4 (equipo)** |
+| Depuración | `?cz_debug=1` activa DebugView; `window.czEvents` guarda un registro local | Publicado |
 | UTM | `utm_source` / `utm_medium` (`social`, `cpc`, `email`) / `utm_campaign=lanzamiento_2027_01` / `utm_content` = ID de la pieza o del grupo | Definido |
 | Datos personales | Nombre y email nunca se envían; la E2E revisa todos los hits | Comprobado |
 
@@ -37,20 +37,21 @@ Las metas y los umbrales son **HIPÓTESIS** del equipo para las 4 semanas del la
 | Tipo | Qué es | Ejemplos actuales | ¿Entra en las conclusiones de captación? |
 |---|---|---|---|
 | **Campaña (MEDIDO)** | Actividad real de captación con UTM de campaña | **Ninguno todavía**: no se ha lanzado la campaña | Sí |
-| **Prueba técnica (MEDIDO)** | Pruebas con UTM `prueba_tecnica`, `qa` o `qa_*` y tests automáticos | E2E local del 02/12/2026 (1 `generate_lead`, 6 `simulator_use`, 1 `cta_trial_click`; hits interceptados, no llegan a GA4); prueba de red sobre la URL publicada (`qa_ga4_20261202`): 3 `page_view` por carga | **No** |
+| **Prueba técnica (MEDIDO)** | Pruebas con UTM `prueba_tecnica`, `qa` o `qa_*` y tests automáticos | E2E local del 02/12/2026 (1 `generate_lead`, 6 `simulator_use`, 1 `cta_trial_click`; hits interceptados, no llegan a GA4); prueba de red sobre la URL publicada antes del despliegue (`qa_ga4_20261202`): 3 `page_view` por carga; después del despliegue (`qa_ga4_20261204`, 7 rutas × 3 estados): 0 hits sin elegir o al rechazar, 1 `page_view` al aceptar y 1 por recarga | **No** |
 | **Estimado** | Escenarios con supuestos explícitos | Escenario SEM base: 280 €, 350 clics, 14 solicitudes y CPL de 20 € | No: es una previsión |
 
 **Dato del equipo pendiente de explicar**: el 25/11/2026 GA4 Tiempo real mostró 1 usuario y 2 `page_view` de la Home, pero el informe de los últimos 7 días mostraba 0 y el aviso «sin datos en 48 h». Hipótesis a comprobar por el equipo: el retraso de procesamiento de GA4 (hasta 24–48 h) o un filtro de tráfico interno o de desarrollador. Mientras no se reproduzca, no se usa.
 
-## 4. Estado del dashboard a 02/12/2026
+## 4. Estado del dashboard a 04/12/2026
 
 Todos los KPI de campaña muestran **«sin datos»** porque no hay actividad de campaña. La columna «Pruebas técnicas (excluidas)» muestra los eventos de la E2E para demostrar que la medición funciona, sin mezclarlos con la captación. Indicadores técnicos MEDIDOS:
 
 | Indicador | Valor | Nota |
 |---|---|---|
-| Rendimiento móvil de la Home (rama, local) | 94 | Antes, en la URL publicada: 58 |
-| LCP móvil de la Home (rama, local) | 2,48 s | Antes, en la URL publicada: 3,0 s |
-| `page_view` por carga | 1 (rama) | Antes: 3 (GA4 duplicado) |
+| Rendimiento móvil de la Home (URL publicada, 04/12/2026) | 80 | Antes: 58. En local, 94. **Por debajo de la meta (≥ 90)**: el TBT (447 ms) es lo que más resta |
+| LCP móvil de la Home (URL publicada, 04/12/2026) | 2,26 s | Antes: 3,0 s. Cumple la meta (< 2,5 s) |
+| Artículo de diversificación (URL publicada) | 99 y LCP 1,98 s | Cumple las dos metas |
+| `page_view` por carga (URL publicada, con consentimiento) | 1 | Antes: 3 (GA4 duplicado) y sin respetar el consentimiento |
 | E2E | 63/63 | Rutas, consentimiento, conversión, accesibilidad, simulador y asistente |
 
 ## 5. Decisiones según el resultado (bueno, medio y malo)
@@ -64,7 +65,7 @@ Todos los KPI de campaña muestran **«sin datos»** porque no hay actividad de 
 
 ## 6. Pendiente (equipo)
 
-1. Publicar la rama (fusión en `main`) y repetir la prueba de red de GA4 y Lighthouse sobre la URL publicada.
+1. ~~Publicar la rama y repetir la prueba de red de GA4 y Lighthouse sobre la URL publicada~~: hecho el 04/12/2026 (evidencias en `evidencias/ga4/ga4_red_publicado_20261204.*` y `evidencias/lighthouse/publicado_20261204/`). Queda bajar el TBT de la Home para llegar a ≥ 90.
 2. Marcar `generate_lead` como evento clave en GA4 y, si se usa SEM, importarlo en Google Ads.
 3. Hacer la prueba UTM externa (`?utm_source=prueba_externa&utm_medium=test&utm_campaign=qa_utm_AAAAMMDD&utm_content=articulo_diversificacion`) y revisar Tiempo real, DebugView y, a las 48 h, los informes procesados. Registrar el resultado como prueba técnica.
 4. Decidir sobre GTM `GTM-MPFWSC4R`: si se conserva, despublicar en el contenedor la etiqueta de GA4 o volver a GTM y quitar gtag. No deben convivir.

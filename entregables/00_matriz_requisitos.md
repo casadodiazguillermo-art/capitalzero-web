@@ -6,7 +6,7 @@
 
 **Estados**
 - **Publicado**: visible hoy en https://capital-zero.netlify.app/.
-- **Listo para aplicar**: hecho y probado en la rama `cierre-proyecto`. Se publica al fusionar en `main`, con permiso del equipo.
+- **Listo para aplicar**: hecho y probado en la rama `cierre-proyecto`. **Publicado el 04/12/2026** en https://capital-zero.netlify.app/ (commit `bf3c9d2`); las comprobaciones sobre la URL publicada están en `evidencias/ga4/ga4_red_publicado_20261204.*` y `evidencias/lighthouse/publicado_20261204/`.
 - **Hecho (documento)**: está en `entregables/`.
 - **Pendiente (equipo)**: necesita una cuenta, un login o una decisión del equipo. Se explica qué falta.
 - **Pendiente (profesor)**: depende de algo que todavía no se ha recibido.
@@ -38,7 +38,7 @@
 | M1.3 | Investigación digital: mercado, tendencias, competencia y conversación | Parcial | Dossier §5; `evidencias/fuentes/` | — | 5 evidencias VERIFICADAS; Trends y encuesta pendientes | Trends: captura de España y 12 meses (equipo). Encuesta: solo si hay respuestas reales |
 | M1.4 | Customer journey: descubrimiento, consideración, conversión y relación | Hecho (documento) | `02_customer_journey.md` | CTA por fase en los artículos | Journey único con canal, contenido, CTA y KPI | Cada canal y pieza cae en una etapa |
 | M1.E | Entrega: buyer persona + journey + 3–5 evidencias que condicionaron decisiones | Hecho (documento) | Dossier §5 (columna «decisión») | — | — | Cada evidencia cambia una decisión |
-| M2.1 | Web real o prototipo con Home, producto/servicio, quiénes somos, contacto y blog | Publicado (parcial) / Listo para aplicar | `/`, `/planes/`, `/simulador/`, `/leccion/`, `/quienes-somos/#contacto`, `/blog/` | `/blog/` y `/planes/` dan 404 en lo publicado; existen en la rama | Mapa web en `03_web_ux.md` | Todas las rutas 200 en la URL publicada |
+| M2.1 | Web real o prototipo con Home, producto/servicio, quiénes somos, contacto y blog | Publicado (parcial) / Listo para aplicar | `/`, `/planes/`, `/simulador/`, `/leccion/`, `/quienes-somos/#contacto`, `/blog/` | Antes daban 404 `/blog/` y `/planes/`; tras publicar, las 7 rutas probadas dan 200 (04/12/2026) | Mapa web en `03_web_ux.md` | Todas las rutas 200 en la URL publicada |
 | M2.2 | Arquitectura coherente y fácil de navegar | Listo para aplicar | Mapa web; navegación común | Menú móvil, «Saltar al contenido» | Mapa web | E2E 63/63 |
 | M2.3 | Llamadas a la acción claras | Listo para aplicar | CTA «Solicitar prueba» en todas las páginas; un CTA por fase en los artículos | `data-track` en los CTA | Tabla de CTA en el journey | CTA medidos con evento |
 | M2.4 | Adaptación móvil, usabilidad y accesibilidad básica | Listo para aplicar | Lighthouse accesibilidad 100 (Home) y 96 → corregido (artículo); E2E de teclado, alt y etiquetas | Asistente cerrado al cargar; menú móvil; contraste del manifiesto | 5 capturas UX comentadas | Sin scroll horizontal de 320 a 768 px; foco visible |
@@ -46,7 +46,7 @@
 | M3.1 | Diccionario de keywords por intención | Hecho (documento); volúmenes pendientes | `04_seo.md` §1 | — | Diccionario con intención y página | Volúmenes de Keyword Planner (equipo) |
 | M3.2 | Keywords que trabajan los competidores | Parcial | `evidencias/seo/competencia_onpage_20261202.txt` | — | Análisis on-page VERIFICADO; Ubersuggest o Ahrefs pendiente | Captura de la herramienta (equipo) |
 | M3.3 | Optimizar títulos, meta, encabezados, URL, imágenes y enlazado interno | Listo para aplicar | `evidencias/seo/auditoria_seo.md` | Titles, meta ≤155, H1, canonical absoluta, alt, enlaces | Antes/después por página | Auditoría sin incidencias |
-| M3.4 | Revisión técnica: velocidad, enlaces rotos, duplicidades y errores | Listo para aplicar | Lighthouse antes/después; 0 enlaces internos rotos; GA4 duplicado corregido | 404 corregidos; sitemap y `og:url` con el dominio correcto | Auditoría técnica | Repetir en la URL publicada |
+| M3.4 | Revisión técnica: velocidad, enlaces rotos, duplicidades y errores | Listo para aplicar | Lighthouse antes/después; 0 enlaces internos rotos; GA4 duplicado corregido | 404 corregidos; sitemap y `og:url` con el dominio correcto | Auditoría técnica | Hecho en la URL publicada el 04/12/2026: Home 80 y LCP 2,26 s; artículo 99 y 1,98 s (MEDIDO, prueba técnica) |
 | M3.5 | Registro de mejoras aplicadas y su objetivo | Hecho (documento) | `04_seo.md` §5 | — | Tabla mejora → objetivo → evidencia | — |
 | M3.E | Entrega: keyword map + auditoría + capturas | Hecho (documento) | `04_seo.md` | — | — | — |
 | M4.1 | 3–4 pilares de contenido | Listo para aplicar | `/blog/` (4 pilares) | — | `05_contenidos_y_social.md` §1 | — |
@@ -85,7 +85,7 @@
 | Hito | Entregable parcial | Misiones | Estado | Documento |
 |---|---|---|---|---|
 | A | Marca + cliente | 0–1 | Hecho; Trends y encuesta pendientes | `01_dossier_hito_A.md`, `02_customer_journey.md` |
-| B | Web + SEO | 2–3 | Listo para aplicar (falta publicar) | `03_web_ux.md`, `04_seo.md` |
+| B | Web + SEO | 2–3 | Publicado el 04/12/2026 | `03_web_ux.md`, `04_seo.md` |
 | C | Contenido + Social | 4–5 | Hecho (prototipos); perfiles pendientes | `05_contenidos_y_social.md`, `social/` |
 | D | Paid + Conversión | 6–7 | Hecho (documento) + listo para aplicar | `06_sem.md`, `07_conversion.md` |
 | E | Medición + Imprevisto | 8–9 | Medición hecha; imprevisto pendiente | `08_medicion_dashboard.md`, `10_mision9_plantilla.md` |
