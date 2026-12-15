@@ -24,6 +24,7 @@ Cada fila sigue el mismo orden: **herramienta → dato → interpretación → d
 | 18 | 15/12/2026 | Revisión de los subtítulos de los 8 vídeos de TikTok | Comprobar que respetan la marca | 4 de los 8 ganchos apelan a ganar dinero | Chocan con «no prometemos rentabilidad» | No se usan en publicidad; se destacan T1, T2 y T5; si se regraba el resto, el riesgo irá en el gancho | `05_contenidos_y_social.md` §7 |
 | 19 | 15/12/2026 | GA4 (eventos clave y tiempo real) | Probar la medición de principio a fin con un enlace UTM | 1 `generate_lead` a las 15:31, contado como evento clave, con fuente `prueba_externa / test` (MEDIDO, prueba técnica) | Cada solicitud llega con su canal | Todas las piezas y los anuncios llevan UTM | `evidencias/ga4/qa_utm_20261215_REGISTRO.md` y 4 capturas |
 | 20 | 02/12–15/12/2026 | IA generativa (Claude Code, Anthropic) | Ayudar con el código, las pruebas, las auditorías y la redacción | Ver `12_uso_ia.md` | Acelera el trabajo, pero obliga a verificar cada dato | Toda cifra lleva su fuente; la IA no sustituye a las herramientas | `12_uso_ia.md` |
+| 21 | 15/12/2026 | Estadísticas de TikTok (7–13/12/2026) | Ver cómo funcionan los vídeos sin publicidad | 1.900 visualizaciones, 67 me gusta, 9 comentarios, 3 compartidos y 52 visitas al perfil; 95,5 % desde «Para ti»; única búsqueda: «gano miles de euros con libertad financiera» (MEDIDO, orgánico) | TikTok sirve para descubrir la marca, pero el impulso dura poco y la búsqueda atrae a quien quiere dinero rápido | TikTok se mantiene para el descubrimiento; se reparten las publicaciones y se regraban los ganchos sobre ganar dinero | `evidencias/entrega_20261215/tiktok_estadisticas_7_13_dic.png` |
 
 ## Herramientas que no hemos usado
 
@@ -35,4 +36,3 @@ No las contamos como evidencia ni damos cifras suyas. Serían el siguiente paso 
 | Google Trends | Estacionalidad del calendario | Calendario por etapas del journey |
 | Ubersuggest o Ahrefs | Posiciones y dificultad de la competencia | Análisis del title, la meta y los encabezados de sus páginas |
 | Google Forms | Distribuir la encuesta a 50 personas | Fuentes secundarias: Banco de España, CNMV y Santander |
-| Estadísticas de TikTok | Alcance e interacción de los 8 vídeos | Revisión del mensaje, sin datos de resultado |

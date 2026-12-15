@@ -32,7 +32,7 @@ El enunciado pide enseñar lo que hemos construido, sin leer el documento, y avi
 | ¿Cómo evitáis dar asesoramiento? | Con el posicionamiento, los textos legales, un asistente de reglas que rechaza «qué comprar» (19 de 19 pruebas) y palabras clave negativas en los anuncios | `tests/asistente.test.js` |
 | ¿Por qué Instagram y TikTok y no LinkedIn? | Por los hábitos que suponemos en Lucía y Daniel (hipótesis). LinkedIn encajaría con Marta más adelante | `05_contenidos_y_social.md` §2 |
 | Algunos vídeos hablan de ganar dinero. ¿No choca con la marca? | Sí, en cuatro. Al revisarlos vimos que el gancho promete más de lo que la marca defiende. No los usaríamos en anuncios y regrabaríamos el gancho con el riesgo al lado | `05_contenidos_y_social.md` §7 |
-| ¿Cuántas visitas tienen los vídeos? | No hemos recogido las estadísticas, así que no damos cifras | `05_contenidos_y_social.md` §6 |
+| ¿Cuántas visitas tienen los vídeos? | Del 7 al 13 de diciembre, la cuenta de TikTok sumó 1.900 visualizaciones, 67 me gusta, 9 comentarios y 3 compartidos, sin publicidad. El 95,5 % llegó desde «Para ti». Es una sola semana y un dato de toda la cuenta | `05_contenidos_y_social.md` §6 |
 | ¿Los vídeos están hechos con IA? | Ocho sí: las animaciones, con voz sintética. En los ocho de TikTok habla una persona | `12_uso_ia.md` |
 | ¿Qué app sale en los vídeos? | Un prototipo educativo aparte de la web, con 10.000 € virtuales. La web tiene su propio simulador, con datos simulados | [Galería de vídeos](../videos/) |
 | ¿Qué haríais con un resultado malo? | Pausar el peor grupo, alinear anuncio y landing, simplificar el formulario y llevar el tráfico antes a la lección | Excel, hoja «Decisiones» |

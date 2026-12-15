@@ -31,7 +31,7 @@ flowchart TD
   C[Google Ads<br>utm_medium=cpc] --> E
   D[Contenido: Home, blog, lección, simulador] -->|cta_trial_click<br>plan + cta_location| E
   E["/prueba/ · formulario"] -->|errores: generate_lead = 0| E
-  E -->|envío válido: testigo cz_lead_pendiente en sessionStorage| F["/prueba/gracias/"]
+  E -->|envío válido: marca temporal en sessionStorage| F["/prueba/gracias/"]
   F -->|consume el testigo y envía generate_lead una vez| G[(GA4: evento clave)]
   F --> H[Email de bienvenida, día 0]
   H --> I[Día 3: primera cartera en el simulador]

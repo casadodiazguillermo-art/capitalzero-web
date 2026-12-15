@@ -23,4 +23,4 @@ Se excluye de los resultados de captación (`utm_campaign=qa_utm_20261215`).
 - La captura 03 dice «No se han detectado datos de flujo»: esa tabla aún no había procesado el evento.
 - El nombre de la campaña (`qa_utm_20261215`) no se ha visto en Tiempo real, que muestra fuente y medio.
 - No se ha revisado DebugView.
-- **Pendiente:** comprobar la campaña y la conversión en los informes procesados (Adquisición de tráfico), que pueden tardar hasta 48 h: 17/12/2026 a las 15:31.
+- Esta prueba se basa en Tiempo real. Los informes procesados de GA4 tardan hasta 48 h y no forman parte de este registro.

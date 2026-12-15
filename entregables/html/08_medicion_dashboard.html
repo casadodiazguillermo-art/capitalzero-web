@@ -174,7 +174,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 </tbody>
 </table>
 <p><strong>Regla del denominador</strong>: si un denominador es 0 o no hay filas de campaña, el KPI muestra <strong>«sin datos»</strong>, nunca 0 % ni un CPA.</p>
-<h2>3. Tres tipos de dato, siempre separados</h2>
+<h2>3. Tipos de dato, siempre separados</h2>
 <table>
 <thead>
 <tr>
@@ -196,6 +196,12 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 <td>Pruebas con UTM <code>prueba_tecnica</code>, <code>qa</code> o <code>qa_*</code> y tests automáticos</td>
 <td>E2E local del 02/12/2026 (1 <code>generate_lead</code>, 6 <code>simulator_use</code>, 1 <code>cta_trial_click</code>; hits interceptados, no llegan a GA4); prueba de red sobre la URL publicada antes del despliegue (<code>qa_ga4_20261202</code>): 3 <code>page_view</code> por carga; después del despliegue (<code>qa_ga4_20261204</code>, 7 rutas × 3 estados): 0 hits sin elegir o al rechazar, 1 <code>page_view</code> al aceptar y 1 por recarga; prueba de principio a fin del 15/12/2026 (<code>qa_utm_20261215</code>): 1 <code>generate_lead</code> en GA4</td>
 <td><strong>No</strong></td>
+</tr>
+<tr>
+<td><strong>Orgánico previo (MEDIDO)</strong></td>
+<td>Actividad real en redes, sin publicidad y antes del lanzamiento</td>
+<td>TikTok, 7–13/12/2026: 1.900 visualizaciones, 79 interacciones (≈ 4,2 %) y 52 visitas al perfil (<code>evidencias/entrega_20261215/tiktok_estadisticas_7_13_dic.png</code>)</td>
+<td>No: es una primera referencia para redes</td>
 </tr>
 <tr>
 <td><strong>Estimado</strong></td>
@@ -239,7 +245,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 </tbody>
 </table>
 <p><strong>Interpretación</strong>: cuando haya campaña, cada solicitud llegará con su canal. <strong>Límites</strong>: tiempo real muestra la fuente y el medio, pero no el nombre de la campaña. Los informes procesados tardan hasta 48 horas, así que no estaban disponibles al cerrar este documento. Registro y capturas: <code>evidencias/ga4/qa_utm_20261215_REGISTRO.md</code>.</p>
-<p><strong>Cuadro de mando.</strong> Los KPI de campaña muestran <strong>«sin datos»</strong> porque no hay actividad de campaña. La columna «Pruebas técnicas (excluidas)» suma los eventos de nuestras pruebas, para enseñar que la medición funciona sin mezclarlos con la captación. Indicadores técnicos MEDIDOS:</p>
+<p><strong>Cuadro de mando.</strong> Los KPI de campaña muestran <strong>«sin datos»</strong> porque no hay actividad de campaña. La columna «Pruebas técnicas (excluidas)» suma los eventos de nuestras pruebas, para enseñar que la medición funciona sin mezclarlos con la captación. Las estadísticas de TikTok van en un bloque aparte. Indicadores técnicos MEDIDOS:</p>
 <table>
 <thead>
 <tr>

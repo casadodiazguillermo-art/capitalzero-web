@@ -5,7 +5,7 @@ Salida: entregables/evidencias/seo/auditoria_seo.json y una tabla Markdown por l
 import json, os, re, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PART = os.path.join(ROOT, "entregables/evidencias/partida/html")
-PAGES = [  # ruta, archivo antes (None = 404 publicado), keyword objetivo (keyword map, pendiente de volúmenes)
+PAGES = [  # ruta, archivo antes (None = 404 publicado), keyword objetivo (keyword map)
     ("/", "index.html.txt", "cómo empezar a invertir"),
     ("/simulador/", None, "simulador de bolsa"),
     ("/blog/", None, "aprender a invertir"),

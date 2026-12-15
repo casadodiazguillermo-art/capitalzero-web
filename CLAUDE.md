@@ -7,12 +7,14 @@ Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de
 **Estado a 15/12/2026 (vigente; manda sobre todo lo que sigue)**
 
 - **Enunciado vigente**: «Digital Launch Challenge: lo que tenéis que entregar». Pide ocho piezas, 6 publicaciones, 2 vídeos cortos terminados y un portfolio de unas 15 páginas sin anexos. Se entrega el **17/12/2026**. Sustituye al PDF de las misiones 0–9 y los hitos A–E que se cita más abajo.
-- Rama **`entrega-final`** (sale de `cierre-mediciones`). Puede pasar a `main` por fast-forward. **`main` publica en Netlify: no se toca sin confirmación explícita del usuario.**
+- Versión final publicada en `main` el 15/12/2026, con permiso del usuario (fast-forward desde `entrega-final`). **`main` publica en Netlify: no se toca sin confirmación explícita del usuario.**
 - Hecho: portfolio y anexos reorganizados por las ocho piezas; «Contacto» en el menú; galería con 16 vídeos en `entregables/videos/` (`tools/generar_galeria_videos.py`); prueba de GA4 del 15/12 (`evidencias/ga4/qa_utm_20261215_REGISTRO.md`); margen lateral corregido en `assets/cz-paginas.css` (`.page-head` y `.section` lo anulaban en móvil).
 - Anexos renombrados: `01_dossier_marca_cliente.md` (antes `01_dossier_hito_A.md`) y `10_caso_practico.md` (antes `10_mision9_plantilla.md`).
+- Estadísticas de TikTok del 7 al 13/12/2026 incluidas (portfolio p. 10, anexo 05 §6, Excel): dato orgánico de toda la cuenta, no de campaña.
+- Si cambia `assets/cz-paginas.css`, hay que subir el `?v=` de los enlaces: Netlify guarda `/assets/` una semana en caché.
 - `generate_lead` ya es evento clave. GTM: asunto resuelto, ninguna página lo carga.
 - `tools/generar_dashboard.py` guarda también los resultados de las fórmulas. Si se añaden filas «Campaña», hay que recalcular y guardar en Excel.
-- Sin hacer: informe procesado de GA4 (desde el 17/12 a las 15:31), Keyword Planner, Trends, encuesta y estadísticas de TikTok. Están declarados como límites. La prueba E2E (63/63) es del 02/12 y no se ha repetido tras los cambios del 15/12.
+- Sin hacer: informe procesado de GA4 (desde el 17/12 a las 15:31), Keyword Planner, Trends, encuesta. Están declarados como límites. La prueba E2E (63/63) es del 02/12 y no se ha repetido tras los cambios del 15/12.
 
 **Publicación del 04/12/2026 (histórico)**
 

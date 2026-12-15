@@ -32,12 +32,13 @@ Las metas y los umbrales son **HIPÓTESIS** del equipo para las 4 semanas del la
 
 **Regla del denominador**: si un denominador es 0 o no hay filas de campaña, el KPI muestra **«sin datos»**, nunca 0 % ni un CPA.
 
-## 3. Tres tipos de dato, siempre separados
+## 3. Tipos de dato, siempre separados
 
 | Tipo | Qué es | Ejemplos actuales | ¿Entra en las conclusiones de captación? |
 |---|---|---|---|
 | **Campaña (MEDIDO)** | Actividad real de captación con UTM de campaña | **Ninguno todavía**: no se ha lanzado la campaña | Sí |
 | **Prueba técnica (MEDIDO)** | Pruebas con UTM `prueba_tecnica`, `qa` o `qa_*` y tests automáticos | E2E local del 02/12/2026 (1 `generate_lead`, 6 `simulator_use`, 1 `cta_trial_click`; hits interceptados, no llegan a GA4); prueba de red sobre la URL publicada antes del despliegue (`qa_ga4_20261202`): 3 `page_view` por carga; después del despliegue (`qa_ga4_20261204`, 7 rutas × 3 estados): 0 hits sin elegir o al rechazar, 1 `page_view` al aceptar y 1 por recarga; prueba de principio a fin del 15/12/2026 (`qa_utm_20261215`): 1 `generate_lead` en GA4 | **No** |
+| **Orgánico previo (MEDIDO)** | Actividad real en redes, sin publicidad y antes del lanzamiento | TikTok, 7–13/12/2026: 1.900 visualizaciones, 79 interacciones (≈ 4,2 %) y 52 visitas al perfil (`evidencias/entrega_20261215/tiktok_estadisticas_7_13_dic.png`) | No: es una primera referencia para redes |
 | **Estimado** | Escenarios con supuestos explícitos | Escenario SEM base: 280 €, 350 clics, 14 solicitudes y CPL de 20 € | No: es una previsión |
 
 **Dato que no usamos**: el 25/11/2026, GA4 mostró 1 usuario y 2 `page_view` en tiempo real, pero 0 en el informe de 7 días. No pudimos explicar la diferencia, así que no sacamos conclusiones de él.
@@ -56,7 +57,7 @@ Las metas y los umbrales son **HIPÓTESIS** del equipo para las 4 semanas del la
 
 **Interpretación**: cuando haya campaña, cada solicitud llegará con su canal. **Límites**: tiempo real muestra la fuente y el medio, pero no el nombre de la campaña. Los informes procesados tardan hasta 48 horas, así que no estaban disponibles al cerrar este documento. Registro y capturas: `evidencias/ga4/qa_utm_20261215_REGISTRO.md`.
 
-**Cuadro de mando.** Los KPI de campaña muestran **«sin datos»** porque no hay actividad de campaña. La columna «Pruebas técnicas (excluidas)» suma los eventos de nuestras pruebas, para enseñar que la medición funciona sin mezclarlos con la captación. Indicadores técnicos MEDIDOS:
+**Cuadro de mando.** Los KPI de campaña muestran **«sin datos»** porque no hay actividad de campaña. La columna «Pruebas técnicas (excluidas)» suma los eventos de nuestras pruebas, para enseñar que la medición funciona sin mezclarlos con la captación. Las estadísticas de TikTok van en un bloque aparte. Indicadores técnicos MEDIDOS:
 
 | Indicador | Valor | Nota |
 |---|---|---|

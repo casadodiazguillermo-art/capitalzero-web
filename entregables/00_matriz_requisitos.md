@@ -53,6 +53,7 @@
 | Mínimo 6 publicaciones con CTA | Hecho: 6 | `social/`; `05_contenidos_y_social.md` §5 |
 | Mínimo 2 vídeos cortos terminados con CTA | Hecho: 16 | [Galería de vídeos](../videos/); `05_contenidos_y_social.md` §6 |
 | Formatos y mensajes adaptados a cada red | Hecho | `05_contenidos_y_social.md` §2 y §5 |
+| Resultados de los vídeos (no se pedían) | Hecho: una semana en TikTok, con 1.900 visualizaciones (MEDIDO) | `05_contenidos_y_social.md` §6 |
 
 ## 5 · Una campaña de publicidad
 
@@ -108,7 +109,7 @@ La campaña está planificada y no se ha ejecutado, como pide el enunciado.
 
 ## Límites conocidos
 
-- **Sin resultados de campaña**: no se ha lanzado. Los KPI de captación muestran «sin datos».
+- **Sin resultados de campaña**: no se ha lanzado. Los KPI de captación muestran «sin datos». De TikTok tenemos una semana de datos orgánicos.
 - **Sin volúmenes de búsqueda**: no hemos usado Keyword Planner ni Google Trends. La prioridad de las palabras clave es HIPÓTESIS.
 - **Encuesta sin distribuir**: el cuestionario está preparado, pero no hay respuestas. Las personas son HIPÓTESIS.
 - **Rendimiento de la Home**: 80 sobre 100; nuestra meta es 90.

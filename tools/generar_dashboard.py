@@ -42,7 +42,7 @@ rows = [
  ("Ejemplo de formato de una fila (NO es un dato real, no lo copies en «Datos»):", True),
  ("Semana 1 · 11/01/2027 · Social · Campaña · utm_campaign=lanzamiento_2027_01 · Sesiones 40 · Sesiones en /prueba/ 6 · cta_trial_click 8 · simulator_use 9 · generate_lead 2 · Inversión 0 · Impresiones (vacío) · Clics (vacío) · Alcance 1.800 · Interacciones 75 · Seguidores 60 · Fuente: GA4 + Instagram, consultado el 18/01/2027", False),
  ("", False),
- ("Estado de los datos a 15/12/2026: no hay actividad de campaña. Todas las filas de «Datos» son pruebas técnicas o estimaciones, así que el Dashboard muestra «sin datos» en los KPI de campaña.", True),
+ ("Estado de los datos a 15/12/2026: no hay actividad de campaña. Todas las filas de «Datos» son pruebas técnicas o estimaciones, así que el Dashboard muestra «sin datos» en los KPI de campaña. Las estadísticas orgánicas de TikTok van en un bloque aparte.", True),
 ]
 for i, (t, b) in enumerate(rows, 1):
     c = ws.cell(row=i, column=1, value=t); c.font = f(bold=b, size=14 if i == 1 else 10); c.alignment = Alignment(wrap_text=True)
@@ -149,6 +149,24 @@ tech = [
 for j, t in enumerate(tech, r0 + 2):
     for c, v in enumerate(t, 1):
         x = db.cell(row=j, column=c, value=v); x.font = f(); x.border = B; x.alignment = wrap
+rt = r0 + 2 + len(tech) + 1
+db.cell(row=rt, column=1, value="TikTok, 7–13/12/2026 (MEDIDO, orgánico y sin publicidad: anterior a la campaña, no entra en los KPI)").font = f(bold=True, size=11)
+header(db, rt + 1, ["Métrica", "Valor", "Fecha", "Método", "Lectura", "Fuente"])
+EV = "evidencias/entrega_20261215/tiktok_estadisticas_7_13_dic.png"
+tik = [
+ ("Visualizaciones de vídeos", 1900, "Dato de toda la cuenta; TikTok muestra «1.9K»"),
+ ("Visualizaciones del perfil", 52, "Unas 3 por cada 100 visualizaciones"),
+ ("Me gusta", 67, ""), ("Comentarios", 9, ""), ("Veces compartido", 3, ""),
+ ("Interacciones por visualización", f"=SUM(B{rt+4}:B{rt+6})/B{rt+2}", "Sobre visualizaciones, no sobre alcance"),
+ ("Visualizaciones desde «Para ti»", 0.955, "TikTok sirve para descubrir la marca"),
+ ("Visualizaciones desde el perfil", 0.044, ""),
+ ("Única consulta de búsqueda", "gano miles de euros con libertad financiera", "Apoya regrabar los ganchos sobre ganar dinero"),
+]
+for j, (m, v, lec) in enumerate(tik, rt + 2):
+    for c, x0 in enumerate((m, v, "7–13/12/2026", "Estadísticas de TikTok", lec, EV), 1):
+        x = db.cell(row=j, column=c, value=x0); x.font = f(); x.border = B; x.alignment = wrap
+    if m.startswith(("Interacciones", "Visualizaciones desde")): db.cell(row=j, column=2).number_format = "0.0%"
+    elif isinstance(v, int): db.cell(row=j, column=2).number_format = "#,##0"
 for c, w in zip("ABCDEFGHIJKL", [30, 30, 26, 22, 10, 20, 12, 12, 8, 13, 11, 16]): db.column_dimensions[c].width = w
 db.freeze_panes = "A5"
 
@@ -204,6 +222,7 @@ val = {"Dashboard": {}, "Escenario SEM": {"B5": 280}}
 for i in range(5, last + 1): val["Dashboard"][f"J{i}"] = val["Dashboard"][f"K{i}"] = "sin datos"  # sin filas «Campaña»
 assert not any(d[3] == "Campaña" for d in data), "Con datos de campaña, recalcula y guarda el archivo en Excel"
 tec = lambda i: sum(d[i] or 0 for d in data if d[3] == "Prueba técnica")
+val["Dashboard"][f"B{rt+7}"] = (67 + 9 + 3) / 1900
 val["Dashboard"].update(L5=tec(9), L12=tec(8), L13=tec(7))
 for i, (cpc, cvr) in enumerate([(1.2, 0.02), (0.8, 0.04), (0.5, 0.06)], 9):
     clics = 280 / cpc; sol = clics * cvr; cpl = 280 / sol

@@ -27,7 +27,7 @@ def head(path, title, desc, robots="index, follow", extra="", og_type="website")
 <link rel="icon" href="{ICON}">
 <link rel="preload" href="/assets/fonts/archivo-300-900-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fuentes.css">
-<link rel="stylesheet" href="/assets/cz-paginas.css">
+<link rel="stylesheet" href="/assets/cz-paginas.css?v=20261215">
 {extra}</head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>

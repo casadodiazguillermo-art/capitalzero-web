@@ -91,7 +91,27 @@ Todos son verticales (9:16), duran entre 12 y 30 segundos y están terminados. S
 | T7 | No es mala suerte | 23 s | Entras y baja. «No es mala suerte, es un error de lectura» | Prueba 30 días gratis |
 | T8 | ¿Quieres independizarte? | 21 s | Independizarse o tener un dinero extra | Prueba 30 días gratis |
 
-No incluimos visualizaciones ni «me gusta» porque no hemos recogido las estadísticas de TikTok.
+#### Primeros resultados en TikTok, del 7 al 13 de diciembre de 2026 (MEDIDO)
+
+Son datos orgánicos de toda la cuenta, sin publicidad y anteriores a la campaña. Fuente: estadísticas de TikTok (`evidencias/entrega_20261215/tiktok_estadisticas_7_13_dic.png`).
+
+| Métrica | Valor |
+|---|---|
+| Visualizaciones de vídeos | 1.900 (TikTok muestra «1.9K») |
+| Visualizaciones del perfil | 52 |
+| Me gusta · comentarios · veces compartido | 67 · 9 · 3 |
+| Interacciones por visualización | ≈ 4,2 % (79 / 1.900) |
+| Origen de las visualizaciones | «Para ti», 95,5 % · perfil personal, 4,4 % |
+| Única consulta de búsqueda | «gano miles de euros con libertad financiera» |
+
+| Qué vemos | Cómo lo interpretamos | Qué decidimos |
+|---|---|---|
+| El 95,5 % llega desde «Para ti» | Los recomienda el algoritmo: casi nadie los encuentra entrando en nuestro perfil | Se mantiene como red de descubrimiento |
+| Más de la mitad de las visualizaciones son del 11 de diciembre; el 12 y el 13 bajan mucho | El impulso de un vídeo dura poco | Repartir las publicaciones en cuatro semanas, como en el calendario |
+| La única búsqueda habla de ganar miles de euros | Es una muestra mínima, pero apunta a un público que busca dinero rápido, que no es el nuestro | Regrabar los ganchos que hablan de ganar dinero (§7) |
+| 52 visitas al perfil, unas 3 por cada 100 visualizaciones | Pocas personas dan el paso siguiente | Decir en el vídeo qué encontrarán en el perfil: la lección gratis |
+
+**Límites**: es una sola semana, el dato es de la cuenta y no de cada vídeo, y el panel no indica cuántas personas llegaron a la web. La interacción se calcula sobre visualizaciones, no sobre alcance, así que no se compara directamente con la meta S3.
 
 ### Animaciones de marca
 
@@ -116,6 +136,6 @@ En **negrita**, los cinco que mejor representan la marca. Las animaciones se hic
 - «Datos simulados» cuando hay cifras del simulador; fuente y fecha cuando el dato es externo.
 - Nunca qué comprar o vender, ni promesas de rentabilidad.
 
-Al revisar los ocho vídeos de TikTok con estas reglas, **cuatro no las cumplen del todo**: T3, T4, T6 y T8 captan la atención con la idea de ganar dinero.
+Al revisar los ocho vídeos de TikTok con estas reglas, **cuatro no las cumplen del todo**: T3, T4, T6 y T8 captan la atención con la idea de ganar dinero. Las estadísticas refuerzan esta lectura: la única búsqueda que nos trajo visitas fue «gano miles de euros con libertad financiera».
 
 **Decisión**: no los usaríamos en publicidad. Si se regraban, el gancho llevará el riesgo al lado. Por ejemplo, T3 pasaría de «mi amigo ha ganado un 30 %» a «mi amigo ha ganado un 30 %, pero no te ha contado cuánto podía perder». Los incluimos porque forman parte del trabajo y explican esta decisión.
