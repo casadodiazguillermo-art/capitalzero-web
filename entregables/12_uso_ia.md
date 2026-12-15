@@ -1,16 +1,19 @@
 # Declaración de uso de inteligencia artificial
 
-El PDF admite IA generativa «con uso declarado» (misión 4) y como herramienta posible en la misión 0. Esta es nuestra declaración.
+El enunciado permite la IA generativa y pide identificarla y revisar lo que genera. Esta es nuestra declaración.
 
-| Herramienta | Para qué se usó | Qué revisó el equipo |
+| Herramienta | Para qué se usó | Cómo se revisó |
 |---|---|---|
-| Claude (Anthropic), como asistente de programación en Claude Code | Código de la web (parches reproducibles, landing, medición GA4 con consentimiento, simulador, asistente de reglas); pruebas automáticas (E2E con Playwright, prueba de red de GA4, Lighthouse); auditoría SEO reproducible; generación de las plantillas de las piezas sociales; borradores de los documentos de `entregables/` | Decisiones de marca, público, reparto de áreas y nombres del equipo; validación de que cada cifra tiene fuente; aprobación antes de publicar en `main` |
-| Claude en claude.ai (prototipo inicial) | Primer prototipo de la web como artifact | Se sustituyó por la web en Netlify |
+| Claude (Anthropic), como asistente de programación en Claude Code | Código de la web (landing, medición con consentimiento, simulador y asistente de reglas); pruebas automáticas; auditoría SEO reproducible; plantillas de las seis publicaciones; borradores del portfolio y de estos anexos | Pruebas automáticas (63 de la web y 19 del asistente), comprobación de cada cifra en su fuente y aprobación antes de publicar |
+| Claude en claude.ai | Primer prototipo de la web | Se sustituyó por la web publicada en Netlify |
+| IA generativa y voz sintética (edge-tts) | Las ocho animaciones: V1, V2, V3, la versión en vídeo de P4 y P6, y los recorridos R1, R2 y R3 | Las cifras de «Tres carteras, tres caídas» coinciden con las del simulador; los textos siguen la regla «formación, no asesoramiento» |
 
-**Reglas que aplicamos con la IA**
+**Sin IA en la imagen principal**: en los ocho vídeos de TikTok habla una persona a cámara.
 
-1. **Ninguna cifra sin fuente.** Si un dato no se pudo verificar (volúmenes, Trends, encuesta, resultados de campaña), se escribe «pendiente» y se explica qué falta. Ejemplo real: la IA detectó que el «19 %» de Quiénes somos no aparecía en el informe del Banco de España y se sustituyó.
+## Reglas que aplicamos
+
+1. **Ninguna cifra sin fuente.** Si no hay dato (volúmenes de búsqueda, encuesta, resultados de campaña), lo decimos. Ejemplo real: la revisión detectó que un «19 %» de Quiénes somos no aparecía en el informe del Banco de España, y se sustituyó.
 2. **Etiquetas en cada dato**: VERIFICADO, MEDIDO, ESTIMADO o HIPÓTESIS.
-3. **La IA no sustituye las herramientas con login** (Trends, Keyword Planner, Search Console, GA4): esas tareas quedan para el equipo.
-4. **El asistente de la web no usa IA**: es un asistente de reglas, porque en Netlify no hay modelo disponible y así se garantiza que nunca da recomendaciones de inversión.
-5. **Los textos se revisan** antes de publicarse; los de las piezas sociales y los anuncios cumplen la regla «formación, no asesoramiento».
+3. **La IA no sustituye a las herramientas**: las medidas salen de Lighthouse, GA4 y las pruebas de la web, no de un texto generado.
+4. **El asistente de la web no usa IA**: sigue reglas. Así garantizamos que nunca recomienda inversiones.
+5. **Los textos se revisan** antes de publicarse, para que no prometan rentabilidad ni digan qué comprar.

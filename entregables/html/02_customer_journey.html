@@ -1,5 +1,5 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Customer journey único · CapitalZero</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+<title>Objetivo y customer journey único · Pieza 1</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
 :root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
 @media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
@@ -7,12 +7,13 @@ main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
 nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
 h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
-code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:#0c2338;color:#f4e3d1}p,li,code{overflow-wrap:anywhere}td{overflow-wrap:break-word}td code{overflow-wrap:break-word}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre code{overflow-wrap:normal}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
 blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
 </style></head>
-<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Customer journey único · CapitalZero</h1>
-<p>Las cuatro etapas del PDF (misión 1): descubrimiento, consideración, conversión y relación. Cada canal, pieza y campaña del proyecto cae en una sola etapa y tiene un CTA y un KPI. Los KPI se definen en <a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a>. Responsable: Ruben Retuerta Gamarra.</p>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Objetivo y customer journey único · Pieza 1</h1>
+<p><strong>Objetivo de marketing: 24 solicitudes de prueba en cuatro semanas, del 11/01 al 07/02/2027</strong> (HIPÓTESIS: 10 desde redes y 14 desde publicidad).</p>
+<p>El recorrido tiene cuatro etapas: descubrimiento, consideración, conversión y relación. Cada canal, pieza y campaña del proyecto cae en una sola etapa y tiene un CTA y un KPI. Los KPI se definen en <a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a>. Responsable: Ruben Retuerta Gamarra.</p>
 <table>
 <thead>
 <tr>
@@ -29,8 +30,8 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 <tr>
 <td><strong>Descubrimiento</strong></td>
 <td>«¿Cómo empiezo a invertir? ¿De quién me fío?»</td>
-<td>Instagram y TikTok (orgánico); Google orgánico; SEM grupo «Empezar a invertir»</td>
-<td>Reels «3 errores al empezar», carrusel «Cómo detectar a un finfluencer» (CNMV), artículo de Buffett, Home</td>
+<td>Instagram y TikTok (orgánico); Google orgánico; SEM grupo «Aprender a invertir»</td>
+<td>Vídeos de TikTok «Invertir no es apostar», «Cansado de los gurús» y «Tus amigos hablan de inversiones»; animación V1 «La caída del mercado»; carrusel P2 «5 señales de un finfluencer» (CNMV), artículo de Buffett, Home</td>
 <td>«Haz la lección gratis» → <code>/leccion/</code></td>
 <td>Alcance y visualizaciones (RRSS); sesiones orgánicas; <code>cta_lesson_click</code></td>
 <td>Lucía</td>
@@ -39,7 +40,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 <td><strong>Consideración</strong></td>
 <td>«¿Esto me sirve a mí? ¿Cómo funciona?»</td>
 <td>Blog; simulador; SEM grupo «Simulador de bolsa»; carrusel de las tres carteras</td>
-<td>Artículos de diversificación y del balance; <code>/simulador/</code>; <code>/planes/</code>; asistente de reglas</td>
+<td>Artículos de diversificación y del balance; vídeos V2 «El balance en 30 segundos» y V3 «¿Dónde caerá tu inversión?»; <code>/simulador/</code>; <code>/planes/</code>; asistente de reglas</td>
 <td>«Prueba el simulador» → <code>/simulador/</code>; «Solicita la prueba Pro» → <code>/prueba/?plan=pro</code></td>
 <td><code>simulator_use</code>; <code>cta_simulator_click</code>; <code>cta_trial_click</code>; <code>assistant_question</code></td>
 <td>Daniel</td>

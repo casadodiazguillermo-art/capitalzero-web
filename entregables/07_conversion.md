@@ -1,4 +1,4 @@
-# Conversión · Hito D (misión 7)
+# Conversión · Piezas 2 y 6
 
 Responsables: Manuel Flores Clemente (medición) y Guillermo Casado Diaz (landing).
 
@@ -35,13 +35,15 @@ flowchart TD
   F -->|consume el testigo y envía generate_lead una vez| G[(GA4: evento clave)]
   F --> H[Email de bienvenida, día 0]
   H --> I[Día 3: primera cartera en el simulador]
-  I --> J[Día 7: mentoría o artículo según el plan]
+  I --> J[Día 7: tutoría o artículo según el plan]
   J --> K[Día 25: aviso de fin de prueba y precio]
   K -->|sigue| L[Cliente de pago · versión real]
   K -->|cancela| M[Newsletter del blog con su consentimiento]
 ```
 
-Implementación comprobada (E2E del 02/12/2026, MEDIDO, prueba técnica):
+El 15/12/2026 repetimos el recorrido en la web publicada, con un enlace UTM y datos ficticios: GA4 registró 1 `generate_lead` en tiempo real (`08_medicion_dashboard.md` §4). El proceso visto desde la persona, en cinco pasos, está en `03_web_ux.md` §5.
+
+Casos comprobados con la prueba automática del 02/12/2026 (MEDIDO, prueba técnica):
 
 | Caso | Resultado esperado | Resultado |
 |---|---|---|
@@ -54,7 +56,7 @@ Implementación comprobada (E2E del 02/12/2026, MEDIDO, prueba técnica):
 
 ## 4. Mensajes de seguimiento (nurturing)
 
-La pieza de seguimiento principal ya está publicada en la rama, dentro de `/prueba/gracias/` (en la demo se muestra pero no se envía):
+La pieza de seguimiento principal está publicada en `/prueba/gracias/` (en la demo se muestra pero no se envía):
 
 > **Asunto**: Tu prueba de 30 días empieza aquí (y tu primera tarea dura 10 minutos)
 > Hola: Gracias por solicitar la prueba del plan {plan}. Tienes 30 días para aprender y practicar sin arriesgar ni un euro. **Tu primera tarea (10 minutos)**: haz la lección «La peor caída». Después, elige una cartera de ejemplo en el simulador y compárala con el S&P 500. Antes del día 30 te escribiremos para recordarte que la prueba termina y cuánto se cobraría si sigues. Si no quieres seguir, cancelas en un clic. Recuerda: CapitalZero es formación. Nunca te diremos qué comprar o vender.

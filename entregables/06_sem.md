@@ -1,10 +1,11 @@
-# Paid Media / SEM · Hito D (misión 6)
+# Campaña de publicidad en Google Ads · Pieza 5
 
-Responsable: Manuel Flores Clemente (Medios pagados y analítica). Campaña **diseñada, no ejecutada**: no se ha invertido dinero real (el PDF lo permite). Todos los costes y resultados de este documento son **ESTIMADOS** con supuestos explícitos.
+Responsable: Manuel Flores Clemente (Medios pagados y analítica). Campaña **planificada, no ejecutada**, como pide el enunciado: no se ha invertido dinero. Todos los costes y resultados de este documento son **ESTIMADOS** con supuestos explícitos.
 
 ## 1. Objetivo y KPI principal
 
-- **Objetivo de negocio**: conseguir solicitudes de prueba de 30 días en el lanzamiento (11/01–07/02/2027).
+- **Público**: personas de 18 a 34 años en España que ya buscan cómo empezar a invertir.
+- **Objetivo**: conseguir solicitudes de prueba de 30 días en el lanzamiento (11/01–07/02/2027).
 - **KPI principal**: coste por solicitud (CPL) = inversión / `generate_lead` atribuidos a `utm_medium=cpc`. Umbral máximo: **40 €**.
 - **KPI de apoyo**: CTR por grupo, tasa de conversión de la landing (`generate_lead` / sesiones de pago) y porcentaje de impresiones perdidas por presupuesto.
 
@@ -16,7 +17,7 @@ Responsable: Manuel Flores Clemente (Medios pagados y analítica). Campaña **di
 | Meta Ads (Instagram) | No en el lanzamiento | Sirve para alcance; el orgánico ya cubre el Descubrimiento. El remarketing exigiría píxel y consentimiento adicionales |
 | Display y YouTube | No | Presupuesto pequeño; mejor concentrarlo en intención |
 
-**Política de anuncios**: CapitalZero es formación y no ofrece productos financieros. Antes de lanzar hay que revisar la política de servicios financieros de Google Ads para España y si exige verificación al anunciante (pendiente del equipo). Los anuncios no prometen rentabilidades.
+**Política de anuncios**: CapitalZero es formación y no ofrece productos financieros. Antes de lanzar hay que revisar la política de servicios financieros de Google Ads para España y si exige verificar al anunciante. Los anuncios no prometen rentabilidades.
 
 ## 3. Estructura y segmentación
 
@@ -40,7 +41,7 @@ Responsable: Manuel Flores Clemente (Medios pagados y analítica). Campaña **di
 
 ## 4. Palabras clave y concordancias
 
-Concordancias: `[exacta]` y `"frase"`. Sin concordancia amplia hasta tener conversiones. **Volúmenes y CPC reales: pendientes de Keyword Planner.**
+Concordancias: `[exacta]` y `"frase"`. Sin concordancia amplia hasta tener conversiones. Los volúmenes y el CPC real se comprobarían en Keyword Planner antes de lanzar.
 
 | Grupo | Keywords |
 |---|---|
@@ -88,7 +89,7 @@ Título fijado en la posición 1: la keyword del grupo («Aprende a invertir des
 ## 7. Presupuesto y escenarios (ESTIMADO)
 
 - **Presupuesto**: 10 €/día × 28 días = **280 €**. Por grupo: AG1 112 €, AG2 84 €, AG3 70 € y AG4 14 €.
-- **Supuestos**: el CPC no procede de Keyword Planner (pendiente); se usa un rango de 0,50 a 1,20 € como hipótesis de trabajo para términos educativos y comerciales de inversión. La tasa de conversión de la landing (2–6 %) también es un supuesto. **Se sustituirán por los datos de Keyword Planner y, después, por los MEDIDOS.**
+- **Supuestos**: el CPC no procede de Keyword Planner; se usa un rango de 0,50 a 1,20 € como hipótesis de trabajo para términos educativos y comerciales de inversión. La tasa de conversión de la landing (2–6 %) también es un supuesto. Antes de lanzar se sustituirían por los datos de Keyword Planner y, con la campaña en marcha, por los MEDIDOS.
 
 | Escenario | CPC | Clics = 280 € / CPC | Conversión de la landing | Solicitudes | CPL |
 |---|---|---|---|---|---|

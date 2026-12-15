@@ -26,7 +26,7 @@ a { color: inherit; text-underline-offset: .18em; }
 .btn-sm { padding: .7em 1.1em; font-size: .9rem; }
 .btn[disabled] { opacity: .6; cursor: progress; }
 main { display: block; }
-.page-head { padding: clamp(36px, 6vw, 72px) 0 clamp(20px, 3vw, 32px); }
+.page-head { padding-top: clamp(36px, 6vw, 72px); padding-bottom: clamp(20px, 3vw, 32px); }
 .crumbs { font-size: .85rem; color: var(--ink-mute); margin-bottom: .8rem; }
 .crumbs a { color: var(--ink-soft); }
 .eyebrow { display: inline-block; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--teal); margin-bottom: .6rem; }
@@ -37,7 +37,7 @@ p { margin: 0 0 1rem; max-width: 70ch; }
 .lede { font-size: 1.2rem; color: var(--ink-soft); max-width: 60ch; }
 ul.list, ol.list { margin: 0 0 1rem 1.3rem; max-width: 70ch; }
 ul.list li, ol.list li { margin: .3rem 0; }
-.section { padding: clamp(20px, 3vw, 36px) 0 clamp(36px, 5vw, 64px); }
+.section { padding-top: clamp(20px, 3vw, 36px); padding-bottom: clamp(36px, 5vw, 64px); }
 .grid { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .card { background: var(--paper-hi); border: 1px solid var(--rule-soft); border-radius: 18px; padding: 1.4rem; display: flex; flex-direction: column; gap: .5rem; }
 .card h2, .card h3 { margin-top: 0; }

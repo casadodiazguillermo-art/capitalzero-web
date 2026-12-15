@@ -1,6 +1,6 @@
 # Diario de herramientas y evidencias
 
-Regla de oro del PDF (p. 9): **herramienta → dato/evidencia → interpretación → decisión**. Columnas del formato recomendado: herramienta, para qué, evidencia obtenida, decisión tomada y captura o enlace. Se añade la columna «interpretación» y la etiqueta del dato.
+Cada fila sigue el mismo orden: **herramienta → dato → interpretación → decisión**. Usar una herramienta no puntúa por sí solo, así que solo incluimos las que cambiaron algo. Cada dato lleva su etiqueta y la última columna enlaza la captura, el informe o la auditoría.
 
 | # | Fecha | Herramienta | Para qué | Evidencia obtenida (etiqueta) | Interpretación | Decisión tomada | Captura / enlace |
 |---|---|---|---|---|---|---|---|
@@ -18,9 +18,21 @@ Regla de oro del PDF (p. 9): **herramienta → dato/evidencia → interpretació
 | 12 | 02/12/2026 | Playwright (E2E, 63 pruebas) | Validar UX, accesibilidad y conversión | 63/63 OK; `generate_lead` solo con envío válido y sin duplicados (MEDIDO, prueba técnica) | La conversión es fiable y no envía datos personales | Conversión principal = `generate_lead` en `/prueba/gracias/` | `evidencias/e2e_local/resultados_e2e.json` |
 | 13 | 02/12/2026 | Pruebas del asistente (`tests/asistente.test.js`) | Evitar asesoramiento en el chat | 19/19 casos: rechaza qué comprar, recomendaciones personalizadas y promesas (MEDIDO) | En Netlify no hay modelo de IA; uno de reglas es más seguro y predecible | Asistente de reglas con filtro de rechazo previo | `tests/asistente.test.js` |
 | 14 | 02/12/2026 | Hoja de cálculo (dashboard) | Cuadro de mando con reglas | 34 fórmulas sin errores; «sin datos» con denominador 0 (comprobado) | Sin campaña no hay conclusiones de captación | Separar campaña, prueba técnica y estimado | `dashboard_capitalzero.xlsx` |
-| 15 | Pendiente | Google Trends | Validar el interés y la estacionalidad | — | — | Validar el keyword map y el calendario | Captura pendiente (equipo) |
-| 16 | Pendiente | Google Ads Keyword Planner | Volumen y CPC | — | — | Sustituir el CPC ESTIMADO del SEM | Captura pendiente (equipo) |
-| 17 | Pendiente | Ubersuggest o Ahrefs | Dificultad y keywords de los competidores | — | — | Completar §3 del SEO | Captura pendiente (equipo) |
-| 18 | Pendiente | GA4 (Tiempo real, DebugView e informes) | Verificar la medición en producción | — | — | Marcar `generate_lead` como evento clave | Captura pendiente (equipo) |
-| 19 | Pendiente | Google Forms (encuesta) | Validar canales, frenos y precio | — | — | Ver dossier §6 | Sin distribuir |
-| 20 | 02/12/2026 | IA generativa (Claude Code, Anthropic) | Asistir en código, pruebas, auditorías y redacción | Ver `12_uso_ia.md` | Acelera, pero exige verificar cada dato | Toda cifra lleva fuente; la IA no sustituye las herramientas con login | `12_uso_ia.md` |
+| 15 | 04/12/2026 | Playwright (prueba de red sobre la web publicada) | Comprobar que la corrección de GA4 funciona en producción | 7 rutas × 3 estados: 0 envíos sin elegir o al rechazar; 1 `page_view` al aceptar (MEDIDO, prueba técnica) | El duplicado está corregido y se respeta el consentimiento | Se da por cerrada la instalación, sin GTM | `evidencias/ga4/ga4_red_publicado_20261204.txt` |
+| 16 | 04/12/2026 | Lighthouse 12 (web publicada) | Medir el resultado de los cambios | Home: 58 → 80 y LCP 3,0 → 2,26 s. Artículo de diversificación: 99 y 1,98 s (MEDIDO, prueba técnica) | La Home cumple el LCP, pero no la meta de 90: resta el código de las animaciones (TBT de 447 ms) | Próxima mejora: cargar las animaciones más tarde | `evidencias/lighthouse/publicado_20261204/RESUMEN.md`; capturas en `evidencias/entrega_20261215/` |
+| 17 | 14/12/2026 | IA generativa y edge-tts (voz sintética) | Crear animaciones que expliquen conceptos | 8 vídeos verticales de 12 a 30 s, con CTA | Un movimiento explica mejor que un texto la caída, el balance o la diversificación | V1 y V2 pasan al calendario; P4 y P6 tienen también versión en vídeo | [Galería de vídeos](../videos/) |
+| 18 | 15/12/2026 | Revisión de los subtítulos de los 8 vídeos de TikTok | Comprobar que respetan la marca | 4 de los 8 ganchos apelan a ganar dinero | Chocan con «no prometemos rentabilidad» | No se usan en publicidad; se destacan T1, T2 y T5; si se regraba el resto, el riesgo irá en el gancho | `05_contenidos_y_social.md` §7 |
+| 19 | 15/12/2026 | GA4 (eventos clave y tiempo real) | Probar la medición de principio a fin con un enlace UTM | 1 `generate_lead` a las 15:31, contado como evento clave, con fuente `prueba_externa / test` (MEDIDO, prueba técnica) | Cada solicitud llega con su canal | Todas las piezas y los anuncios llevan UTM | `evidencias/ga4/qa_utm_20261215_REGISTRO.md` y 4 capturas |
+| 20 | 02/12–15/12/2026 | IA generativa (Claude Code, Anthropic) | Ayudar con el código, las pruebas, las auditorías y la redacción | Ver `12_uso_ia.md` | Acelera el trabajo, pero obliga a verificar cada dato | Toda cifra lleva su fuente; la IA no sustituye a las herramientas | `12_uso_ia.md` |
+
+## Herramientas que no hemos usado
+
+No las contamos como evidencia ni damos cifras suyas. Serían el siguiente paso antes de invertir dinero.
+
+| Herramienta | Para qué serviría | Qué usamos mientras tanto |
+|---|---|---|
+| Google Keyword Planner | Volumen de búsqueda y CPC | Intención de búsqueda (HIPÓTESIS) y CPC ESTIMADO con tres escenarios |
+| Google Trends | Estacionalidad del calendario | Calendario por etapas del journey |
+| Ubersuggest o Ahrefs | Posiciones y dificultad de la competencia | Análisis del title, la meta y los encabezados de sus páginas |
+| Google Forms | Distribuir la encuesta a 50 personas | Fuentes secundarias: Banco de España, CNMV y Santander |
+| Estadísticas de TikTok | Alcance e interacción de los 8 vídeos | Revisión del mensaje, sin datos de resultado |

@@ -1,30 +1,30 @@
-# SEO · Hito B, misión 3 (y fichas SEO de la misión 4)
+# SEO y fichas de los artículos · Pieza 3
 
-Responsable: Guillermo Casado Diaz (Web y SEO). Fecha: 02/12/2026.
+Responsable: Guillermo Casado Diaz (Web y SEO). Auditoría del 02/12/2026; texto revisado el 15/12/2026.
 
-**Límite honesto**: no hay volúmenes de búsqueda ni dificultad. Keyword Planner, Google Trends y Ubersuggest o Ahrefs necesitan una cuenta con sesión iniciada, y no se han podido usar. La intención de búsqueda y la prioridad son HIPÓTESIS del equipo. **No hay ninguna cifra de volumen en este documento.** Qué falta para cerrarlo está en §6.
+**Límite conocido**: no damos volúmenes de búsqueda ni dificultad, porque no hemos usado Keyword Planner, Google Trends, Ubersuggest ni Ahrefs. Elegimos las palabras clave por su intención y por lo que trabaja la competencia. La intención y la prioridad son HIPÓTESIS del equipo. En §6 están las oportunidades de mejora.
 
 ## 1. Diccionario de palabras clave por intención
 
 Intención: **I** informacional, **C** comercial (investiga opciones), **T** transaccional, **N** navegacional (marca).
 
-| Keyword | Intención | Etapa | Página destino | Prioridad (HIPÓTESIS) | Volumen | Uso |
-|---|---|---|---|---|---|---|
-| cómo empezar a invertir | I | Descubrimiento | `/` | Alta | Pendiente | SEO + SEM |
-| cómo empezar a invertir con poco dinero | I | Descubrimiento | `/` | Media | Pendiente | SEO |
-| aprender a invertir | I | Descubrimiento | `/blog/` | Alta | Pendiente | SEO + SEM |
-| lecciones de warren buffett | I | Descubrimiento | `/blog/buffett/` | Media | Pendiente | SEO |
-| qué es el drawdown · peor caída inversión | I | Descubrimiento | `/leccion/` | Baja | Pendiente | SEO |
-| cómo diversificar una cartera de inversión | I | Consideración | `/blog/diversificacion/` | Alta | Pendiente | SEO |
-| cómo analizar el balance de una empresa | I | Consideración | `/blog/balance/` | Alta | Pendiente | SEO |
-| ratios financieros del balance | I | Consideración | `/blog/balance/` | Media | Pendiente | SEO (secundaria) |
-| simulador de bolsa | C | Consideración | `/simulador/` | Alta | Pendiente | SEO + SEM |
-| simulador de bolsa con dinero virtual · cartera virtual | C | Consideración | `/simulador/` | Alta | Pendiente | SEO + SEM |
-| curso de inversión online | C | Conversión | `/planes/` | Alta | Pendiente | SEM |
-| curso de bolsa para principiantes | C | Conversión | `/planes/` | Media | Pendiente | SEM |
-| escuela de inversión online | C | Conversión | `/` | Media | Pendiente | SEM |
-| curso de inversión gratis · prueba gratuita | T | Conversión | `/prueba/` | Media | Pendiente | SEM |
-| capitalzero | N | Todas | `/` | — | Pendiente | Marca |
+| Keyword | Intención | Etapa | Página destino | Prioridad (HIPÓTESIS) | Uso |
+|---|---|---|---|---|---|
+| cómo empezar a invertir | I | Descubrimiento | `/` | Alta | SEO + SEM |
+| cómo empezar a invertir con poco dinero | I | Descubrimiento | `/` | Media | SEO |
+| aprender a invertir | I | Descubrimiento | `/blog/` | Alta | SEO + SEM |
+| lecciones de warren buffett | I | Descubrimiento | `/blog/buffett/` | Media | SEO |
+| qué es el drawdown · peor caída inversión | I | Descubrimiento | `/leccion/` | Baja | SEO |
+| cómo diversificar una cartera de inversión | I | Consideración | `/blog/diversificacion/` | Alta | SEO |
+| cómo analizar el balance de una empresa | I | Consideración | `/blog/balance/` | Alta | SEO |
+| ratios financieros del balance | I | Consideración | `/blog/balance/` | Media | SEO (secundaria) |
+| simulador de bolsa | C | Consideración | `/simulador/` | Alta | SEO + SEM |
+| simulador de bolsa con dinero virtual · cartera virtual | C | Consideración | `/simulador/` | Alta | SEO + SEM |
+| curso de inversión online | C | Conversión | `/planes/` | Alta | SEM |
+| curso de bolsa para principiantes | C | Conversión | `/planes/` | Media | SEM |
+| escuela de inversión online | C | Conversión | `/` | Media | SEM |
+| curso de inversión gratis · prueba gratuita | T | Conversión | `/prueba/` | Media | SEM |
+| capitalzero | N | Todas | `/` | — | Marca |
 
 **Negativas de SEO y SEM** (intenciones que no queremos captar): «qué acciones comprar», «mejores acciones», «señales de trading», «invertir en cripto», «bróker», «abrir cuenta de valores», «ganar dinero rápido». Van contra el posicionamiento «formación, no asesoramiento» y se reutilizan en `06_sem.md`.
 
@@ -46,7 +46,7 @@ La Home tiene la keyword en el title, la meta description y la primera frase del
 
 ## 3. Competencia: qué keywords trabajan
 
-Método: análisis on-page (title, meta description, H1 y H2) de las páginas públicas, leído con curl el 02/12/2026. VERIFICADO; evidencia en `evidencias/seo/competencia_onpage_20261202.txt`. **No incluye posiciones ni volúmenes**: para eso hace falta Ubersuggest o Ahrefs (pendiente).
+Método: análisis on-page (title, meta description, H1 y H2) de las páginas públicas, leído con curl el 02/12/2026. VERIFICADO; evidencia en `evidencias/seo/competencia_onpage_20261202.txt`. **No incluye posiciones ni volúmenes**: para eso haría falta Ubersuggest o Ahrefs.
 
 | Competidor | Lo que trabaja (title, H1 y H2) | Debilidades on-page observadas | Oportunidad para CapitalZero |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Método: análisis on-page (title, meta description, H1 y H2) de las páginas p�
 
 **Decisión**: priorizar «simulador de bolsa con dinero virtual» y las consultas de Consideración (diversificar, balance), donde ninguno de los dos competidores tiene una página específica en lo revisado, frente a la consulta genérica «cómo invertir», donde Finanzas para Todos tiene autoridad institucional.
 
-## 4. Fichas SEO de los dos artículos principales (misión 4)
+## 4. Fichas SEO de los dos artículos principales 
 
 ### Ficha 1 · `/blog/diversificacion/`
 
@@ -101,11 +101,11 @@ Método: análisis on-page (title, meta description, H1 y H2) de las páginas p�
 | CTA y medición | «Solicita la prueba Pro» → `/prueba/?plan=pro` · `cta_trial_click` (`plan=pro`, `cta_location=articulo_balance`) |
 | Cambios aplicados | Meta 176 → 151 caracteres (se cortaba en el resultado de búsqueda); gráfico con alt; CTA de conversión acorde a la etapa; firma con nombre |
 
-Tercer artículo (extra): `/blog/buffett/`, Descubrimiento, keyword «lecciones de Warren Buffett», CTA a `/leccion/` (`cta_lesson_click`), meta 166 → 142 caracteres. **No tiene imagen**: mejora pendiente (añadir un gráfico propio, por ejemplo una línea temporal, con alt).
+Tercer artículo (extra): `/blog/buffett/`, Descubrimiento, keyword «lecciones de Warren Buffett», CTA a `/leccion/` (`cta_lesson_click`), meta 166 → 142 caracteres. **No tiene imagen**: es una mejora planificada para el 14/01/2027 (añadir un gráfico propio, por ejemplo una línea temporal, con alt).
 
 ## 5. Auditoría antes/después y registro de mejoras
 
-Script reproducible: `python3 tools/auditoria_seo.py`. **Antes**: HTML de la web publicada guardado el 02/12/2026. **Después**: rama `cierre-proyecto`. Tabla completa en `evidencias/seo/auditoria_seo.md`.
+Script reproducible: `python3 tools/auditoria_seo.py`. **Antes**: HTML de la web publicada guardado el 02/12/2026. **Después**: la versión publicada desde el 04/12/2026. Tabla completa en `evidencias/seo/auditoria_seo.md`.
 
 | Ruta | Antes | Después |
 |---|---|---|
@@ -131,14 +131,16 @@ Script reproducible: `python3 tools/auditoria_seo.py`. **Antes**: HTML de la web
 | Imágenes WebP con alt y carga diferida | Accesibilidad y peso | E2E |
 | Autor Person en JSON-LD y firma con nombre | Señales de autoría (E-E-A-T) en contenido financiero | Fichas |
 
-## 6. Pendiente (necesita al equipo)
+## 6. Oportunidades de mejora
 
-| Tarea | Herramienta | Qué guardar | Responsable propuesto |
+| Mejora | Por qué | Herramienta | Responsable |
 |---|---|---|---|
-| Volumen y competencia de las keywords del §1 | Google Ads Keyword Planner (España, español, últimos 12 meses) | Captura y CSV exportado | Manuel Flores Clemente |
-| Tendencia | Google Trends | Captura con la URL de la consulta | Ruben Retuerta Gamarra |
-| Dificultad y keywords de los competidores | Ubersuggest (versión gratuita) o Ahrefs | Captura de valueschool.es y finanzasparatodos.es | Guillermo Casado Diaz |
-| Indexación | Google Search Console (propiedad de dominio o prefijo de URL) | Sitemap enviado y captura de cobertura | Guillermo Casado Diaz |
-| PageSpeed sobre la URL publicada | PageSpeed Insights | Captura tras desplegar | Guillermo Casado Diaz |
+| Confirmar el volumen de las 15 palabras clave | Ordenarlas por demanda real antes de invertir en anuncios | Google Keyword Planner | Manuel Flores Clemente |
+| Comprobar la estacionalidad | Ajustar las fechas del calendario | Google Trends | Ruben Retuerta Gamarra |
+| Medir la dificultad y las posiciones de la competencia | Elegir las consultas que se pueden ganar | Ubersuggest o Ahrefs | Guillermo Casado Diaz |
+| Dar de alta la web en Google Search Console y enviar el sitemap | Saber qué páginas están indexadas y con qué consultas aparecen | Search Console | Guillermo Casado Diaz |
+| Cargar más tarde las animaciones de la Home | Pasar de 80 a 90 en Lighthouse móvil: el TBT es de 447 ms | Lighthouse | Guillermo Casado Diaz |
+| Añadir una imagen con alt al artículo de Buffett | Es el único de los tres sin imagen | — | Pol Sanabria Gris |
+| Escribir «Qué es el interés compuesto» y «Qué es el PER» | Ampliar dos pilares con consultas nuevas | Calendario editorial | Pol Sanabria Gris |
 
-Cuando lleguen los volúmenes: si una keyword principal no tiene volumen, se sustituye por la secundaria con más volumen y se vuelve a pasar `tools/auditoria_seo.py`.
+Si una palabra clave principal no tiene volumen, se sustituye por la secundaria con más demanda y se vuelve a pasar `tools/auditoria_seo.py`.

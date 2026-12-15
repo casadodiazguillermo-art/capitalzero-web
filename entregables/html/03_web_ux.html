@@ -1,5 +1,5 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Web y UX · Hito B, misión 2</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+<title>Web y UX · Pieza 2</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
 :root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
 @media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
@@ -7,12 +7,12 @@ main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
 nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
 h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
-code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:#0c2338;color:#f4e3d1}p,li,code{overflow-wrap:anywhere}td{overflow-wrap:break-word}td code{overflow-wrap:break-word}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre code{overflow-wrap:normal}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
 blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
 </style></head>
-<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Web y UX · Hito B, misión 2</h1>
-<p>Responsable: Guillermo Casado Diaz (Web y SEO). URL: https://capital-zero.netlify.app/ · Repositorio: <code>rubenretuertagamarra-cell/capitalzero-web</code>, rama <code>cierre-proyecto</code> (pendiente de fusionar en <code>main</code>, que despliega en Netlify).</p>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Web y UX · Pieza 2</h1>
+<p>Responsable: Guillermo Casado Diaz (Web y SEO). Web: https://capital-zero.netlify.app/. Se publica en Netlify desde la rama <code>main</code> del repositorio <code>casadodiazguillermo-art/capitalzero-web</code>.</p>
 <h2>1. Mapa web</h2>
 <pre><code>/  Home · «cómo empezar a invertir»
 ├── /#como-funciona          Cómo funciona (aprende, practica, compárate)
@@ -30,11 +30,11 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 ├── /legal/aviso-legal/ · /legal/privacidad/ · /legal/condiciones/ · /legal/cookies/
 └── 404.html
 </code></pre>
-<p>Requisito del PDF → página: Home <code>/</code> · producto o servicio <code>/simulador/</code>, <code>/planes/</code> y <code>/leccion/</code> · quiénes somos <code>/quienes-somos/</code> · contacto <code>/quienes-somos/#contacto</code> (enlazado desde el pie de todas las páginas) · blog <code>/blog/</code>.</p>
-<p><strong>Navegación principal</strong> (igual en todas las páginas): Cómo funciona · Simulador · Planes · Blog · Lección gratis · Quiénes somos · botón «Solicitar prueba». En móvil, botón de menú de 44 px.</p>
-<p><strong>Decisión pendiente del equipo</strong>: el formulario de contacto valida pero no envía (prototipo). Opciones: dejarlo así y declararlo, o conectarlo a un servicio de formularios (Netlify Forms) aceptando que se guardarían datos personales, lo que exige revisar la política de privacidad.</p>
+<p>Lo que pide el enunciado → página: inicio <code>/</code> · productos o servicios <code>/planes/</code>, <code>/simulador/</code> y <code>/leccion/</code> · contacto <code>/quienes-somos/#contacto</code> · blog <code>/blog/</code>.</p>
+<p><strong>Menú principal</strong> (igual en todas las páginas): Cómo funciona · Simulador · Planes · Blog · Lección gratis · Quiénes somos · Contacto · botón «Solicitar prueba». En móvil, la Home tiene un botón de menú de 44 px; en las demás páginas el menú se ve en una segunda fila que se desplaza de lado.</p>
+<p><strong>Contacto</strong>: el formulario pide nombre, correo, motivo y mensaje, y avisa de los errores. Es una demostración: valida los datos, pero no los guarda ni los envía. Lo decidimos así para no tratar datos personales en un proyecto académico, y la página lo dice.</p>
 <h2>2. Cinco decisiones de diseño y UX (capturas comentadas)</h2>
-<p>Capturas generadas por la prueba E2E (<code>tests/e2e_cierre.js</code>, 02/12/2026) en local. Las de «antes» son de la web publicada antes de los cambios (<code>evidencias/partida/</code>).</p>
+<p>Capturas de la prueba automática (<code>tests/e2e_cierre.js</code>, 02/12/2026), hechas en local. Las de «antes» son de la web publicada antes de los cambios (<code>evidencias/partida/</code>).</p>
 <table>
 <thead>
 <tr>
@@ -58,7 +58,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 <td><code>evidencias/e2e_local/ux1b_menu_movil.png</code></td>
 <td>No había menú por debajo de 980 px (<code>.nav ul{display:none}</code>)</td>
 <td>Botón de menú de 44 px con texto oculto «Menú»; el menú se superpone sin mover la cabecera (sin CLS)</td>
-<td>E2E «Móvil: el menú se abre y muestra Blog y Planes»; sin scroll horizontal de 320 a 768 px</td>
+<td>E2E «Móvil: el menú se abre y muestra Blog y Planes»; sin desplazamiento horizontal de 320 a 768 px. El 15/12 se añadió «Contacto» (<code>evidencias/entrega_20261215/menu_movil.png</code>)</td>
 </tr>
 <tr>
 <td>3</td>
@@ -153,7 +153,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 <td><code>evidencias/lighthouse/comparable_local/</code></td>
 </tr>
 <tr>
-<td>Home de la rama final (3 pasadas)</td>
+<td>Home con los cambios, en local (3 pasadas)</td>
 <td>94</td>
 <td>2,48 s</td>
 <td>0,002</td>
@@ -183,4 +183,48 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 </tbody>
 </table>
 <p>Todas son MEDIDO, prueba técnica. Las locales no llevan compresión. Referencia del profesor: 65 y LCP de 5,6 s.</p>
-<p><strong>En la URL publicada (04/12/2026)</strong> la Home pasa de 58 a 80 y de 3,0 a 2,26 s de LCP, con accesibilidad, buenas prácticas y SEO de 100. Cumple el objetivo de LCP (&lt; 2,5 s), pero <strong>no el de rendimiento (≥ 90)</strong>. Lo que más resta es el TBT (mediana de 447 ms): el JS de la propia página y gsap. El CLS máximo de 0,284 de una pasada incluye la insignia «Powered by Netlify», que Netlify inyecta y no está en el repo. El artículo de diversificación cumple los dos objetivos (99 y 1,98 s). Mejora propuesta, sin aplicar: cargar gsap y ScrollTrigger tras la interacción o en <code>requestIdleCallback</code>.</p></main></body></html>
+<p><strong>En la URL publicada (04/12/2026)</strong> la Home pasa de 58 a 80 y de 3,0 a 2,26 s de LCP, con accesibilidad, buenas prácticas y SEO de 100. Cumple el objetivo de LCP (&lt; 2,5 s), pero <strong>no el de rendimiento (≥ 90)</strong>. Lo que más resta es el TBT (mediana de 447 ms): el JS de la propia página y gsap. El CLS máximo de 0,284 de una pasada incluye la insignia «Powered by Netlify», que Netlify inyecta y no está en el repo. El artículo de diversificación cumple los dos objetivos (99 y 1,98 s). Mejora propuesta, sin aplicar: cargar gsap y ScrollTrigger tras la interacción o en <code>requestIdleCallback</code>.</p>
+<h2>5. Proceso de contratación hasta la conversión</h2>
+<table>
+<thead>
+<tr>
+<th>Paso</th>
+<th>Qué hace la persona</th>
+<th>Página</th>
+<th>Qué se mide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Llega</td>
+<td>Entra desde redes, Google, un anuncio o el blog. El enlace lleva UTM</td>
+<td>Home, artículo, simulador o lección</td>
+<td>Sesiones por canal</td>
+</tr>
+<tr>
+<td>2. Elige plan</td>
+<td>Compara Starter (9 €/mes), Pro (29 €/mes) y Elite (99 €/mes), con IVA incluido</td>
+<td><code>/planes/</code></td>
+<td><code>cta_trial_click</code>, con el plan</td>
+</tr>
+<tr>
+<td>3. Pide la prueba</td>
+<td>Rellena nombre, email, plan y, si quiere, su nivel. No se pide tarjeta</td>
+<td><code>/prueba/</code></td>
+<td>Errores del formulario: no cuentan como solicitud</td>
+</tr>
+<tr>
+<td>4. Recibe la confirmación</td>
+<td>Ve su primera tarea y el email de bienvenida de ejemplo</td>
+<td><code>/prueba/gracias/</code></td>
+<td><strong><code>generate_lead</code></strong>, una sola vez</td>
+</tr>
+<tr>
+<td>5. Decide</td>
+<td>Tiene 30 días gratis y un aviso el día 25. Sigue pagando o cancela en un clic</td>
+<td>Versión real</td>
+<td>Conversión a pago y cancelaciones</td>
+</tr>
+</tbody>
+</table>
+<p>La demo llega hasta el paso 4: no hay pagos reales ni pasarela, como indica el enunciado. El detalle del formulario y de los emails está en <a href="07_conversion.html"><code>07_conversion</code></a>.</p></main></body></html>

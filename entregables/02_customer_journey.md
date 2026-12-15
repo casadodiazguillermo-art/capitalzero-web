@@ -1,11 +1,13 @@
-# Customer journey único · CapitalZero
+# Objetivo y customer journey único · Pieza 1
 
-Las cuatro etapas del PDF (misión 1): descubrimiento, consideración, conversión y relación. Cada canal, pieza y campaña del proyecto cae en una sola etapa y tiene un CTA y un KPI. Los KPI se definen en `08_medicion_dashboard.md`. Responsable: Ruben Retuerta Gamarra.
+**Objetivo de marketing: 24 solicitudes de prueba en cuatro semanas, del 11/01 al 07/02/2027** (HIPÓTESIS: 10 desde redes y 14 desde publicidad).
+
+El recorrido tiene cuatro etapas: descubrimiento, consideración, conversión y relación. Cada canal, pieza y campaña del proyecto cae en una sola etapa y tiene un CTA y un KPI. Los KPI se definen en `08_medicion_dashboard.md`. Responsable: Ruben Retuerta Gamarra.
 
 | Etapa | Pregunta del usuario | Canal | Contenido | CTA | KPI (evento GA4 o métrica) | Persona principal |
 |---|---|---|---|---|---|---|
-| **Descubrimiento** | «¿Cómo empiezo a invertir? ¿De quién me fío?» | Instagram y TikTok (orgánico); Google orgánico; SEM grupo «Empezar a invertir» | Reels «3 errores al empezar», carrusel «Cómo detectar a un finfluencer» (CNMV), artículo de Buffett, Home | «Haz la lección gratis» → `/leccion/` | Alcance y visualizaciones (RRSS); sesiones orgánicas; `cta_lesson_click` | Lucía |
-| **Consideración** | «¿Esto me sirve a mí? ¿Cómo funciona?» | Blog; simulador; SEM grupo «Simulador de bolsa»; carrusel de las tres carteras | Artículos de diversificación y del balance; `/simulador/`; `/planes/`; asistente de reglas | «Prueba el simulador» → `/simulador/`; «Solicita la prueba Pro» → `/prueba/?plan=pro` | `simulator_use`; `cta_simulator_click`; `cta_trial_click`; `assistant_question` | Daniel |
+| **Descubrimiento** | «¿Cómo empiezo a invertir? ¿De quién me fío?» | Instagram y TikTok (orgánico); Google orgánico; SEM grupo «Aprender a invertir» | Vídeos de TikTok «Invertir no es apostar», «Cansado de los gurús» y «Tus amigos hablan de inversiones»; animación V1 «La caída del mercado»; carrusel P2 «5 señales de un finfluencer» (CNMV), artículo de Buffett, Home | «Haz la lección gratis» → `/leccion/` | Alcance y visualizaciones (RRSS); sesiones orgánicas; `cta_lesson_click` | Lucía |
+| **Consideración** | «¿Esto me sirve a mí? ¿Cómo funciona?» | Blog; simulador; SEM grupo «Simulador de bolsa»; carrusel de las tres carteras | Artículos de diversificación y del balance; vídeos V2 «El balance en 30 segundos» y V3 «¿Dónde caerá tu inversión?»; `/simulador/`; `/planes/`; asistente de reglas | «Prueba el simulador» → `/simulador/`; «Solicita la prueba Pro» → `/prueba/?plan=pro` | `simulator_use`; `cta_simulator_click`; `cta_trial_click`; `assistant_question` | Daniel |
 | **Conversión** | «¿Qué me cuesta probarlo?» | Landing `/prueba/`; SEM grupo «Curso de inversión online»; publicación de tráfico | Formulario de 30 días gratis, planes con IVA incluido, «qué pasa después» | «Solicitar mi prueba» | **`generate_lead`** (conversión principal: solicitud válida de prueba enviada en demo); tasa de conversión de la landing | Daniel y Marta |
 | **Relación** | «¿Y ahora qué hago?» | `/prueba/gracias/`; email de bienvenida y secuencia de nurturing; comunidad (Instagram, desafío mensual) | Primera tarea de 10 minutos, lección, simulador, aviso antes del día 30 | «Haz tu primera tarea» → `/leccion/` | Clics del email (UTM `utm_medium=email`); participación en el desafío; (versión real) activación y retención | Todas |
 

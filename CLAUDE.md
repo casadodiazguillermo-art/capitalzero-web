@@ -4,7 +4,17 @@ Contexto para cualquier sesión que trabaje en este repositorio. Escrito el 2 de
 
 ## 0. Cómo retomar en otra sesión (leer primero)
 
-**Publicación del 04/12/2026 (estado vigente; leer antes que todo lo demás)**
+**Estado a 15/12/2026 (vigente; manda sobre todo lo que sigue)**
+
+- **Enunciado vigente**: «Digital Launch Challenge: lo que tenéis que entregar». Pide ocho piezas, 6 publicaciones, 2 vídeos cortos terminados y un portfolio de unas 15 páginas sin anexos. Se entrega el **17/12/2026**. Sustituye al PDF de las misiones 0–9 y los hitos A–E que se cita más abajo.
+- Rama **`entrega-final`** (sale de `cierre-mediciones`). Puede pasar a `main` por fast-forward. **`main` publica en Netlify: no se toca sin confirmación explícita del usuario.**
+- Hecho: portfolio y anexos reorganizados por las ocho piezas; «Contacto» en el menú; galería con 16 vídeos en `entregables/videos/` (`tools/generar_galeria_videos.py`); prueba de GA4 del 15/12 (`evidencias/ga4/qa_utm_20261215_REGISTRO.md`); margen lateral corregido en `assets/cz-paginas.css` (`.page-head` y `.section` lo anulaban en móvil).
+- Anexos renombrados: `01_dossier_marca_cliente.md` (antes `01_dossier_hito_A.md`) y `10_caso_practico.md` (antes `10_mision9_plantilla.md`).
+- `generate_lead` ya es evento clave. GTM: asunto resuelto, ninguna página lo carga.
+- `tools/generar_dashboard.py` guarda también los resultados de las fórmulas. Si se añaden filas «Campaña», hay que recalcular y guardar en Excel.
+- Sin hacer: informe procesado de GA4 (desde el 17/12 a las 15:31), Keyword Planner, Trends, encuesta y estadísticas de TikTok. Están declarados como límites. La prueba E2E (63/63) es del 02/12 y no se ha repetido tras los cambios del 15/12.
+
+**Publicación del 04/12/2026 (histórico)**
 
 - **Repo canónico: `casadodiazguillermo-art/capitalzero-web`**, el que despliega Netlify (`main` → https://capital-zero.netlify.app/). El de `rubenretuertagamarra-cell` queda como histórico.
 - Con confirmación del usuario se publicó el cierre: fast-forward `c6a971b → bf3c9d2` en `main`. Netlify lo desplegó solo en unos 2 min: no había bloqueo de publicación. Netlify inyecta en el HTML `/.netlify/scripts/hud?variant=public` (insignia «Powered by Netlify»), que no está en el repo.
@@ -191,7 +201,7 @@ Notas:
 
 - **Fusión en `main`** (pendiente de la confirmación del usuario): despliega la web en Netlify. La rama ya está subida (el 403 del 02/12/2026 se resolvió añadiendo el repo a la sesión; no se usó ningún bundle).
 - **Herramientas con login**: Google Trends (captura España, 12 meses), Keyword Planner (volumen y CPC: sustituye el CPC ESTIMADO del SEM), Ubersuggest o Ahrefs, Search Console y GA4 (Tiempo real, DebugView, informes; marcar `generate_lead` como evento clave).
-- **Encuesta**: instrumento de 10 preguntas en `entregables/01_dossier_hito_A.md` §6. No se distribuye sin acceso, respuestas y autorización. No se inventan resultados.
+- **Encuesta**: instrumento de 10 preguntas en `entregables/01_dossier_marca_cliente.md` §6. No se distribuye sin acceso, respuestas y autorización. No se inventan resultados.
 - **Perfiles sociales**: crear Instagram y TikTok (usuario propuesto `capitalzero.es`, disponibilidad sin comprobar) y publicar las piezas de `entregables/social/`.
 - **Misión 9 (imprevisto oficial)**: no se ha recibido. Plantilla en `entregables/10_mision9_plantilla.md`; cualquier ensayo se marca como SIMULACIÓN.
 - **Despliegue**: decidir si `cierre-proyecto` se fusiona en `main`, que despliega en Netlify. Después, repetir sobre la URL publicada Lighthouse, la prueba de red de GA4 y la prueba UTM externa, y revisar los informes procesados de GA4.

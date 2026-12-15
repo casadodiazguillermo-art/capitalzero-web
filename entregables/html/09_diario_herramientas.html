@@ -7,12 +7,12 @@ main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
 nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
 h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
-code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:#0c2338;color:#f4e3d1}p,li,code{overflow-wrap:anywhere}td{overflow-wrap:break-word}td code{overflow-wrap:break-word}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre code{overflow-wrap:normal}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
 blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
 </style></head>
 <body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Diario de herramientas y evidencias</h1>
-<p>Regla de oro del PDF (p. 9): <strong>herramienta → dato/evidencia → interpretación → decisión</strong>. Columnas del formato recomendado: herramienta, para qué, evidencia obtenida, decisión tomada y captura o enlace. Se añade la columna «interpretación» y la etiqueta del dato.</p>
+<p>Cada fila sigue el mismo orden: <strong>herramienta → dato → interpretación → decisión</strong>. Usar una herramienta no puntúa por sí solo, así que solo incluimos las que cambiaron algo. Cada dato lleva su etiqueta y la última columna enlaza la captura, el informe o la auditoría.</p>
 <table>
 <thead>
 <tr>
@@ -169,63 +169,101 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 </tr>
 <tr>
 <td>15</td>
-<td>Pendiente</td>
-<td>Google Trends</td>
-<td>Validar el interés y la estacionalidad</td>
-<td>—</td>
-<td>—</td>
-<td>Validar el keyword map y el calendario</td>
-<td>Captura pendiente (equipo)</td>
+<td>04/12/2026</td>
+<td>Playwright (prueba de red sobre la web publicada)</td>
+<td>Comprobar que la corrección de GA4 funciona en producción</td>
+<td>7 rutas × 3 estados: 0 envíos sin elegir o al rechazar; 1 <code>page_view</code> al aceptar (MEDIDO, prueba técnica)</td>
+<td>El duplicado está corregido y se respeta el consentimiento</td>
+<td>Se da por cerrada la instalación, sin GTM</td>
+<td><code>evidencias/ga4/ga4_red_publicado_20261204.txt</code></td>
 </tr>
 <tr>
 <td>16</td>
-<td>Pendiente</td>
-<td>Google Ads Keyword Planner</td>
-<td>Volumen y CPC</td>
-<td>—</td>
-<td>—</td>
-<td>Sustituir el CPC ESTIMADO del SEM</td>
-<td>Captura pendiente (equipo)</td>
+<td>04/12/2026</td>
+<td>Lighthouse 12 (web publicada)</td>
+<td>Medir el resultado de los cambios</td>
+<td>Home: 58 → 80 y LCP 3,0 → 2,26 s. Artículo de diversificación: 99 y 1,98 s (MEDIDO, prueba técnica)</td>
+<td>La Home cumple el LCP, pero no la meta de 90: resta el código de las animaciones (TBT de 447 ms)</td>
+<td>Próxima mejora: cargar las animaciones más tarde</td>
+<td><code>evidencias/lighthouse/publicado_20261204/RESUMEN.md</code>; capturas en <code>evidencias/entrega_20261215/</code></td>
 </tr>
 <tr>
 <td>17</td>
-<td>Pendiente</td>
-<td>Ubersuggest o Ahrefs</td>
-<td>Dificultad y keywords de los competidores</td>
-<td>—</td>
-<td>—</td>
-<td>Completar §3 del SEO</td>
-<td>Captura pendiente (equipo)</td>
+<td>14/12/2026</td>
+<td>IA generativa y edge-tts (voz sintética)</td>
+<td>Crear animaciones que expliquen conceptos</td>
+<td>8 vídeos verticales de 12 a 30 s, con CTA</td>
+<td>Un movimiento explica mejor que un texto la caída, el balance o la diversificación</td>
+<td>V1 y V2 pasan al calendario; P4 y P6 tienen también versión en vídeo</td>
+<td><a href="../videos/">Galería de vídeos</a></td>
 </tr>
 <tr>
 <td>18</td>
-<td>Pendiente</td>
-<td>GA4 (Tiempo real, DebugView e informes)</td>
-<td>Verificar la medición en producción</td>
-<td>—</td>
-<td>—</td>
-<td>Marcar <code>generate_lead</code> como evento clave</td>
-<td>Captura pendiente (equipo)</td>
+<td>15/12/2026</td>
+<td>Revisión de los subtítulos de los 8 vídeos de TikTok</td>
+<td>Comprobar que respetan la marca</td>
+<td>4 de los 8 ganchos apelan a ganar dinero</td>
+<td>Chocan con «no prometemos rentabilidad»</td>
+<td>No se usan en publicidad; se destacan T1, T2 y T5; si se regraba el resto, el riesgo irá en el gancho</td>
+<td><a href="05_contenidos_y_social.html"><code>05_contenidos_y_social</code></a> §7</td>
 </tr>
 <tr>
 <td>19</td>
-<td>Pendiente</td>
-<td>Google Forms (encuesta)</td>
-<td>Validar canales, frenos y precio</td>
-<td>—</td>
-<td>—</td>
-<td>Ver dossier §6</td>
-<td>Sin distribuir</td>
+<td>15/12/2026</td>
+<td>GA4 (eventos clave y tiempo real)</td>
+<td>Probar la medición de principio a fin con un enlace UTM</td>
+<td>1 <code>generate_lead</code> a las 15:31, contado como evento clave, con fuente <code>prueba_externa / test</code> (MEDIDO, prueba técnica)</td>
+<td>Cada solicitud llega con su canal</td>
+<td>Todas las piezas y los anuncios llevan UTM</td>
+<td><code>evidencias/ga4/qa_utm_20261215_REGISTRO.md</code> y 4 capturas</td>
 </tr>
 <tr>
 <td>20</td>
-<td>02/12/2026</td>
+<td>02/12–15/12/2026</td>
 <td>IA generativa (Claude Code, Anthropic)</td>
-<td>Asistir en código, pruebas, auditorías y redacción</td>
+<td>Ayudar con el código, las pruebas, las auditorías y la redacción</td>
 <td>Ver <a href="12_uso_ia.html"><code>12_uso_ia</code></a></td>
-<td>Acelera, pero exige verificar cada dato</td>
-<td>Toda cifra lleva fuente; la IA no sustituye las herramientas con login</td>
+<td>Acelera el trabajo, pero obliga a verificar cada dato</td>
+<td>Toda cifra lleva su fuente; la IA no sustituye a las herramientas</td>
 <td><a href="12_uso_ia.html"><code>12_uso_ia</code></a></td>
+</tr>
+</tbody>
+</table>
+<h2>Herramientas que no hemos usado</h2>
+<p>No las contamos como evidencia ni damos cifras suyas. Serían el siguiente paso antes de invertir dinero.</p>
+<table>
+<thead>
+<tr>
+<th>Herramienta</th>
+<th>Para qué serviría</th>
+<th>Qué usamos mientras tanto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Keyword Planner</td>
+<td>Volumen de búsqueda y CPC</td>
+<td>Intención de búsqueda (HIPÓTESIS) y CPC ESTIMADO con tres escenarios</td>
+</tr>
+<tr>
+<td>Google Trends</td>
+<td>Estacionalidad del calendario</td>
+<td>Calendario por etapas del journey</td>
+</tr>
+<tr>
+<td>Ubersuggest o Ahrefs</td>
+<td>Posiciones y dificultad de la competencia</td>
+<td>Análisis del title, la meta y los encabezados de sus páginas</td>
+</tr>
+<tr>
+<td>Google Forms</td>
+<td>Distribuir la encuesta a 50 personas</td>
+<td>Fuentes secundarias: Banco de España, CNMV y Santander</td>
+</tr>
+<tr>
+<td>Estadísticas de TikTok</td>
+<td>Alcance e interacción de los 8 vídeos</td>
+<td>Revisión del mensaje, sin datos de resultado</td>
 </tr>
 </tbody>
 </table></main></body></html>

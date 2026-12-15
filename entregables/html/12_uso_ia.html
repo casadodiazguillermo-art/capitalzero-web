@@ -7,38 +7,44 @@ main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
 nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
 h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
-code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:#0c2338;color:#f4e3d1}p,li,code{overflow-wrap:anywhere}td{overflow-wrap:break-word}td code{overflow-wrap:break-word}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre code{overflow-wrap:normal}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
 blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
 </style></head>
 <body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Declaración de uso de inteligencia artificial</h1>
-<p>El PDF admite IA generativa «con uso declarado» (misión 4) y como herramienta posible en la misión 0. Esta es nuestra declaración.</p>
+<p>El enunciado permite la IA generativa y pide identificarla y revisar lo que genera. Esta es nuestra declaración.</p>
 <table>
 <thead>
 <tr>
 <th>Herramienta</th>
 <th>Para qué se usó</th>
-<th>Qué revisó el equipo</th>
+<th>Cómo se revisó</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Claude (Anthropic), como asistente de programación en Claude Code</td>
-<td>Código de la web (parches reproducibles, landing, medición GA4 con consentimiento, simulador, asistente de reglas); pruebas automáticas (E2E con Playwright, prueba de red de GA4, Lighthouse); auditoría SEO reproducible; generación de las plantillas de las piezas sociales; borradores de los documentos de <code>entregables/</code></td>
-<td>Decisiones de marca, público, reparto de áreas y nombres del equipo; validación de que cada cifra tiene fuente; aprobación antes de publicar en <code>main</code></td>
+<td>Código de la web (landing, medición con consentimiento, simulador y asistente de reglas); pruebas automáticas; auditoría SEO reproducible; plantillas de las seis publicaciones; borradores del portfolio y de estos anexos</td>
+<td>Pruebas automáticas (63 de la web y 19 del asistente), comprobación de cada cifra en su fuente y aprobación antes de publicar</td>
 </tr>
 <tr>
-<td>Claude en claude.ai (prototipo inicial)</td>
-<td>Primer prototipo de la web como artifact</td>
-<td>Se sustituyó por la web en Netlify</td>
+<td>Claude en claude.ai</td>
+<td>Primer prototipo de la web</td>
+<td>Se sustituyó por la web publicada en Netlify</td>
+</tr>
+<tr>
+<td>IA generativa y voz sintética (edge-tts)</td>
+<td>Las ocho animaciones: V1, V2, V3, la versión en vídeo de P4 y P6, y los recorridos R1, R2 y R3</td>
+<td>Las cifras de «Tres carteras, tres caídas» coinciden con las del simulador; los textos siguen la regla «formación, no asesoramiento»</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Reglas que aplicamos con la IA</strong></p>
+<p><strong>Sin IA en la imagen principal</strong>: en los ocho vídeos de TikTok habla una persona a cámara.</p>
+<h2>Reglas que aplicamos</h2>
 <ol>
-<li><strong>Ninguna cifra sin fuente.</strong> Si un dato no se pudo verificar (volúmenes, Trends, encuesta, resultados de campaña), se escribe «pendiente» y se explica qué falta. Ejemplo real: la IA detectó que el «19 %» de Quiénes somos no aparecía en el informe del Banco de España y se sustituyó.</li>
+<li><strong>Ninguna cifra sin fuente.</strong> Si no hay dato (volúmenes de búsqueda, encuesta, resultados de campaña), lo decimos. Ejemplo real: la revisión detectó que un «19 %» de Quiénes somos no aparecía en el informe del Banco de España, y se sustituyó.</li>
 <li><strong>Etiquetas en cada dato</strong>: VERIFICADO, MEDIDO, ESTIMADO o HIPÓTESIS.</li>
-<li><strong>La IA no sustituye las herramientas con login</strong> (Trends, Keyword Planner, Search Console, GA4): esas tareas quedan para el equipo.</li>
-<li><strong>El asistente de la web no usa IA</strong>: es un asistente de reglas, porque en Netlify no hay modelo disponible y así se garantiza que nunca da recomendaciones de inversión.</li>
-<li><strong>Los textos se revisan</strong> antes de publicarse; los de las piezas sociales y los anuncios cumplen la regla «formación, no asesoramiento».</li>
+<li><strong>La IA no sustituye a las herramientas</strong>: las medidas salen de Lighthouse, GA4 y las pruebas de la web, no de un texto generado.</li>
+<li><strong>El asistente de la web no usa IA</strong>: sigue reglas. Así garantizamos que nunca recomienda inversiones.</li>
+<li><strong>Los textos se revisan</strong> antes de publicarse, para que no prometan rentabilidad ni digan qué comprar.</li>
 </ol></main></body></html>

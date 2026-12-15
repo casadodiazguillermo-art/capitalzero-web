@@ -1,8 +1,8 @@
-# Dossier del Hito A · Marca + cliente (misiones 0 y 1)
+# Dossier de marca y cliente · Pieza 1
 
-CapitalZero · Equipo: Ruben Retuerta Gamarra, Guillermo Casado Diaz, Pol Sanabria Gris y Manuel Flores Clemente · Responsable del hito: Ruben Retuerta Gamarra (Estrategia) · Versión del 02/12/2026.
+CapitalZero · Equipo: Ruben Retuerta Gamarra, Guillermo Casado Diaz, Pol Sanabria Gris y Manuel Flores Clemente · Responsable: Ruben Retuerta Gamarra (Estrategia) · Fuentes consultadas el 02/12/2026; texto revisado el 15/12/2026.
 
-## 1. Ficha de marca (misión 0)
+## 1. Ficha de marca
 
 | Campo | Contenido |
 |---|---|
@@ -32,9 +32,7 @@ CapitalZero · Equipo: Ruben Retuerta Gamarra, Guillermo Casado Diaz, Pol Sanabr
 | Recursos | Escena 3D «el cero» en la Home (imagen estática en móvil), gráficos de datos simulados con la misma paleta. |
 | Accesibilidad | Contraste mínimo 4,5:1 en texto normal y 3:1 en texto grande. Arena sobre noche: 14,3:1; turquesa sobre noche: 9,0:1 (calculado con la fórmula WCAG). |
 
-Archivo para el portfolio: captura de la Home (`evidencias/e2e_local/ux1_home_movil.png`) y este cuadro.
-
-## 2. Mercado y competencia (misión 0)
+## 2. Mercado y competencia
 
 **Mercado**: formación financiera para jóvenes en España, online. Hay interés (Santander: 42 % con interés muy elevado) y poco conocimiento (12 % se ve con conocimientos muy altos; ECF 2021: el 50 % de las personas de 18 a 34 años acierta la pregunta de diversificación). Ver §5.
 
@@ -50,7 +48,7 @@ Archivo para el portfolio: captura de la Home (`evidencias/e2e_local/ux1_home_mo
 
 **Elemento diferencial**: práctica guiada con dinero virtual y medición frente a un índice, con independencia comercial (sin comisiones de productos). Lo gratuito (Finanzas para Todos, el blog de Value School) explica conceptos; CapitalZero cobra por la ruta guiada, la práctica corregida y la comparación mensual.
 
-**Precio** (decisión): Starter a 9 €/mes (90 €/año) queda por debajo del curso más barato de Value School (90 €) en el primer mes y se puede probar 30 días gratis. Pro a 29 €/mes (290 €/año) compite con un curso medio. Elite a 99 €/mes es para Marta (§4), que valora el tiempo y la tutoría. Precio ESTIMADO como hipótesis de disposición a pagar: **pendiente de validar con la encuesta** (pregunta 8).
+**Precio** (decisión): Starter a 9 €/mes (90 €/año) queda por debajo del curso más barato de Value School (90 €) en el primer mes y se puede probar 30 días gratis. Pro a 29 €/mes (290 €/año) compite con un curso medio. Elite a 99 €/mes es para Marta (§4), que valora el tiempo y la tutoría. La disposición a pagar es HIPÓTESIS: se validaría con la pregunta 8 de la encuesta (§6).
 
 ## 3. Público objetivo y segmentos (misión 1)
 
@@ -86,12 +84,10 @@ Correcciones aplicadas a las personas: la tutoría de Marta es **formativa** (na
 | 3 | Fuente secundaria: [Banco Santander, nota del 2/10/2026](https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/10/solo-uno-de-cada-diez-jovenes-consultados-por-santander-cree-tener-conocimientos-elevados-sobre-inversion-pese-al-interes-por-aprender) | Jóvenes de 18 a 30 años: 42 % con interés muy elevado por la inversión; 12 % con conocimientos muy altos. El titular dice «uno de cada diez». Estudio exploratorio, sin tamaño de muestra publicado | VERIFICADO 02/12/2026 (leído en la nota oficial) | Brecha entre interés y conocimiento | Promesa «aprende antes de arriesgar»; segmento joven |
 | 4 | Buscador y web del competidor: valueschool.es | Cursos de 90 a 680 €, Summit online a 125 €; sin simulador en las páginas revisadas | VERIFICADO 02/12/2026 | El hueco está en la práctica | USP del simulador; precio de entrada de 9 €/mes |
 | 5 | Buscador y web del sustituto: finanzasparatodos.es | Gratuito, calculadoras de finanzas personales y programa escolar; sin simulador de bolsa en las páginas revisadas | VERIFICADO 02/12/2026 | No competimos en contenido básico gratuito | El contenido gratuito (blog y lección) es la puerta de entrada; se cobra la práctica guiada |
-| 6 | Google Trends | Interés por «cómo empezar a invertir», «simulador de bolsa» y «diversificar cartera» en España, últimos 12 meses | **Pendiente (equipo)** | — | Validar el keyword map y la estacionalidad del calendario |
-| 7 | Encuesta rápida (§6) | — | **Pendiente**: sin respuestas, no hay resultados | — | Validar canales, precio y frenos |
 
-**Google Trends (pendiente).** Qué hace falta: abrir trends.google.es con una cuenta, comparar las tres consultas de la fila 6 con geografía «España», periodo «últimos 12 meses» y categoría «Todas»; guardar la captura con la URL de la consulta y anotar la fecha. No se ha podido hacer desde la sesión (requiere navegador con sesión). Ningún dato de Trends aparece en este dossier.
+**Límites de esta investigación.** Se apoya en fuentes secundarias y en las páginas públicas de los competidores. No hemos usado Google Trends ni hemos distribuido la encuesta del §6, así que no damos ningún dato de esas dos vías. Trends serviría para ajustar la estacionalidad del calendario; la encuesta, para validar canales, precio y frenos.
 
-## 6. Encuesta rápida (instrumento listo, sin distribuir)
+## 6. Encuesta preparada, sin distribuir
 
 - **Objetivo**: validar canales, frenos, formato y disposición a pagar del segmento 18–27.
 - **Muestra objetivo**: al menos 50 respuestas de personas de 18 a 27 años residentes en España. Sin representatividad estadística: es exploratoria.

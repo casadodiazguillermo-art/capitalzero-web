@@ -1,26 +1,26 @@
-# Contenidos y Social Media Pack · Hito C (misiones 4 y 5)
+# Contenidos y redes sociales · Pieza 4
 
-Responsable: Pol Sanabria Gris (Contenidos y redes). Periodo de lanzamiento: **4 semanas, del lunes 11 de enero al domingo 7 de febrero de 2027**. Las piezas son **prototipos** (PDF, misión 5: «terminadas o prototipadas con copy, formato y CTA»). No se han publicado: no hay perfiles creados todavía (ver §2).
+Responsable: Pol Sanabria Gris (Contenidos y redes). Lanzamiento planificado: **4 semanas, del lunes 11 de enero al domingo 7 de febrero de 2027**. Entregamos **6 publicaciones y 16 vídeos cortos terminados**, todos con su llamada a la acción. Se ven en la carpeta `social/` y en la [galería de vídeos](../videos/).
 
 ## 1. Pilares de contenido (blog y redes)
 
 | Pilar | Qué cuenta | Persona | Etapa | Ejemplos |
 |---|---|---|---|---|
-| Primeros pasos y riesgo | Qué es invertir, colchón previo, peor caída | Lucía | Descubrimiento | Lección «La peor caída», P1, P3, V1 |
-| Analizar empresas | Balance, ratios, leer cuentas | Daniel | Consideración | Artículo del balance, V2 |
-| Construir cartera | Diversificación, riesgo y rentabilidad juntos, comparación con el índice | Daniel y Marta | Consideración | Artículo de diversificación, simulador, P4, P5 |
-| Mentalidad del inversor | Largo plazo, grandes inversores, cómo detectar promesas | Todas | Descubrimiento | Artículo de Buffett, P2 |
+| Primeros pasos y riesgo | Qué es invertir, colchón previo, peor caída | Lucía | Descubrimiento | Lección «La peor caída», P1, P3, V1, T5 |
+| Analizar empresas | Balance, ratios, leer cuentas | Daniel | Consideración | Artículo del balance, V2, T7 |
+| Construir cartera | Diversificación, riesgo y rentabilidad juntos, comparación con el índice | Daniel y Marta | Consideración | Artículo de diversificación, simulador, P4, P5, V3 |
+| Mentalidad del inversor | Largo plazo, grandes inversores, cómo detectar promesas | Todas | Descubrimiento | Artículo de Buffett, P2, T1, T2 |
 
-## 2. Redes elegidas y por qué
+## 2. Redes elegidas, por qué y qué se cuenta en cada una
 
-| Red | Por qué (HIPÓTESIS, a validar con la pregunta 5 de la encuesta) | Formatos | Papel |
+| Red | Por qué (HIPÓTESIS) | Formatos | Mensaje |
 |---|---|---|---|
-| **Instagram** | Lucía y Daniel la usan a diario; carrusel educativo guardable; stories con encuesta y enlace | Carrusel 4:5, story 9:16, reel 9:16 | Principal: comunidad, interacción y tráfico (enlaces en la bio y sticker de enlace en stories) |
-| **TikTok** | Descubrimiento por algoritmo sin seguidores previos; búsqueda de «cómo empezar a invertir» entre jóvenes | Vídeo vertical de 20–30 s | Alcance y descubrimiento |
-| YouTube Shorts | Reutiliza los mismos vídeos verticales sin coste extra | Vídeo vertical | Secundaria |
-| Descartadas por ahora | LinkedIn (Marta) y X: no son prioritarias para un lanzamiento con recursos limitados. Se revisa si la encuesta lo contradice | — | — |
+| **Instagram** | Lucía y Daniel la usan a diario. Permite guardar carruseles, votar en stories y poner un enlace directo | Carrusel 4:5, story 9:16 y reel 9:16 | Explicativo, con la fuente del dato. Comunidad, interacción y tráfico |
+| **TikTok** | Se llega a gente nueva sin tener seguidores, y los jóvenes lo usan para buscar | Vídeo vertical de 20 a 30 s | Una persona a cámara, una situación reconocible en los tres primeros segundos y subtítulos. Alcance |
+| YouTube Shorts | Reutiliza los mismos vídeos sin coste extra | Vídeo vertical | Secundaria |
+| Fuera del lanzamiento | LinkedIn (Marta) y X: con recursos limitados, preferimos hacer bien dos redes | — | — |
 
-**Perfiles (pendiente del equipo)**: crear Instagram y TikTok como cuentas de empresa. Usuario propuesto `capitalzero.es` (disponibilidad sin comprobar). Bio: «Escuela de inversión online para jóvenes. Aprende y practica con dinero virtual. Formación, no asesoramiento. Proyecto académico.» Enlaces de la bio de Instagram (hasta 5, cada uno con UTM): lección, simulador, blog, prueba y web. En TikTok, el enlace en el perfil depende del tipo de cuenta y de sus requisitos; si no está disponible, el CTA de los vídeos remite al perfil de Instagram. Captura de los perfiles creados: pendiente.
+**Perfiles**: los ocho vídeos a cámara son de nuestra página de TikTok. El enunciado no obliga a publicar en perfiles abiertos, así que las demás piezas se entregan terminadas y sin publicar. Bio propuesta para las dos redes: «Escuela de inversión online para jóvenes. Aprende y practica con dinero virtual. Formación, no asesoramiento. Proyecto académico.»
 
 ## 3. Objetivos SMART del lanzamiento
 
@@ -32,33 +32,36 @@ Las metas son **valores objetivo (HIPÓTESIS)**, no resultados. Se miden en GA4 
 | S2 | Conseguir solicitudes de prueba atribuidas a redes en el mismo periodo | `generate_lead` con `utm_medium=social` | GA4 (eventos clave) | 10 solicitudes |
 | S3 | Lograr interacción en los carruseles educativos | Tasa de interacción = (me gusta + comentarios + guardados + compartidos) / alcance | Instagram (estadísticas) | ≥ 4 % de media en P1, P2 y P4 |
 | S4 | Construir una comunidad inicial | Seguidores de Instagram + TikTok | Estadísticas nativas | 300 seguidores |
-| S5 | Validar el principal freno del público | Votos de la encuesta P3 | Instagram (story) | ≥ 50 votos |
+| S5 | Conocer el principal freno del público | Votos de la encuesta P3 | Instagram (story) | ≥ 50 votos |
 
-## 4. Calendario editorial maestro (blog + redes), 4 semanas
+## 4. Calendario editorial (blog y redes), 4 semanas
 
-| Semana | Día | Canal | Pieza | Pilar | Etapa | Función | Enlace (con UTM) |
-|---|---|---|---|---|---|---|---|
-| 1 | Lun 11/01 | Instagram | **P1** Carrusel «Antes de invertir tu primer euro» | Primeros pasos | Descubrimiento | Interacción (guardar) | Bio → `/leccion/` |
-| 1 | Mié 13/01 | Instagram + TikTok | **V1** Vídeo «La peor caída en 20 segundos» | Primeros pasos | Descubrimiento | Alcance → tráfico | Bio → `/leccion/` |
-| 1 | Jue 14/01 | Blog | Añadir imagen con alt al artículo de Buffett y difundirlo en stories | Mentalidad | Descubrimiento | Mejora SEO | `/blog/buffett/` |
-| 1 | Vie 15/01 | Instagram story | **P3** Encuesta «¿Qué te frena?» | Primeros pasos | Descubrimiento | **Interacción** (votar) | — |
-| 2 | Lun 18/01 | Instagram | **P2** Carrusel «5 señales de un finfluencer» | Mentalidad | Descubrimiento | Interacción (compartir) | Bio → `/blog/` |
-| 2 | Mié 20/01 | Blog | Nuevo artículo (planificado): «Qué es el interés compuesto», con dato de la ECF (44 % de acierto en 18–34 años) | Primeros pasos | Descubrimiento | SEO | `/blog/interes-compuesto/` (por crear) |
-| 2 | Jue 21/01 | Instagram | **P5** Imagen «50 %» (dato del BdE) | Construir cartera | Consideración | Tráfico | Bio → `/blog/diversificacion/` |
-| 2 | Sáb 23/01 | Instagram story | Resultados de la encuesta P3 (solo si hay votos; se publican como MEDIDO) | — | Relación | Comunidad | — |
-| 3 | Lun 25/01 | Instagram | **P4** Carrusel «Tres carteras, tres caídas» | Construir cartera | Consideración | **Tráfico** | Bio → `/simulador/` |
-| 3 | Mié 27/01 | Instagram + TikTok | **V2** Vídeo «Lee un balance en 30 segundos» | Analizar empresas | Consideración | Tráfico | Bio → `/blog/balance/` |
-| 3 | Vie 29/01 | Blog + newsletter (versión real) | Difusión del artículo de diversificación con el ejercicio del simulador | Construir cartera | Consideración | Tráfico | `/blog/diversificacion/` |
-| 4 | Lun 01/02 | Instagram story | **P6** «30 días gratis» con sticker de enlace | — | Conversión | **Conversión** | `/prueba/?plan=starter` |
-| 4 | Mié 03/02 | Blog | Nuevo artículo (planificado): «Qué es el PER y cómo se calcula» | Analizar empresas | Consideración | SEO | `/blog/per/` (por crear) |
-| 4 | Vie 05/02 | Instagram + TikTok | Resumen del mes y desafío de febrero (reutiliza V1) | — | Relación | Comunidad | Bio → `/simulador/` |
-| 4 | Dom 07/02 | Interno | Revisión de KPI y decisiones (dashboard) | — | — | Medición | — |
+| Semana | Día | Canal | Pieza | Etapa | Función | Destino (con UTM) |
+|---|---|---|---|---|---|---|
+| 1 | Lun 11/01 | Instagram | **P1** Antes de tu primer euro | Descubrimiento | Interacción (guardar) | `/leccion/` |
+| 1 | Mié 13/01 | Instagram y TikTok | **V1** La caída del mercado | Descubrimiento | Alcance | `/prueba/` |
+| 1 | Jue 14/01 | Blog | Imagen con alt para el artículo de Buffett y difusión en stories | Descubrimiento | SEO | `/blog/buffett/` |
+| 1 | Vie 15/01 | Instagram | **P3** Encuesta «¿Qué te frena?» | Descubrimiento | **Interacción** (votar) | — |
+| 2 | Lun 18/01 | Instagram | **P2** 5 señales de un finfluencer | Descubrimiento | Interacción (compartir) | `/blog/` |
+| 2 | Mié 20/01 | Blog | Artículo nuevo: «Qué es el interés compuesto» (44 % de acierto en 18–34 años, ECF) | Descubrimiento | SEO | `/blog/interes-compuesto/` (planificado) |
+| 2 | Mié 20/01 | Instagram y TikTok | **V3** ¿Dónde caerá tu inversión? | Consideración | Alcance educativo | `/prueba/` |
+| 2 | Jue 21/01 | Instagram | **P5** «50 %» (Banco de España) | Consideración | Tráfico | `/blog/diversificacion/` |
+| 2 | Sáb 23/01 | Instagram | Resultado de la encuesta P3, si hay votos | Relación | Comunidad | — |
+| 3 | Lun 25/01 | Instagram y TikTok | **P4** Tres carteras, tres caídas, en carrusel y en vídeo | Consideración | **Tráfico** | `/simulador/` |
+| 3 | Mié 27/01 | Instagram y TikTok | **V2** El balance en 30 segundos | Consideración | Tráfico | `/leccion/` |
+| 3 | Vie 29/01 | Blog | Difusión del artículo de diversificación, con el ejercicio del simulador | Consideración | Tráfico | `/blog/diversificacion/` |
+| 3 | Sáb 30/01 | Instagram | **R1** Recorrido por la web | Consideración | Tráfico | `/` |
+| 4 | Lun 01/02 | Instagram y TikTok | **P6** 30 días gratis, en story y en vídeo | Conversión | **Conversión** | `/prueba/?plan=starter` |
+| 4 | Mié 03/02 | Blog | Artículo nuevo: «Qué es el PER y cómo se calcula» | Consideración | SEO | `/blog/per/` (planificado) |
+| 4 | Jue 04/02 | TikTok | **R3** Aprende en la web, practica en la app | Consideración | Tráfico | `/` |
+| 4 | Vie 05/02 | Instagram | Resumen del mes y reto de febrero | Relación | Comunidad | `/simulador/` |
+| 4 | Dom 07/02 | Interno | Revisión de los KPI y decisiones | — | Medición | — |
 
-Calendario editorial del blog (misión 4) en el mismo cuadro: una acción de blog por semana (jueves 14/01, miércoles 20/01, viernes 29/01 y miércoles 03/02). Los dos artículos nuevos se escriben con la misma ficha SEO que los actuales y su keyword se valida antes en Keyword Planner.
+Los vídeos T1, T2 y T5 ya están en TikTok. Si en el lanzamiento se usan también en Instagram, irían en la semana 1, para dar a conocer la marca. El blog tiene una acción por semana; los dos artículos nuevos se escribirán con la misma ficha SEO que los actuales.
 
-## 5. Las 8 piezas (6 publicaciones + 2 vídeos cortos)
+## 5. Las seis publicaciones
 
-Archivos en `entregables/social/` (PNG, 1080 × 1350 para el feed y 1080 × 1920 para stories y vídeo) y plantillas editables en `entregables/social/fuente/`. Se regeneran con `node tools/generar_piezas_sociales.js http://127.0.0.1:8080`. Vista general en `social/hoja_de_contactos.png`.
+Archivos en `entregables/social/` (PNG, 1080 × 1350 para el feed y 1080 × 1920 para stories) y plantillas editables en `entregables/social/fuente/`. Se regeneran con `node tools/generar_piezas_sociales.js http://127.0.0.1:8080`. Vista general en `social/hoja_de_contactos.png`.
 
 UTM común: `utm_medium=social`, `utm_campaign=lanzamiento_2027_01`, `utm_source=instagram` o `tiktok`, y `utm_content` igual al ID de la pieza. Ejemplo: `https://capital-zero.netlify.app/leccion/?utm_source=instagram&utm_medium=social&utm_campaign=lanzamiento_2027_01&utm_content=p01_primer_euro`
 
@@ -70,11 +73,49 @@ UTM común: `utm_medium=social`, `utm_campaign=lanzamiento_2027_01`, `utm_source
 | **P4** `p04_tres_carteras` | Carrusel Instagram, 4 diapositivas | `p04_s1…s4.png` | «Prudente, equilibrada y atrevida: tres carteras de ejemplo en nuestro simulador, con datos simulados a 24 meses. La que más sube es la que más cae. ¿Aguantarías un −22,7 %? Pruébalo gratis: simulador en la bio. Ejemplo educativo, no es una recomendación.» | Simulador (bio) | **Tráfico** a `/simulador/` | Daniel · Consideración |
 | **P5** `p05_dato_bde` | Imagen única de feed | `p05.png` | «Solo la mitad de las personas de 18 a 34 años acierta la pregunta sobre diversificación (Banco de España, ECF 2021). ¿Sabrías responderla? Te lo explicamos en 14 minutos: artículo en la bio.» | Artículo (bio) | Tráfico a `/blog/diversificacion/` | Daniel · Consideración |
 | **P6** `p06_prueba` | Story con sticker de enlace | `p06_story.png` | Texto en la imagen + sticker «Solicitar prueba» | Solicitar prueba (sticker) | **Conversión** (`generate_lead`) | Marta y Daniel · Conversión |
-| **V1** `v01_peor_caida` | Vídeo vertical de 22 s (Reel + TikTok) | Guion gráfico: `v01_f1…f4.png` | «Tu cartera cae un 30 %. ¿Vendes? Te explicamos la peor caída en 20 segundos. #aprenderainvertir #educacionfinanciera» | Lección gratis (bio) | Alcance → tráfico | Lucía · Descubrimiento |
-| **V2** `v02_balance` | Vídeo vertical de 30 s (Reel + TikTok) | Guion gráfico: `v02_f1…f4.png` | «Activo, pasivo y patrimonio neto en 30 segundos, y el primer ratio que mirar. Ejemplo completo en el blog. #bolsaparaprincipiantes #educacionfinanciera» | Artículo del balance (bio) | Tráfico a `/blog/balance/` | Daniel · Consideración |
 
-**Guion de V1 (22 s).** 0–3 s, gancho: «Tu cartera cae un 30 %. ¿Qué haces?». 3–10 s: «La peor caída es lo máximo que cae desde su punto más alto». 10–17 s: «Para recuperarte necesitas subir más de lo que caíste: de 70 € a 100 € hay un 43 %». 17–22 s, CTA: «Lección gratis, sin registro. Enlace en la bio». Producción: CapCut, texto en pantalla con la tipografía de marca, voz en off de un miembro del equipo y subtítulos siempre visibles.
+## 6. Los 16 vídeos cortos
 
-**Guion de V2 (30 s).** 0–3 s: «¿Sabes leer un balance? En 30 segundos». 3–12 s: «Activo, lo que tiene; pasivo, lo que debe; patrimonio neto, lo que es de los accionistas». 12–24 s: «Primer ratio: liquidez, activo corriente entre pasivo corriente. Si es menor que 1, revisa cómo paga a corto plazo». 24–30 s: «El ejemplo completo, en el blog».
+Todos son verticales (9:16), duran entre 12 y 30 segundos y están terminados. Se reproducen en la [galería](../videos/) (archivos en `entregables/videos/`).
 
-**Reglas de todas las piezas**: «Formación, no asesoramiento» en el pie; «Datos simulados» cuando hay cifras del simulador; fuente y fecha cuando hay un dato externo; nada de qué comprar o vender.
+### De nuestra página de TikTok: una persona a cámara
+
+| ID | Vídeo | Duración | Gancho | CTA en pantalla |
+|---|---|---|---|---|
+| **T1** | Cansado de los gurús | 26 s | Hacer caso a quien habla de muchísimo dinero y perder un 30 % en una semana. «Lo importante es cómo levantarse» | Prueba 30 días gratis |
+| **T2** | Invertir no es apostar | 26 s | «Si estás invirtiendo a lo loco […] estás apostando» | Prueba 30 días gratis |
+| T3 | Mi amigo ha ganado un 30 % | 23 s | Un amigo enseña su ganancia: «¿tú también quieres?» | Prueba 30 días gratis |
+| T4 | Más pobre y más rico | 25 s | «Te estás haciendo más pobre y el rico más rico» | Prueba 30 días gratis |
+| **T5** | Tus amigos hablan de inversiones | 21 s | No sabes qué decir. «Es normal» | Prueba 30 días gratis |
+| T6 | Leer gráficos | 22 s | «¿Quieres leer gráficos como un profesional […]?» | Prueba 30 días gratis |
+| T7 | No es mala suerte | 23 s | Entras y baja. «No es mala suerte, es un error de lectura» | Prueba 30 días gratis |
+| T8 | ¿Quieres independizarte? | 21 s | Independizarse o tener un dinero extra | Prueba 30 días gratis |
+
+No incluimos visualizaciones ni «me gusta» porque no hemos recogido las estadísticas de TikTok.
+
+### Animaciones de marca
+
+| ID | Vídeo | Duración | Qué explica | CTA en pantalla |
+|---|---|---|---|---|
+| **V1** | La caída del mercado | 15 s | La cartera sube y el mercado cae: «¿Venderías en pánico o aguantarías?» | Prueba 30 días gratis |
+| **V2** | El balance en 30 segundos | 30 s | Activo, pasivo y patrimonio neto en una pizarra, con el ratio de deuda | Empieza la lección gratis |
+| V3 | ¿Dónde caerá tu inversión? | 14 s | Cada bolita rebota al azar, pero juntas forman una campana: diversificar | Prueba 30 días gratis |
+| P4·v | Tres carteras, tres caídas | 15 s | La cartera que más sube es la que más cae (datos simulados) | Prueba el simulador |
+| P6·v | 30 días gratis | 14 s | Simulador, planes y primer mes gratis | Prueba 30 días gratis |
+| R1 | Recorrido por la web | 14 s | Aprende, practica y compárate | Prueba 30 días gratis |
+| R2 | Recorrido por la app | 15 s | Lecciones, retos y cartera virtual del prototipo de la app | Empieza tu ruta hoy |
+| R3 | Aprende en la web, practica en la app | 12 s | Resumen de la web y de la app | Prueba 30 días gratis |
+
+En **negrita**, los cinco que mejor representan la marca. Las animaciones se hicieron con ayuda de IA y voz sintética (`12_uso_ia.md`). La app de algunos vídeos es un prototipo educativo aparte de la web, con 10.000 € virtuales.
+
+**Del guion al vídeo.** V1 y V2 empezaron como guiones gráficos de 22 y 30 segundos (`social/v01_f1…f4.png` y `social/v02_f1…f4.png`). Al producirlos, V1 se acortó a 15 segundos y pasó de definir la peor caída a hacer una pregunta: qué harías si tu cartera cayera. V2 mantuvo la duración y lleva a la lección gratis.
+
+## 7. Reglas de marca y qué aprendimos al revisar los vídeos
+
+- «Formación, no asesoramiento» en todas las publicaciones.
+- «Datos simulados» cuando hay cifras del simulador; fuente y fecha cuando el dato es externo.
+- Nunca qué comprar o vender, ni promesas de rentabilidad.
+
+Al revisar los ocho vídeos de TikTok con estas reglas, **cuatro no las cumplen del todo**: T3, T4, T6 y T8 captan la atención con la idea de ganar dinero.
+
+**Decisión**: no los usaríamos en publicidad. Si se regraban, el gancho llevará el riesgo al lado. Por ejemplo, T3 pasaría de «mi amigo ha ganado un 30 %» a «mi amigo ha ganado un 30 %, pero no te ha contado cuánto podía perder». Los incluimos porque forman parte del trabajo y explican esta decisión.

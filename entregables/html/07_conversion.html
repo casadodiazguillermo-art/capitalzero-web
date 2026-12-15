@@ -1,5 +1,5 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Conversión · Hito D (misión 7)</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
+<title>Conversión · Piezas 2 y 6</title><link rel="stylesheet" href="/assets/fonts/fuentes.css"><style>
 :root{--ink:#0c2338;--teal:#17a2b8;--sand:#f4e3d1;--mute:#5b6b7a;--line:#d9d2c8;--bg:#fbf8f4}
 @media (prefers-color-scheme: dark){:root:not([data-theme=light]){--ink:#f4e3d1;--teal:#4cc7da;--sand:#0c2338;--mute:#a9b6c2;--line:#28415a;--bg:#06182a}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
@@ -7,11 +7,11 @@ main{max-width:1100px;margin:0 auto;padding:24px 16px 64px}
 nav{font-size:14px;margin-bottom:12px}a{color:var(--teal)}
 h1{font-size:2rem;font-stretch:80%;line-height:1.1}h2{margin-top:2rem;border-bottom:2px solid var(--line);padding-bottom:4px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--teal);color:#fff}
-code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
+th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}th{background:#0c2338;color:#f4e3d1}p,li,code{overflow-wrap:anywhere}td{overflow-wrap:break-word}td code{overflow-wrap:break-word}
+code{font-family:'IBM Plex Mono',monospace;font-size:.9em}pre code{overflow-wrap:normal}pre{background:rgba(127,127,127,.1);padding:12px;overflow-x:auto;border-radius:8px}
 blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;color:var(--mute)}
 </style></head>
-<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Conversión · Hito D (misión 7)</h1>
+<body><main><nav><a href="index.html">← Índice de entregables</a> · <a href="/">Web de CapitalZero</a></nav><h1>Conversión · Piezas 2 y 6</h1>
 <p>Responsables: Manuel Flores Clemente (medición) y Guillermo Casado Diaz (landing).</p>
 <h2>1. Conversión prioritaria</h2>
 <p><strong>Solicitud válida de prueba de 30 días enviada en la demo</strong> = evento GA4 <code>generate_lead</code>, registrado <strong>una sola vez</strong> al llegar a <code>/prueba/gracias/</code> después de enviar un formulario válido.</p>
@@ -66,12 +66,13 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
   F --&gt;|consume el testigo y envía generate_lead una vez| G[(GA4: evento clave)]
   F --&gt; H[Email de bienvenida, día 0]
   H --&gt; I[Día 3: primera cartera en el simulador]
-  I --&gt; J[Día 7: mentoría o artículo según el plan]
+  I --&gt; J[Día 7: tutoría o artículo según el plan]
   J --&gt; K[Día 25: aviso de fin de prueba y precio]
   K --&gt;|sigue| L[Cliente de pago · versión real]
   K --&gt;|cancela| M[Newsletter del blog con su consentimiento]
 </code></pre>
-<p>Implementación comprobada (E2E del 02/12/2026, MEDIDO, prueba técnica):</p>
+<p>El 15/12/2026 repetimos el recorrido en la web publicada, con un enlace UTM y datos ficticios: GA4 registró 1 <code>generate_lead</code> en tiempo real (<a href="08_medicion_dashboard.html"><code>08_medicion_dashboard</code></a> §4). El proceso visto desde la persona, en cinco pasos, está en <a href="03_web_ux.html"><code>03_web_ux</code></a> §5.</p>
+<p>Casos comprobados con la prueba automática del 02/12/2026 (MEDIDO, prueba técnica):</p>
 <table>
 <thead>
 <tr>
@@ -114,7 +115,7 @@ blockquote{border-left:4px solid var(--teal);margin:12px 0;padding:4px 16px;colo
 </tbody>
 </table>
 <h2>4. Mensajes de seguimiento (nurturing)</h2>
-<p>La pieza de seguimiento principal ya está publicada en la rama, dentro de <code>/prueba/gracias/</code> (en la demo se muestra pero no se envía):</p>
+<p>La pieza de seguimiento principal está publicada en <code>/prueba/gracias/</code> (en la demo se muestra pero no se envía):</p>
 <blockquote>
 <p><strong>Asunto</strong>: Tu prueba de 30 días empieza aquí (y tu primera tarea dura 10 minutos)
 Hola: Gracias por solicitar la prueba del plan {plan}. Tienes 30 días para aprender y practicar sin arriesgar ni un euro. <strong>Tu primera tarea (10 minutos)</strong>: haz la lección «La peor caída». Después, elige una cartera de ejemplo en el simulador y compárala con el S&amp;P 500. Antes del día 30 te escribiremos para recordarte que la prueba termina y cuánto se cobraría si sigues. Si no quieres seguir, cancelas en un clic. Recuerda: CapitalZero es formación. Nunca te diremos qué comprar o vender.</p>

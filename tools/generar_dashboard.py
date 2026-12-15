@@ -1,4 +1,4 @@
-"""Genera entregables/dashboard_capitalzero.xlsx (cuadro de mando de la misión 8).
+"""Genera entregables/dashboard_capitalzero.xlsx (cuadro de mando, pieza 6).
 Los KPI se calculan con fórmulas sobre la hoja Datos, solo con filas de tipo «Campaña».
 Si un denominador es 0 o no hay filas, el KPI muestra «sin datos»."""
 import os
@@ -26,7 +26,7 @@ wb = Workbook()
 # ---------------- Léeme ----------------
 ws = wb.active; ws.title = "Leeme"
 rows = [
- ("Cuadro de mando · CapitalZero (misión 8)", True),
+ ("Cuadro de mando · CapitalZero", True),
  ("Responsable: Manuel Flores Clemente. Revisión semanal (lunes). Periodo de lanzamiento: 11/01–07/02/2027.", False),
  ("", False),
  ("Cómo se usa", True),
@@ -42,7 +42,7 @@ rows = [
  ("Ejemplo de formato de una fila (NO es un dato real, no lo copies en «Datos»):", True),
  ("Semana 1 · 11/01/2027 · Social · Campaña · utm_campaign=lanzamiento_2027_01 · Sesiones 40 · Sesiones en /prueba/ 6 · cta_trial_click 8 · simulator_use 9 · generate_lead 2 · Inversión 0 · Impresiones (vacío) · Clics (vacío) · Alcance 1.800 · Interacciones 75 · Seguidores 60 · Fuente: GA4 + Instagram, consultado el 18/01/2027", False),
  ("", False),
- ("Estado de los datos a 02/12/2026: no hay actividad de campaña. Todas las filas de «Datos» son pruebas técnicas o estimaciones, así que el Dashboard muestra «sin datos» en los KPI de campaña.", True),
+ ("Estado de los datos a 15/12/2026: no hay actividad de campaña. Todas las filas de «Datos» son pruebas técnicas o estimaciones, así que el Dashboard muestra «sin datos» en los KPI de campaña.", True),
 ]
 for i, (t, b) in enumerate(rows, 1):
     c = ws.cell(row=i, column=1, value=t); c.font = f(bold=b, size=14 if i == 1 else 10); c.alignment = Alignment(wrap_text=True)
@@ -57,6 +57,10 @@ data = [
   "MEDIDO · tests/e2e_cierre.js en local, 02/12/2026; hits interceptados, no llegan a GA4. Excluido de conclusiones."),
  ("QA", date(2026, 12, 2), "Web publicada", "Prueba técnica", "utm_campaign=qa_ga4_20261202", None, None, None, None, 0, None, None, None, None, None, None,
   "MEDIDO · tests/ga4_red.js sobre la URL publicada, 13:04–13:13 UTC: 3 page_view por carga (GA4 duplicado). Excluido de conclusiones."),
+ ("QA", date(2026, 12, 4), "Web publicada", "Prueba técnica", "utm_campaign=qa_ga4_20261204", None, None, None, None, 0, None, None, None, None, None, None,
+  "MEDIDO · tests/ga4_red.js sobre la URL publicada, 7 rutas × 3 estados: 0 envíos sin aceptar las cookies y 1 page_view por carga al aceptar. Excluido de conclusiones."),
+ ("QA", date(2026, 12, 15), "Web publicada", "Prueba técnica", "prueba_externa / test · utm_campaign=qa_utm_20261215", 1, None, None, None, 1, None, None, None, None, None, None,
+  "MEDIDO · GA4 Tiempo real, 15:31: 1 generate_lead contado como evento clave, con su fuente UTM (evidencias/ga4/qa_utm_20261215_REGISTRO.md). Excluido de conclusiones."),
  ("Esc. base", date(2027, 1, 11), "SEM", "Estimado", "lanzamiento_2027_01 (escenario base)", 350, 350, None, None, 14, 280, None, 350, None, None, None,
   "ESTIMADO · 06_sem.md §7: CPC 0,80 € y conversión de la landing 4 % (supuestos, no observados)."),
 ]
@@ -64,7 +68,7 @@ for r, row in enumerate(data, 2):
     for c, v in enumerate(row, 1):
         x = ds.cell(row=r, column=c, value=v); x.font = f(); x.border = B; x.fill = GREY
         if c == 2: x.number_format = "dd/mm/yyyy"
-for r in range(5, 41):  # filas para rellenar
+for r in range(2 + len(data), 41):  # filas para rellenar
     for c in range(1, len(cols) + 1):
         x = ds.cell(row=r, column=c); x.fill = YEL; x.border = B; x.font = f(color="0000FF")
         if c == 2: x.number_format = "dd/mm/yyyy"
@@ -118,7 +122,7 @@ for i, k in enumerate(kpis, 5):
     db.cell(row=i, column=11, value=f'=IF(ISNUMBER(J{i}),IF(I{i}="mayor",IF(J{i}>=G{i},"En meta",IF(J{i}>=H{i},"Vigilar","Actuar")),IF(J{i}<=G{i},"En meta",IF(J{i}<=H{i},"Vigilar","Actuar"))),"sin datos")').font = f(bold=True)
     db.cell(row=i, column=11).border = B
     t = db.cell(row=i, column=12, value=tec if tec else "—"); t.font = f(color="808080"); t.border = B
-db["G7"].comment = Comment("Meta 24 = 10 de redes (05_contenidos_y_social.md, S2) + 14 del escenario SEM base (ESTIMADO).", "CapitalZero")
+db["G5"].comment = Comment("Meta 24 = 10 de redes (05_contenidos_y_social.md, S2) + 14 del escenario SEM base (ESTIMADO).", "CapitalZero")
 # fórmula matricial para el MAX condicional
 from openpyxl.worksheet.formula import ArrayFormula
 db["J11"] = ArrayFormula("J11", db["J11"].value)
@@ -133,12 +137,14 @@ r0 = last + 2
 db.cell(row=r0, column=1, value="Indicadores técnicos de la web (MEDIDO, prueba técnica: no son captación)").font = f(bold=True, size=11)
 header(db, r0 + 1, ["Indicador", "Valor", "Fecha", "Método", "Meta", "Fuente"])
 tech = [
- ("Lighthouse móvil · rendimiento Home (local, rama final)", 94, "02/12/2026", "Lighthouse 12, mediana de 3", "≥ 90 (ref. profesor 65)", "evidencias/lighthouse/cierre_20261202"),
- ("Lighthouse móvil · LCP Home (local)", "2,48 s", "02/12/2026", "Idem", "< 2,5 s", "Idem"),
- ("Lighthouse móvil · rendimiento Home (URL publicada, antes)", 58, "02/12/2026", "Lighthouse 12, mediana de 3", "Repetir tras desplegar", "evidencias/lighthouse/antes_publicado"),
- ("page_view por carga en la web publicada (antes)", 3, "02/12/2026", "Prueba de red con Playwright", "1", "evidencias/ga4"),
- ("page_view por carga en la rama (con consentimiento)", 1, "02/12/2026", "E2E local", "1", "evidencias/e2e_local"),
- ("Pruebas E2E superadas", "63/63", "02/12/2026", "tests/e2e_cierre.js", "100 %", "evidencias/e2e_local"),
+ ("Lighthouse móvil · rendimiento Home (URL publicada)", 80, "04/12/2026", "Lighthouse 12, mediana de 3", "≥ 90 (ref. profesor 65): no cumple", "evidencias/lighthouse/publicado_20261204"),
+ ("Lighthouse móvil · LCP Home (URL publicada)", "2,26 s", "04/12/2026", "Idem", "< 2,5 s: cumple", "Idem"),
+ ("Lighthouse móvil · artículo de diversificación (URL publicada)", "99 · LCP 1,98 s", "04/12/2026", "Idem", "≥ 90 y < 2,5 s: cumple", "Idem"),
+ ("Lighthouse móvil · rendimiento Home (URL publicada, antes)", "58 · LCP 3,0 s", "02/12/2026", "Idem", "Punto de partida", "evidencias/lighthouse/antes_publicado"),
+ ("page_view por carga (URL publicada, con consentimiento)", 1, "04/12/2026", "Prueba de red con Playwright", "1: cumple", "evidencias/ga4"),
+ ("page_view por carga (URL publicada, antes)", 3, "02/12/2026", "Idem", "Punto de partida", "evidencias/ga4"),
+ ("Prueba de principio a fin con UTM", "1 generate_lead", "15/12/2026", "GA4 Tiempo real", "1: cumple", "evidencias/ga4/qa_utm_20261215_REGISTRO.md"),
+ ("Pruebas E2E superadas (local)", "63/63", "02/12/2026", "tests/e2e_cierre.js", "100 %: cumple", "evidencias/e2e_local"),
 ]
 for j, t in enumerate(tech, r0 + 2):
     for c, v in enumerate(t, 1):
@@ -182,10 +188,42 @@ for i, (name, cpc, cvr) in enumerate([("Pesimista", 1.2, 0.02), ("Base", 0.8, 0.
     for c in range(1, 8): es.cell(row=i, column=c).border = B
     for c in range(1, 8):
         if c not in (2, 3): es.cell(row=i, column=c).font = f()
-es["A13"] = "Supuestos: el CPC no procede de Keyword Planner (pendiente) y la conversión de la landing es una hipótesis. Sustituir por datos reales en cuanto existan."; es["A13"].font = f(italic=True, size=9)
+es["A13"] = "Supuestos: el CPC no procede de Keyword Planner y la conversión de la landing es una hipótesis. Sustituir por datos reales en cuanto existan."; es["A13"].font = f(italic=True, size=9)
 for c, w in zip("ABCDEFG", [24, 10, 22, 10, 12, 12, 18]): es.column_dimensions[c].width = w
 for wsx in wb.worksheets:
     for row in wsx.iter_rows():
         for c in row:
             if c.font and c.font.name != F: c.font = Font(name=F, bold=c.font.bold, italic=c.font.italic, size=c.font.size, color=c.font.color)
 wb.save(OUT); print(OUT)
+
+# ---------------- Valores ya calculados ----------------
+# openpyxl no calcula fórmulas. Se guardan los resultados (comprobados con Excel el 15/12/2026) para que se vean
+# en visores que no recalculan; Excel los vuelve a calcular al abrir el archivo.
+import re, shutil, zipfile
+val = {"Dashboard": {}, "Escenario SEM": {"B5": 280}}
+for i in range(5, last + 1): val["Dashboard"][f"J{i}"] = val["Dashboard"][f"K{i}"] = "sin datos"  # sin filas «Campaña»
+assert not any(d[3] == "Campaña" for d in data), "Con datos de campaña, recalcula y guarda el archivo en Excel"
+tec = lambda i: sum(d[i] or 0 for d in data if d[3] == "Prueba técnica")
+val["Dashboard"].update(L5=tec(9), L12=tec(8), L13=tec(7))
+for i, (cpc, cvr) in enumerate([(1.2, 0.02), (0.8, 0.04), (0.5, 0.06)], 9):
+    clics = 280 / cpc; sol = clics * cvr; cpl = 280 / sol
+    val["Escenario SEM"].update({f"D{i}": clics, f"E{i}": sol, f"F{i}": cpl, f"G{i}": "Sí: actuar" if cpl > 40 else "No"})
+hojas = {f"xl/worksheets/sheet{n}.xml": val.get(w.title, {}) for n, w in enumerate(wb.worksheets, 1)}
+tmp = OUT + ".tmp"
+with zipfile.ZipFile(OUT) as a, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as b:
+    for it in a.infolist():
+        x = a.read(it)
+        if it.filename in hojas:
+            t = x.decode("utf-8"); puestos = set()
+            def pon(m):
+                ref = m[1]; v = hojas[it.filename].get(ref)
+                assert v is not None, f"Falta el valor de {it.filename} {ref}"
+                puestos.add(ref); attrs = re.sub(r' t="\w+"', "", m[2]) + (' t="str"' if isinstance(v, str) else "")
+                return f'<c r="{ref}"{attrs}>{m[3]}<v>{v}</v></c>'
+            t = re.sub(r'<c r="([A-Z]+\d+)"([^>]*)>(<f[ >].*?</f>)<v ?/?>(?:</v>)?</c>', pon, t)
+            assert puestos == set(hojas[it.filename]), (it.filename, set(hojas[it.filename]) ^ puestos)
+            x = t.encode("utf-8")
+        elif it.filename == "xl/workbook.xml":
+            x = re.sub(rb"<calcPr[^>]*/>", b'<calcPr calcId="191029" fullCalcOnLoad="1"/>', x)
+        b.writestr(it.filename, x)
+shutil.move(tmp, OUT); print("Valores guardados:", sum(map(len, hojas.values())))
