@@ -18,7 +18,7 @@ a { color: inherit; text-underline-offset: .18em; }
 .mast ul { display: flex; gap: .2rem; list-style: none; overflow-x: auto; scrollbar-width: none; }
 .mast ul a { display: block; padding: .55rem .7rem; font-size: .9rem; font-weight: 600; text-decoration: none; border-radius: 99px; white-space: nowrap; color: var(--ink-soft); }
 .mast ul a:hover, .mast ul a[aria-current="page"] { background: var(--paper-deep); color: var(--ink); }
-@media (max-width: 760px) { .mast nav { order: 3; flex-basis: 100%; } .mast-row .btn { margin-left: auto; } }
+@media (max-width: 1140px) { html { scroll-padding-top: 128px; } .mast-row { row-gap: 2px; } .mast nav { order: 3; flex-basis: 100%; } .mast-row .btn { margin-left: auto; } }
 .btn { display: inline-flex; align-items: center; gap: .6em; font: 700 1rem/1 "Archivo", sans-serif; padding: 1em 1.5em; min-height: 44px; border-radius: 99px; border: 2px solid var(--ink); background: var(--ink); color: var(--paper); text-decoration: none; cursor: pointer; }
 .btn:hover { background: var(--teal); border-color: var(--teal); }
 .btn-ghost { background: transparent; color: var(--ink); }

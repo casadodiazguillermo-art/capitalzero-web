@@ -217,12 +217,20 @@ a:hover { text-decoration-thickness: 2px; }
 }
 @media (max-width: 640px) {
   body { font-size: 17px; }
-  .mast nav { display: none; }
   .mast-row { justify-content: space-between; min-height: 60px; }
   .logo { font-size: 2rem; }
   .more-grid { grid-template-columns: 1fr; }
   .more-item + .more-item { padding-left: 0; border-left: 0; }
   .art-cta { margin-left: -16px; margin-right: -16px; padding: 1.6rem 16px; }
+}
+
+/* Menú completo en todos los anchos: en dos filas cuando no cabe, con desplazamiento lateral en móvil */
+.mast li a { white-space: nowrap; padding: 0.5rem 0.58rem; }
+@media (max-width: 1240px) {
+  html { scroll-padding-top: 128px; }
+  .mast-row { flex-wrap: wrap; gap: 0 1rem; justify-content: space-between; padding-top: 6px; padding-bottom: 4px; }
+  .mast nav { order: 3; flex: 1 0 100%; min-width: 0; }
+  .mast ul { overflow-x: auto; scrollbar-width: none; margin-left: -0.58rem; }
 }
 
 /* Movimiento */
@@ -258,6 +266,7 @@ a:hover { text-decoration-thickness: 2px; }
         <li><a href="/blog/">Blog</a></li>
         <li><a href="/leccion/">Lección gratis</a></li>
         <li><a href="/quienes-somos/">Quiénes somos</a></li>
+        <li><a href="/quienes-somos/#contacto">Contacto</a></li>
       </ul>
     </nav>
     <a class="btn btn-sm" href="/prueba/?plan=starter" data-track="cta_trial_click" data-plan="starter" data-cta-location="nav_blog_balance">Solicitar prueba</a>

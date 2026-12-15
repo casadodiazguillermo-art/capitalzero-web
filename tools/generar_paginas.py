@@ -4,7 +4,7 @@ import os, json, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://capital-zero.netlify.app"
 ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f3e66'/%3E%3Cpath d='M29 17a15 15 0 1 0 0 30' fill='none' stroke='%23f4e3d1' stroke-width='7'/%3E%3Cpath d='M33 20.5h15L35 43.5h15' fill='none' stroke='%2317a2b8' stroke-width='7'/%3E%3C/svg%3E"
-NAV = [("/#como-funciona", "Cómo funciona"), ("/simulador/", "Simulador"), ("/planes/", "Planes"), ("/blog/", "Blog"), ("/leccion/", "Lección gratis"), ("/quienes-somos/", "Quiénes somos")]
+NAV = [("/#como-funciona", "Cómo funciona"), ("/simulador/", "Simulador"), ("/planes/", "Planes"), ("/blog/", "Blog"), ("/leccion/", "Lección gratis"), ("/quienes-somos/", "Quiénes somos"), ("/quienes-somos/#contacto", "Contacto")]
 
 def head(path, title, desc, robots="index, follow", extra="", og_type="website"):
     return f"""<!DOCTYPE html>
