@@ -4,7 +4,7 @@ El enunciado pide enseñar lo que hemos construido, sin leer el documento, y avi
 
 ## 1. Guion y reparto
 
-Cada persona habla una sola vez, unos 3 minutos seguidos, y da paso a la siguiente. Son 12 minutos en total (ESTIMADO por número de palabras), dentro del máximo de 15.
+Cada persona habla una sola vez, unos 3 minutos seguidos, y da paso a la siguiente. Son 12 minutos en total (ESTIMADO por número de palabras), dentro del máximo de 15. Las diapositivas están en la [presentación (PDF)](../presentacion/presentacion_capitalzero.pdf).
 
 | Min. | Bloque | Quién | Qué se dice | Qué se enseña |
 |---|---|---|---|---|
