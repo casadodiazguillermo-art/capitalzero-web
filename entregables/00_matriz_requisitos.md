@@ -92,7 +92,7 @@ La campaña está planificada y no se ha ejecutado, como pide el enunciado.
 |---|---|---|
 | Portfolio visual y sintético, 15 páginas orientativas sin anexos | Hecho: 15 páginas | [Portfolio en PDF](../portfolio/portfolio_capitalzero.pdf) |
 | Enlaces a la web, el blog y los contenidos | Hecho | Portfolio p. 2 |
-| Defensa oral | Hecho: guion de 15 minutos y banco de preguntas | `11_defensa.md` |
+| Defensa oral | Hecho: guion de 12 minutos y banco de preguntas | `11_defensa.md` |
 | Preguntas y algún caso práctico | Hecho: método y cinco casos preparados | `10_caso_practico.md` |
 
 ## Cómo respondemos a lo que se valora

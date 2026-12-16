@@ -1,20 +1,21 @@
-# Defensa oral · guion de 15 minutos
+# Defensa oral · guion de 12 minutos
 
 El enunciado pide enseñar lo que hemos construido, sin leer el documento, y avisa de que habrá preguntas y algún caso práctico. Todos debemos conocer el proyecto completo.
 
 ## 1. Guion y reparto
 
+Cada persona habla una sola vez, unos 3 minutos seguidos, y da paso a la siguiente. Son 12 minutos en total (ESTIMADO por número de palabras), dentro del máximo de 15.
+
 | Min. | Bloque | Quién | Qué se dice | Qué se enseña |
 |---|---|---|---|---|
-| 0–3 | Problema, marca, público y competencia | **Ruben Retuerta Gamarra** | El 42 % de los jóvenes tiene un interés muy elevado por invertir y solo el 12 % se ve con conocimientos muy altos (Santander, 2/10/2026). La CNMV encontró incumplimientos en torno al 10 % de unos 100 finfluencers. CapitalZero: aprende antes de arriesgar tu primer euro. Lucía, Daniel y Marta son hipótesis de diseño. Ninguno de los dos competidores ofrece simulador en las páginas revisadas | Home en el móvil y tabla de competencia |
-| 3–6 | Web, contacto y SEO | **Guillermo Casado Diaz** | Partimos de un chat que tapaba la Home, sin menú móvil y con cuatro rutas en 404. Lighthouse móvil en la web publicada: de 58 a 80 y LCP de 3,0 a 2,26 s (MEDIDO, prueba técnica). La Home aún no llega a 90. Una palabra clave por página | **Demo 1**, en el móvil: Home → menú → contacto → simulador → artículo de diversificación |
-| 6–9 | Blog, redes y vídeos | **Pol Sanabria Gris** | Cuatro pilares para el blog y las redes. Seis publicaciones, cada una con su función. Vídeos a cámara para llegar a más gente y animaciones para explicar. Qué hemos aprendido al revisar los ganchos | Dos vídeos: «Invertir no es apostar» (26 s) y «La caída del mercado» (15 s); calendario |
-| 9–13 | Campaña, formulario y medición | **Manuel Flores Clemente** | Google Ads Búsqueda, 4 grupos, 280 € (ESTIMADO), CPL base de 20 € y umbral de 40 €. Una sola conversión, sin datos personales. El cuadro de mando dice «sin datos» porque no hay campaña. Tres decisiones según el resultado | **Demo 2**: `/prueba/` con error → envío válido → confirmación; GA4 del 15/12 y Excel |
-| 13–15 | Cierre y aprendizajes | **Ruben Retuerta Gamarra** | Decidimos con evidencias y, cuando no había dato, lo dijimos. Todos los canales llevan a una sola conversión. La marca enseña el riesgo junto a la rentabilidad | Portfolio, página 15 |
+| 0–3 | Problema, propuesta, competencia y público | **Ruben Retuerta Gamarra** | El 42 % de los jóvenes tiene un interés muy elevado por invertir y solo el 12 % se ve con conocimientos muy altos (Santander, 2/10/2026). La CNMV encontró incumplimientos en torno al 10 % de unos 100 finfluencers. CapitalZero: aprende antes de arriesgar tu primer euro. Ninguno de los dos competidores ofrece simulador en las páginas revisadas. Lucía, Daniel y Marta son hipótesis de diseño. Un solo objetivo: 24 solicitudes en cuatro semanas | Diapositivas 1 a 4 |
+| 3–6 | Web, demo y SEO | **Guillermo Casado Diaz** | Partimos de un chat que tapaba la Home, sin menú móvil y con cuatro rutas en 404. Lighthouse móvil en la web publicada: de 58 a 80 y LCP de 3,0 a 2,26 s (MEDIDO, prueba técnica). La Home aún no llega a 90. Una búsqueda por página | Diapositivas 5 a 7 y **demo** en la web: portada y menú → simulador → planes → formulario de `/prueba/` |
+| 6–9 | Blog, redes y vídeos | **Pol Sanabria Gris** | Cuatro pilares para el blog y las redes. Seis publicaciones, cada una con su función. Vídeos a cámara para llegar a más gente y animaciones para explicar. Una semana de datos de TikTok y qué hemos aprendido al revisar los ganchos | Diapositivas 8 a 11 y el vídeo «La caída del mercado» (15 s) |
+| 9–12 | Campaña, conversión, medición y cierre | **Manuel Flores Clemente** | Google Ads Búsqueda, 4 grupos, 280 € (ESTIMADO), CPL base de 20 € y umbral de 40 €. Una sola conversión, sin datos personales, comprobada en GA4 el 15/12. El cuadro de mando dice «sin datos» porque no hay campaña. Tres decisiones según el resultado. Cierre: decidimos con evidencias, todos los canales llevan a una sola conversión y enseñamos el riesgo junto a la rentabilidad | Diapositivas 12 a 16 |
 
 **Si falla la red**: capturas de `evidencias/e2e_local/` y `evidencias/entrega_20261215/`, vídeos guardados en el ordenador y versión local de la web (`python3 tests/servidor_local.py . 8080`).
 
-**En la demo del formulario**: usar datos ficticios y entrar con `?utm_source=defensa&utm_medium=test&utm_campaign=qa_defensa`, para que ese envío quede separado de la captación.
+**Si se envía el formulario en las preguntas**: usar datos ficticios y entrar con `?utm_source=defensa&utm_medium=test&utm_campaign=qa_defensa`, para que ese envío quede separado de la captación.
 
 ## 2. Banco de preguntas (cualquiera debe poder responder)
 
@@ -41,4 +42,4 @@ El enunciado pide enseñar lo que hemos construido, sin leer el documento, y avi
 
 - Dos ensayos completos con cronómetro.
 - Cada persona responde tres preguntas que no sean de su área y un caso de `10_caso_practico.md`.
-- Abrir antes la web, el portfolio, el Excel y los dos vídeos, y comprobar el sonido.
+- Abrir antes la web, el portfolio, el Excel y el vídeo «La caída del mercado», y comprobar el sonido.
